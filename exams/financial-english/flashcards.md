@@ -5797,3 +5797,317 @@
 - it has cross-linguistic value in examinining the similarities and differences in phraseological combinations across languages
 - it exhibits flexibility in relation to the fuzzy boundaries of semantic fields
 - it helps to investigate the phraseological patterns associated with denotative, figurative and metaphorical uses of vocabulary
+
+## Lezione 20 — Semantic prosody
+
+**D:** ⚠️ How does lesson 20 define semantic prosody, in its loose and informal definition?
+**R:** "This time we start with a **very loose and informal vague definition** of semantic prosody, saying that it refers to **the feeling or the aura that is evoked by using certain words and especially some combinations of words**, **reinforced by their collocates**, due to **co-selectional implications and restrictions**" (transcript [00:00:24]; handout p. 4, which calls the definition deliberately very generic and informal). "Semantic prosody captures the **attitudinal meanings** that words possess when they are combined in phraseological units in specific languages" ([00:00:49]; p. 4). ⚠️ The aura is reinforced by the **collocates**: it is not a property of single words in isolation. Question 1 of the test paraphrases it as "the emotional response that some word combinations evoke".
+**Opzione:** The feeling or the aura evoked by using certain words and especially some combinations of words, reinforced by their collocates, due to co-selectional implications and restrictions.
+**Distrattori:**
+- The feeling or the aura evoked by individual words taken one by one in isolation, independently of their collocates and of co-selectional implications.
+- the relation between a lemma and a group of words that belong to the same semantic field
+- Once upon a time, c'era una volta, at the beginning of fairy tales; as a consequence and in consequence, at the beginning of sentences; personal pronouns, at the beginning of sentences; other expressions avoid the initial position.
+
+**D:** ⚠️ Which meanings does semantic prosody refer to, beyond the dictionary definitions of words, according to lesson 20?
+**R:** "Semantic prosody refers to the **implicit and connotative meanings** that words encode, that words express, and that **go beyond their dictionary definitions**, and **the reactions that their use elicits** through their typical contexts of use, for instance, crucially **via their collocates**" (transcript [00:01:02]; handout p. 4). "Semantic prosody **goes beyond the presumed, literal or primary meaning** of words to also involve **the affective and evaluative implications** of their combinations" ([00:02:19]; p. 4). ⚠️ **Connotative**, not denotative: in lesson 12 denotation is the literal primary dictionary definition, connotation the additional layers of meaning, often implicit or emotional.
+**Opzione:** The implicit and connotative meanings that words encode, beyond their dictionary definitions, and the reactions that their use elicits through their typical contexts of use, crucially via their collocates.
+**Distrattori:**
+- The explicit and denotative meanings that words encode, as given in their dictionary definitions, regardless of the reactions that their use elicits through their typical contexts of use.
+- With negative direct object nouns such as damage, problems, pain, disease: it tends to have a negative semantic prosody.
+- it concerns the grammatical configurations of lexical combinations
+
+**D:** ⚠️ What must semantic prosody not be confused with, and why, according to lesson 20?
+**R:** "Be careful **not to confuse semantic prosody with just prosody on its own**, because the latter, prosody on its own, is **a key notion of phonology and phonetics** that **applies only to spoken language**" (transcript [00:01:25]). "Prosody on its own is a **completely altogether different concept** that is irrelevant to what we discuss in this lecture" ([00:01:49]). The handout: a key concept of **phonology**, which concerns the **pronunciation** of oral/spoken language, but it is **a mere partial homonymy** (p. 4). ⚠️ The *prosodic aspects* of lesson 08 (volume and pitch of the voice, speed, pauses, intonation) belong to this other notion. Question 2 of the test plays on it: "high or low" is the trap.
+**Opzione:** With prosody on its own, a key notion of phonology and phonetics that applies only to spoken language: a completely different concept.
+**Distrattori:**
+- With discourse prosody, a key notion of phonology and phonetics that applies only to spoken language: a completely different concept.
+- That in most contexts largely tends to occur more frequently with negative words or expressions, while its presumed equivalent broadly appears more with positive ones.
+- Generosity and gratuity: something given out of kindness or willingness to help others, which the person is not necessarily forced to do.
+
+**D:** ⚠️ Which point, common to all extended units of meaning, does semantic prosody emphasise, according to lesson 20?
+**R:** "In this specific sense, semantic prosody emphasizes the point that is **common to all extended units of meaning**, that **meaning is created by combining words phraseologically** and **not by considering and looking at individual words taken one by one in isolation**" (transcript [00:02:33]). The handout says only that meaning is created by combining words through phraseology (p. 4): the words taken in isolation are only in the lecture.
+**Opzione:** That meaning is created by combining words phraseologically, and not by looking at individual words taken one by one in isolation.
+**Distrattori:**
+- That meaning is created by looking at individual words taken one by one in isolation, and not by combining words phraseologically.
+- No: the colligational, morpho-grammatical configurations that give rise to semantic prosodies can be quite diverse, not only based on verbs; the adjective impressive has a consistently positive prosody, with achievement, talent, ability, amount.
+- That in most contexts largely tends to occur more frequently with negative words or expressions, while its presumed equivalent broadly appears more with positive ones.
+
+**D:** ⚠️ Which other names do some linguists use for semantic prosody, according to lesson 20?
+**R:** "Some linguists refer to semantic prosody as **discourse prosody** or **evaluative prosody**, but **with the same meaning**" (transcript [00:02:52]–[00:03:00]). "If you read some sources, for example online, you could find the term discourse prosody or evaluative prosody being used, but essentially with the same meaning as semantic prosody which is **the main term** that I used in this lecture" ([00:03:01]). The handout: «prosodia del discorso» or «prosodia valutativa», in fact with the same meaning; it uses the first term consistently, as the **most widespread** (p. 4). Lesson 16 gives only *discourse prosody*. ⚠️ *Semantic preference* is the third unit (lesson 19), not another name for the fourth.
+**Opzione:** Discourse prosody or evaluative prosody, but with the same meaning.
+**Distrattori:**
+- Discourse prosody or semantic preference, but with the same meaning.
+- semantic field
+- the base form of a word, from which its conjugated or inflected forms are derived
+
+**D:** ⚠️ What is the place of semantic prosody among John Sinclair's extended units of meaning, according to lesson 20?
+**R:** "Semantic prosody **builds on and extends** the other key concepts of extended units of meaning, namely **collocation, colligation and semantic preference**" (transcript [00:03:21]; handout p. 4: it is based on them and enriches them in a specific way). "Semantic prosody, in fact, is **the fourth and last level** at which the extended units of meaning proposed by **John Sinclair** can be analyzed and described in a **more abstract**, phraseological and semantic dimension" ([00:03:38]; p. 4). "Semantic prosody focuses more on the **pragmatic level** of phraseological combinations, **going beyond the lexical and grammatical dimensions** that are more typical of the other extended units of meaning" ([00:03:55]; p. 4). ⚠️ On the continuum of lesson 16, collocation is the most concrete unit and semantic prosody the most abstract; semantic preference (lesson 19) is the third.
+**Opzione:** It builds on and extends collocation, colligation and semantic preference: it is the fourth and last level, more abstract, and focuses more on the pragmatic level, beyond the lexical and grammatical dimensions.
+**Distrattori:**
+- It builds on and extends collocation, colligation and semantic preference: it is the fourth and last level, more abstract, and focuses more on the grammatical level, beyond the lexical and pragmatic dimensions.
+- Mietere il grano, rather neutral; mietere vittime, very negative; mietere successi and mietere consensi, very positive: very diverse and also conflicting semantic prosodies.
+- Incendio, incidente, guerra, morte in Italian, and fire, accident, war, death in English: a fairly clear correspondence, a similar set of collocates.
+
+**D:** ⚠️ What is the nature of semantic prosody, compared with the other extended units of meaning, according to lesson 20?
+**R:** "Semantic prosody has a **fairly subtle nature**. It can be **elusive** at times. Because compared with the other extended units of meaning, the perception of semantic prosody in particular can be elusive and subtle and **subject to personal and individual differences** and different perceptions" (transcript [00:04:12]–[00:04:21]; handout p. 5: a rather subtle and evanescent nature). "Semantic prosody requires **finer, more developed sensitivity** towards phraseological and semantic phenomena and arguably involves **more grey areas, more unclear cases** than the other extended units of meaning" ([00:04:37]; p. 5).
+**Opzione:** Its perception can be elusive and subtle and subject to personal and individual differences; it requires finer sensitivity and involves more grey areas, more unclear cases.
+**Distrattori:**
+- Its perception is clear-cut and the same for all speakers, free from personal and individual differences; it requires less sensitivity and involves fewer grey areas, fewer unclear cases.
+- Famoso and celebre positive, and their superlatives famosissimo and celeberrimo still very clearly positive; famigerato, like the English infamous, negative.
+- Provide: it typically occurs with positive or desirable concrete, practical or abstract things, which make it quite similar to provide in English.
+
+**D:** ⚠️ With which words does the verb undergo typically co-occur, and what is its semantic prosody, according to lesson 20?
+**R:** "If you take the verb **undergo** in English..., typically this co-occurs with words such as **surgery, operation, criticism**, etc., a few others. Since these collocates tend to be **predominantly negative** or about **undesirable** concepts that one would rather avoid, the overall semantic prosody of undergo as a verb in English is **mostly negative**, due to **co-selectional implications**" (transcript [00:04:58]–[00:05:33]; handout p. 5: mostly, distinctly negative).
+**Opzione:** Surgery, operation, criticism, among others: since these collocates are predominantly negative or undesirable, its overall semantic prosody is mostly negative, due to co-selectional implications.
+**Distrattori:**
+- Surgery, operation, criticism, among others: since these collocates are predominantly desirable concepts, its overall semantic prosody is mostly positive, due to co-selectional implications.
+- A psychologically and psycholinguistically based theory of lexis: people are predisposed to expect words in combinations with other particular words with preferential configurations, and to interpret meanings consistently.
+- Its main literal, denotative and connotative meanings, but not the emotional and attitudinal implications of its use.
+
+**D:** ⚠️ How do the Italian counterparts of undergo compare with it, according to lesson 20?
+**R:** "We can compare undergo in English with Italian counterparts, verbs such as **subire** or **sottoporsi a**. Similarly, they collocate with words like **intervento, operazione, amputazione, critiche**, etc. All of these notions... are quite negative and they refer to undesirable procedures, undesirable events. As a result of this, the **negative semantic prosody is quite similar**, quite comparable between Italian and English for these specific verbs. But note that semantic prosodies can also be **very, very different across languages**" (transcript [00:05:36]–[00:06:17]; handout p. 5, where these words express negative or undesirable concepts at different levels). "The ways in which words combine and interact with each other to trigger positive or negative or other types of associations are quite **subtle and implicit within each language** in a fairly specific way" ([00:06:25]; p. 5). ⚠️ Similar for these specific verbs, not always the same.
+**Opzione:** Subire or sottoporsi a collocate with intervento, operazione, amputazione, critiche: the negative semantic prosody is quite similar for these specific verbs, but semantic prosodies can also be very different across languages.
+**Distrattori:**
+- Subire or sottoporsi a collocate with intervento, operazione, amputazione, critiche: the negative semantic prosody is quite similar for these specific verbs, and semantic prosodies are always the same across languages.
+- Its most typical and frequent collocations, usual grammatical patterns like colligations, and the meanings and pragmatic functions associated with the word in phraseological combinations.
+- The positive versus negative polarity, but there can also be other more subtle and complex types; at least to some extent, the reaction to and the judgment of semantic prosody can be quite subjective.
+
+**D:** ⚠️ How would speakers complete the Italian sentence Il paziente versa in condizioni …, and why, according to lesson 20?
+**R:** The sentence is the handout's, ***Il paziente versa in condizioni XXX***, which can be used both in writing and in speech, in various registers and degrees of formality (handout p. 5; transcript [00:06:47]–[00:06:55], where the speech recognition drops the Italian at [00:07:04]). "Probably, what you're thinking and what you would suggest here are Italian words like" ***pessime, disperate, preoccupanti, stazionarie***, the last "in the sense of serious", "which are **all negative and undesirable**. This is the point of semantic prosody" ([00:07:52]–[00:08:08], where the adjectives drop out of the transcript; the lecturer repeats them at [00:09:06]; p. 5: *stazionarie* in the sense of serious, grave). "In contrast, people are **very unlikely** to complete the example sentence above in Italian with **explicitly positive adjectives** in Italian, like ***buone, incoraggianti, ottime***" ([00:08:12]). ⚠️ The handout says positive **(or even neutral)** adjectives, which would sound forced and clash with the first part of the sentence (p. 5).
+**Opzione:** With adjectives like pessime, disperate, preoccupanti, stazionarie, all negative and undesirable; people are very unlikely to complete it with explicitly positive adjectives like buone, incoraggianti, ottime.
+**Distrattori:**
+- With adjectives like buone, incoraggianti, ottime, all positive and desirable; people are very unlikely to complete it with negative adjectives like pessime, disperate, preoccupanti, stazionarie.
+- A linguistic theory proposed by the late British linguist Michael Hoey, which elaborates on the extended units of meaning: when listeners or readers come across a word, they note subconsciously the linguistic context in which it occurs.
+- Because many of the relevant patterns vary across languages: being aware of them, in Italian too, supports a proficient, advanced, fluent and confident use of an L2 and helps avoid mistakes in English.
+
+**D:** ⚠️ Does any rule of Italian prevent saying il paziente oggi versa in condizioni ottime, according to lesson 20?
+**R:** "The important point to note here is that there is **no rule of Italian** which prevents you from doing this. I mean, in principle, **you are free to say**, il paziente oggi versa in condizioni ottime, migliori. But somehow that **doesn't sound right**... There is a sort of **awkwardness** in the style, in the naturalness, in the idiomatic feel to that sentence. And this is due exactly to **semantic prosody** because this sequence of words, ***paziente versare condizioni***, is announcing, if you like, is **predisposed towards a negative undesirable semantic prosody**" (transcript [00:08:24]–[00:08:49]). "It's a sort of frequent, typical, normal pattern that we would expect and that is **shared by all the users**, all the speakers of Italian" ([00:09:11]). ⚠️ The absence of a rule is only in the lecture; the handout says that positive adjectives would sound forced and clash with the first part of the sentence (p. 5). Lesson 17 made the same point about *un dubbio tramonta*.
+**Opzione:** No: in principle you are free to say it, but it doesn't sound right, because paziente versare condizioni is predisposed towards a negative, undesirable semantic prosody.
+**Distrattori:**
+- Yes: a rule of Italian grammar forbids positive adjectives after versare in condizioni, which is why the sentence doesn't sound right.
+- Not really: tramontare is the opposite of sorgere and applies to the sun, but not to a doubt; nothing prevents speakers from using it, but they may not be understood.
+- No: dictionaries indicate give as a synonym of provide, but they have very different semantic prosodies: that of give is much more varied, with no consistently positive meanings associated with it.
+
+**D:** ⚠️ What did lesson 17 analyse in the Italian verb versare, and what did it leave out, according to lesson 20?
+**R:** "Semantic prosody gives **more depth and nuance** to the extended units of meaning of collocation, colligation and semantic preference, especially in a **cross-linguistic perspective**" (transcript [00:09:20]; handout p. 5: it is very useful to analyse comparatively and contrastively the phraseological phenomena specific to each language). "When discussing collocation, you may remember that we mentioned one example in Italian related to the verb **versare**, analyzing its main **literal, denotative and connotative meanings**, but **not the emotional and attitudinal implications** of its use as such" ([00:09:32]; p. 6). ⚠️ The handout says «le implicazioni emotive e **denotative**», the emotional and **denotative** implications: probably a slip, since semantic prosody concerns implicit, connotative and attitudinal meanings (p. 4).
+**Opzione:** Its main literal, denotative and connotative meanings, but not the emotional and attitudinal implications of its use.
+**Distrattori:**
+- Its emotional and attitudinal implications, but not its main literal, denotative and connotative meanings.
+- Eyes, the plural, appears more denotative, concrete, physical: black, blue, bright, brown, greenish; eye, the singular, seems more connotative, abstract, figurative: keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+- With genre or register: mainly negative in geology, for a volcano, and more positive in sports commentary, to indicate the crowd cheering.
+
+**D:** ⚠️ What do prima facie equivalents require, and what may they have despite their similarity, according to lesson 20?
+**R:** "Prima facie is obviously an expression which derives from **Latin** that can be translated as **at first sight**, at first view" (transcript [00:10:36]; handout p. 6). "Prima facie equivalents **require further investigation to confirm their actual functional equivalence** between the languages in question, in addition and beyond their **formal correspondence**. Despite their formal superficial similarities, prima facie equivalents **may have different semantic prosodic functions** across languages" ([00:10:59]–[00:11:17]; p. 6). The definition is the key of question 3 of the test. Lesson 19 used the notion for *commit* and *commettere*.
+**Opzione:** Further investigation to confirm their actual functional equivalence, beyond their formal correspondence: despite their formal superficial similarities, they may have different semantic prosodic functions across languages.
+**Distrattori:**
+- No further investigation: their formal correspondence confirms their actual functional equivalence, so despite small superficial differences they always have the same semantic prosodic functions across languages.
+- Once upon a time, c'era una volta, at the beginning of fairy tales; as a consequence and in consequence, at the beginning of sentences; personal pronouns, at the beginning of sentences; other expressions avoid the initial position.
+- Command, definition, notice, lecture, present, birth, permission, hard time, warning: some positive or desirable, like a present, birth, permission, some neutral or undefined, some clearly negative, like a hard time, a warning.
+
+**D:** ⚠️ Which collocates do in caso di and its prima facie equivalent in case of share, according to lesson 20?
+**R:** "If you take the three-word Italian phrase **in caso di**... as the prima facie equivalent of the English phrase **in case of**, ... these two phrases... do show **a similar set of collocates** cross-linguistically. So in Italian you have in caso di... **incendio, incidente, guerra, morte**. And in English you would have the sort of corresponding comparable cases of in case of **fire, accident, war, death**. You can see that there is a **fairly clear correspondence**" (transcript [00:11:32]–[00:12:13]; handout p. 6, by way of example). The handout's Activity 1 asks for other Italian and English words or short phrases with corresponding collocates and, also because of this, an **equivalent** semantic prosody (p. 6).
+**Opzione:** Incendio, incidente, guerra, morte in Italian, and fire, accident, war, death in English: a fairly clear correspondence, a similar set of collocates.
+**Distrattori:**
+- Incendio, incidente, guerra, morte in Italian, and fire, accident, war, death in English: a similar set of collocates, but opposite semantic prosodies.
+- Its perception can be elusive and subtle and subject to personal and individual differences; it requires finer sensitivity and involves more grey areas, more unclear cases.
+- Aims being achieved: one can say raggiungendo gli scopi, but not really scopi essendo raggiunti, a colligational violation.
+
+**D:** ⚠️ What is the simplest type of semantic prosody, and how objective is its judgment, according to lesson 20?
+**R:** "We start by a discussion of semantic prosody and **synonymy**" (transcript [00:12:37], where the speech recognition writes "synonymity"; handout p. 7). "Because the **simplest, most basic type** of semantic prosody concerns the **positive versus negative polarity** and comparison. But there can also be **other more subtle and complex types** of semantic prosody. In addition, **at least to some extent**, the reaction to and the judgment of semantic prosody **can be quite subjective**" ([00:12:42]–[00:12:59]; p. 7: at least to some extent **and in some cases**). Question 2 of the test: positive or negative, but not necessarily or exclusively.
+**Opzione:** The positive versus negative polarity, but there can also be other more subtle and complex types; at least to some extent, the reaction to and the judgment of semantic prosody can be quite subjective.
+**Distrattori:**
+- The positive versus negative polarity, but there can also be other more subtle and complex types; the reaction to and the judgment of semantic prosody are always fully objective.
+- Surgery, operation, criticism, among others: since these collocates are predominantly negative or undesirable, its overall semantic prosody is mostly negative, due to co-selectional implications.
+- It helps them explain language behaviours that are not dependent on general grammar rules but are due to preferential linguistic patterns, and it improves fluency and accuracy.
+
+**D:** ⚠️ With which words does provide typically co-occur, and what is its semantic prosody, according to lesson 20?
+**R:** "Consider the semantic prosody of the verb **provide** in English, ... which is **typically very positive** as it tends to co-occur with words denoting things which are **desirable, necessary, good or positive**, as in when you provide, for instance, **information, a service or services, support, resources, help, money, protection, shelter, food, care**, et cetera, and the list could be quite long" (transcript [00:13:08]–[00:13:26]; handout p. 7). "All these words... **do not belong to a single semantic field**. That's why now we're analyzing these phraseological combinatory lexical phenomena within the framework of **semantic prosody**" ([00:13:40]–[00:13:51], where the transcript has "what is important to know this year" for *to note here*). ⚠️ The handout says this of the collocates of *give* (p. 7).
+**Opzione:** Information, a service or services, support, resources, help, money, protection, shelter, food, care: desirable, necessary, good things, which do not belong to a single semantic field; its prosody is typically very positive.
+**Distrattori:**
+- Information, a service or services, support, resources, help, money, protection, shelter, food, care: desirable, necessary, good things, which all belong to a single semantic field; it shows semantic preference, not prosody.
+- With prosody on its own, a key notion of phonology and phonetics that applies only to spoken language: a completely different concept.
+- Because many of the relevant patterns vary across languages: being aware of them, in Italian too, supports a proficient, advanced, fluent and confident use of an L2 and helps avoid mistakes in English.
+
+**D:** ⚠️ Are give and provide interchangeable synonyms, according to lesson 20?
+**R:** "Even though **most dictionaries, including good dictionaries**, would indicate that the verb **give** is a **synonym** of **provide**, in fact, they have **very different semantic prosodies**, because for give, the semantic prosody is **much more varied**, introduces a lot of differences, there's **no consistently positive** desirable good meanings associated with it" (transcript [00:14:01]–[00:14:19]). ⚠️ The handout says **some** dictionaries, also dictionaries of synonyms and antonyms (p. 7). "There are in fact some **ambivalent or borderline** cases of semantic prosody" ([00:14:31]; p. 7). The semantic prosody of *provide* is "consistently, overwhelmingly, predominantly very, very positive" ([00:16:23]).
+**Opzione:** No: dictionaries indicate give as a synonym of provide, but they have very different semantic prosodies: that of give is much more varied, with no consistently positive meanings associated with it.
+**Distrattori:**
+- No: dictionaries indicate give as a synonym of provide, but they have very different semantic prosodies: that of provide is much more varied, with no consistently positive meanings associated with it.
+- No: in principle you are free to say it, but it doesn't sound right, because paziente versare condizioni is predisposed towards a negative, undesirable semantic prosody.
+- The tendency of some words to be found preferentially in certain positions of text and discourse: at the beginning, in the middle or at the end of texts, paragraphs or sentences.
+
+**D:** ⚠️ Which collocates of give does lesson 20 list, and what semantic prosodies do they show?
+**R:** "**Give**, as a verb in English, has a **very broad and diverse collocational range**, which includes collocates such as **command, definition, notice, lecture, present, birth, permission, hard time, warning**, et cetera" (transcript [00:14:53]; handout p. 7, which adds that these collocates clearly do not belong to the same semantic field). "While **some** of these collocates are **positive or desirable**, for example, give a **present**, or give **birth**, or give **permission**, there are also some **neutral or undefined** cases, but also some **clearly negative** words there. For example, give a **hard time**, or give a **warning**" ([00:15:23]–[00:15:39]; p. 7, which names only the negative examples). "The semantic prosody of give is **much more varied**... than the one of the verb provide" ([00:16:23]).
+**Opzione:** Command, definition, notice, lecture, present, birth, permission, hard time, warning: some positive or desirable, like a present, birth, permission, some neutral or undefined, some clearly negative, like a hard time, a warning.
+**Distrattori:**
+- Command, definition, notice, lecture, present, birth, permission, hard time, warning: some positive or desirable, like a hard time, a warning, some neutral or undefined, some clearly negative, like a present, birth, permission.
+- The feeling or the aura evoked by using certain words and especially some combinations of words, reinforced by their collocates, due to co-selectional implications and restrictions.
+- A psychologically and psycholinguistically based theory of lexis: people are predisposed to expect words in combinations with other particular words with preferential configurations, and to interpret meanings consistently.
+
+**D:** ⚠️ Which collocates of the Italian verb dare does lesson 20 list, and what is its semantic prosody?
+**R:** "If we focus now on the Italian verb **dare**, this also has a **very broad and diverse semantic prosody**, with **neutral, positive or negative** collocates, including, for example, amongst many others, just for the sake of clarity and in the interest of time, **aiuto, mano, assistenza, speranza, matita, bacio, spinta, schiaffo, calcio, punizione**, etc." (transcript [00:16:56]–[00:17:00]; handout p. 7). The lecturer compares the profiles of the English verbs with "their **presumed prima facie equivalents** in Italian" ([00:16:44]; p. 7): like *give*, *dare* has a varied semantic prosody.
+**Opzione:** Aiuto, mano, assistenza, speranza, matita, bacio, spinta, schiaffo, calcio, punizione: a very broad and diverse semantic prosody, with neutral, positive or negative collocates.
+**Distrattori:**
+- Aiuto, mano, assistenza, speranza, matita, bacio, spinta, schiaffo, calcio, punizione: a consistently positive semantic prosody, with desirable collocates only.
+- It builds on and extends collocation, colligation and semantic preference: it is the fourth and last level, more abstract, and focuses more on the pragmatic level, beyond the lexical and grammatical dimensions.
+- Its most typical and frequent collocations, usual grammatical patterns like colligations, and the meanings and pragmatic functions associated with the word in phraseological combinations.
+
+**D:** ⚠️ What is the semantic prosody of the Italian verb fornire, and of which English verb is it a supposed prima facie equivalent, according to lesson 20?
+**R:** "The semantic prosody of the verb **fornire** in Italian, which is a supposed **prima facie equivalent of provide** in English. Typically, this occurs with **positive or desirable concrete, practical or abstract things** that collocate with this verb fornire in Italian, which make it **quite similar to provide** in English" (transcript [00:17:24]–[00:17:38]; handout p. 8: a distinctly positive semantic prosody, with desirable and positive abstract concepts and real objects).
+**Opzione:** Provide: it typically occurs with positive or desirable concrete, practical or abstract things, which make it quite similar to provide in English.
+**Distrattori:**
+- Give: it typically occurs with neutral, positive or negative things, which make it quite similar to give in English.
+- Famoso and celebre positive, and their superlatives famosissimo and celeberrimo still very clearly positive; famigerato, like the English infamous, negative.
+- Its main literal, denotative and connotative meanings, but not the emotional and attitudinal implications of its use.
+
+**D:** ⚠️ Which semantic prosody does the Italian verb elargire have, according to lesson 20?
+**R:** "A verb with a related meaning in Italian is **elargire**, probably **a bit more formal, a bit more elegant than dare**, which has a semantic prosody of **generosity and gratuity**. That means that something that is given **out of kindness or willingness to help others**, to be friendly, to be supportive, but which is **not expected**, that the person is not... necessarily forced to do" (transcript [00:17:54]–[00:18:20]). The handout: a relatively similar verb, also associated with positive and desirable concepts, with a clear semantic prosody of generosity and gratuity, **rather than simply positive**: something given out of kindness and goodness of heart, out of willingness to help others, and **not because it is due or out of self-interest** (p. 8). ⚠️ The comparison of its register with *dare* is only in the lecture.
+**Opzione:** Generosity and gratuity: something given out of kindness or willingness to help others, which the person is not necessarily forced to do.
+**Distrattori:**
+- Duty and obligation: something given because it is due or expected, which the person is necessarily forced to do.
+- Discourse prosody or evaluative prosody, but with the same meaning.
+- With negative direct object nouns such as damage, problems, pain, disease: it tends to have a negative semantic prosody.
+
+**D:** ⚠️ Which collocates of the Italian verb mietere does lesson 20 give, and what semantic prosodies do they show?
+**R:** "Some of these collocates are **quite neutral**. Intrinsically, they're neither good nor bad, as in **mietere il grano**, which is a sort of very literal interpretation of the verb. This is a positive action insofar as it's very useful..., but in and of itself is **rather neutral**" (transcript [00:18:54]–[00:19:05]; handout p. 8: neutral or indeterminate, an important agricultural activity). "Other collocates... can have a **very negative** semantic prosody due to co-selectional implications, like **mietere vittime**, when a natural catastrophe, un terremoto, un uragano, miete delle vittime" ([00:19:19]; p. 8: an accident, a natural calamity, an earthquake, a murderer). "The same verb mietere... can also have a **very positive** semantic prosody. In phrases such as **mietere successi**, un artista, un cantante che miete successi or somebody **miete consensi** as a politician or a public figure" ([00:20:03]–[00:20:10]; p. 8: an artist or, in particular, a book). Such verbs "can have **very diverse and also conflicting** semantic prosodies" ([00:20:27]): they are **ambivalent or borderline** prosodies ([00:18:24]; p. 8). Only the lecturer mentions ***la mietitrice***, the figurative image of death, which cuts life short ([00:19:37]–[00:19:48]).
+**Opzione:** Mietere il grano, rather neutral; mietere vittime, very negative; mietere successi and mietere consensi, very positive: very diverse and also conflicting semantic prosodies.
+**Distrattori:**
+- Mietere il grano, rather neutral; mietere vittime, very positive; mietere successi and mietere consensi, very negative: very diverse and also conflicting semantic prosodies.
+- The implicit and connotative meanings that words encode, beyond their dictionary definitions, and the reactions that their use elicits through their typical contexts of use, crucially via their collocates.
+- The grammatical configurations that appear to be preferred or, in contrast, avoided when combining specific words by the members of a specific language community.
+
+**D:** ⚠️ With which nouns is the phrasal verb set in typically used, and what is its semantic prosody, according to lesson 20?
+**R:** "The phrasal verb **set in**... tends to have a **predominantly negative** semantic prosody as it is typically used with **subject nouns** like **rot, decay, despair, disappointment**. Where they are more practical and **concrete**, like rot or decay, or more **figurative** and metaphorical, like despair or disappointment, they are all very **unpleasant and undesirable** notions" (transcript [00:20:44]–[00:21:00]; handout p. 8, which speaks of words expressing negative, undesirable and unpleasant concepts). ⚠️ *Subject* nouns and the split between concrete and figurative are only in the lecture.
+**Opzione:** With subject nouns like rot, decay, despair, disappointment, concrete or figurative, all unpleasant and undesirable: a predominantly negative semantic prosody.
+**Distrattori:**
+- With subject nouns like rot, decay, despair, disappointment, concrete or figurative, all pleasant and desirable: a predominantly positive semantic prosody.
+- Further investigation to confirm their actual functional equivalence, beyond their formal correspondence: despite their formal superficial similarities, they may have different semantic prosodic functions across languages.
+- The feeling or the aura evoked by using certain words and especially some combinations of words, reinforced by their collocates, due to co-selectional implications and restrictions.
+
+**D:** ⚠️ With which nouns does the verb cause frequently co-occur, and what is its semantic prosody, according to lesson 20?
+**R:** "Something similar can be said for the verb in English **to cause** because it tends to have a **negative semantic prosody**. This is due to the fact that very frequently it co-occurs with negative **direct object nouns** such as **damage, problems, pain, disease** and many other similar ones" (transcript [00:21:14]–[00:21:23]; handout p. 8). ⚠️ Only the handout adds that it is **possible** to use *cause* for positive and desirable concepts, but in reality this use is **not widespread** in the community of English speakers (p. 8): not "never".
+**Opzione:** With negative direct object nouns such as damage, problems, pain, disease: it tends to have a negative semantic prosody.
+**Distrattori:**
+- With negative direct object nouns such as damage, problems, pain, disease: it can never be used for positive and desirable concepts.
+- That meaning is created by combining words phraseologically, and not by looking at individual words taken one by one in isolation.
+- Subire or sottoporsi a collocate with intervento, operazione, amputazione, critiche: the negative semantic prosody is quite similar for these specific verbs, but semantic prosodies can also be very different across languages.
+
+**D:** ⚠️ How does the semantic prosody of erupt vary, and with what, according to lesson 20?
+**R:** "There can also be some **genre or register related variation** in semantic prosody as in the instance of the English verb **erupt** which can be used in **geology** or in **sports commentary** where in the latter case very often typically it's **more positive** to indicate the **crowd cheering** or being happy about an event like a goal being scored" (transcript [00:21:34]; handout p. 8–9). ⚠️ Only the handout says explicitly that in the natural sciences, particularly geology, for a volcano, the prosody is **mainly negative** (*the volcano erupted with incredible force*; *if the volcano erupts, the biggest problem would be faced by homes within a 5 km radius*), while in commentaries, particularly of sports or public events, it has the **opposite sign**, a positive reaction of the public (*the crowd erupted as soon as the speaker announced the team*; *the fans erupted in applause after the second goal*) (p. 8–9).
+**Opzione:** With genre or register: mainly negative in geology, for a volcano, and more positive in sports commentary, to indicate the crowd cheering.
+**Distrattori:**
+- With genre or register: mainly positive in geology, for a volcano, and more negative in sports commentary, to indicate the crowd booing.
+- The positive versus negative polarity, but there can also be other more subtle and complex types; at least to some extent, the reaction to and the judgment of semantic prosody can be quite subjective.
+- With adjectives like pessime, disperate, preoccupanti, stazionarie, all negative and undesirable; people are very unlikely to complete it with explicitly positive adjectives like buone, incoraggianti, ottime.
+
+**D:** ⚠️ Is semantic prosody limited to verbs, and what does the adjective impressive show, according to lesson 20?
+**R:** "The **colligational**, which means **morphogrammatical** configurations of phrases that give rise to various semantic prosodies, can be **quite diverse, not only based on verbs**, even though I've used examples involving verbs mostly so far" (transcript [00:21:58]; handout p. 9: they are not limited exclusively to verbs). "Let's take the English adjective **impressive**, which has a **consistently positive** semantic prosody thanks to its typical collocates, like **achievement, talent, ability, amount**, etc." ([00:22:13]; p. 9: regularly positive). *Largely* and *broadly* are adverbs, *famoso* and *famigerato* adjectives. Question 4 of the test, D, restricts semantic prosody to nouns.
+**Opzione:** No: the colligational, morpho-grammatical configurations that give rise to semantic prosodies can be quite diverse, not only based on verbs; the adjective impressive has a consistently positive prosody, with achievement, talent, ability, amount.
+**Distrattori:**
+- Yes: the colligational, morpho-grammatical configurations that give rise to semantic prosodies are based only on verbs; the adjective impressive has no semantic prosody of its own, despite achievement, talent, ability, amount.
+- No: they can be fairly similar across languages or diverge to some extent, also due to the cultural dimension of certain words and concepts.
+- Subire or sottoporsi a collocate with intervento, operazione, amputazione, critiche: the negative semantic prosody is quite similar for these specific verbs, but semantic prosodies can also be very different across languages.
+
+**D:** ⚠️ What did Tognini-Bonelli (2001) show about the adverbs largely and broadly, according to lesson 20?
+**R:** "I refer to one by **Elena Tognini Bonelli**, published in **2001**, that in **most contexts**, the adverb **largely**... tends to occur more frequently with **negative** words or expressions, while its presumed equivalent **broadly** in the same language, another adverb in the same language, in contrast appears more with... **positive** words and expressions" (transcript [00:22:31]–[00:22:53], where the lecturer first says "negative" and corrects himself: "positive"). ⚠️ The handout says in **many** contexts; *broadly* is the presumed prima facie equivalent of *largely*, but in the same language, and appears mostly in positive contexts (p. 9). The study is *Corpus Linguistics at Work* (bibliography, p. 12).
+**Opzione:** That in most contexts largely tends to occur more frequently with negative words or expressions, while its presumed equivalent broadly appears more with positive ones.
+**Distrattori:**
+- That in most contexts largely tends to occur more frequently with positive words or expressions, while its presumed equivalent broadly appears more with negative ones.
+- No: in principle you are free to say it, but it doesn't sound right, because paziente versare condizioni is predisposed towards a negative, undesirable semantic prosody.
+- Mietere il grano, rather neutral; mietere vittime, very negative; mietere successi and mietere consensi, very positive: very diverse and also conflicting semantic prosodies.
+
+**D:** ⚠️ Which semantic prosodies do famoso, celebre, their superlatives and famigerato have, according to lesson 20?
+**R:** "The adjectives **famoso** and **celebre** certainly have a **positive** semantic prosody as they indicate positive and desirable features related to people, places, events, etc." (transcript [00:23:09]; handout p. 9). "If we add the level of collocational analysis, considering the **superlative** forms of these two adjectives in Italian, **famosissimo** and **celeberrimo**, they **still** have a distinctly very clear **positive** prosodic meaning attached to them" ([00:23:23]). ⚠️ The handout speaks of the level of **colligational** analysis, and adds: positive to an even higher degree (p. 9). "However, the adjective **famigerato** typically has a **negative** semantic prosody, like its English counterpart **infamous**" ([00:23:40]; p. 9).
+**Opzione:** Famoso and celebre positive, and their superlatives famosissimo and celeberrimo still very clearly positive; famigerato, like the English infamous, negative.
+**Distrattori:**
+- Famoso and celebre positive, and their superlatives famosissimo and celeberrimo still very clearly positive; famigerato, like the English infamous, also positive.
+- Information, a service or services, support, resources, help, money, protection, shelter, food, care: desirable, necessary, good things, which do not belong to a single semantic field; its prosody is typically very positive.
+- A linguistic theory proposed by the late British linguist Michael Hoey, which elaborates on the extended units of meaning: when listeners or readers come across a word, they note subconsciously the linguistic context in which it occurs.
+
+**D:** ⚠️ What is lexical priming, who proposed it, and what happens when people come across a word, according to lesson 20?
+**R:** "**Lexical priming** is a linguistic theory proposed by **the late British linguist Michael Hoey** that **elaborates on the concepts of extended units of meaning** and their applications to language study and language analysis. According to this theory of lexical priming, when **listeners or readers** come across a word, they **note subconsciously the linguistic context** in which it occurs" (transcript [00:24:18]–[00:24:31]; handout p. 10: a person who listens to or reads a word tends to notice its linguistic context). ⚠️ *Subconsciously* is only in the lecture. At [00:24:06] the lecturer announces "Michael Hoey's theory of **semantic** priming", a slip: the theory is *lexical priming*, as in the rest of the lecture and in the handout. Question 5 of the test.
+**Opzione:** A linguistic theory proposed by the late British linguist Michael Hoey, which elaborates on the extended units of meaning: when listeners or readers come across a word, they note subconsciously the linguistic context in which it occurs.
+**Distrattori:**
+- A linguistic theory proposed by John Sinclair, which elaborates on the extended units of meaning: when listeners or readers come across a word, they note subconsciously the linguistic context in which it occurs.
+- Command, definition, notice, lecture, present, birth, permission, hard time, warning: some positive or desirable, like a present, birth, permission, some neutral or undefined, some clearly negative, like a hard time, a warning.
+- With genre or register: mainly negative in geology, for a volcano, and more positive in sports commentary, to indicate the crowd cheering.
+
+**D:** ⚠️ What does the lexical profile of a word include, according to lesson 20?
+**R:** "Over time, based on **repeated encounters**, it is possible to create a **lexical profile** of a word that's a sort of analysis of its **typical behavior and environment**. This includes its most typical and frequent **collocations**, usual grammatical patterns like **colligations**, and the **meanings and pragmatic functions** associated with this word in phraseological combinations" (transcript [00:24:44]–[00:25:07]; handout p. 10: the most common grammatical structures, at the level of colligational preferences).
+**Opzione:** Its most typical and frequent collocations, usual grammatical patterns like colligations, and the meanings and pragmatic functions associated with the word in phraseological combinations.
+**Distrattori:**
+- Its most typical and frequent collocations, usual grammatical patterns like colligations, and the pronunciation and spelling variants of the word taken in isolation.
+- With adjectives like pessime, disperate, preoccupanti, stazionarie, all negative and undesirable; people are very unlikely to complete it with explicitly positive adjectives like buone, incoraggianti, ottime.
+- Generosity and gratuity: something given out of kindness or willingness to help others, which the person is not necessarily forced to do.
+
+**D:** ⚠️ What kind of theory is lexical priming, and what are people predisposed to do, according to lesson 20?
+**R:** "Lexical priming is a **psychologically and psycholinguistically based and informed theory of lexis**, because it relates our understanding of phraseological phenomena to **the functioning of the human mind**" (transcript [00:25:10]; handout p. 10). "This theory accounts for the fact that, based on their linguistic experience, people are **predisposed to expect** words to be found in combinations with other particular words with **preferential configurations**" ([00:25:31]). ⚠️ The handout: by virtue of their linguistic experience **and of their cognitive structures**, people are predisposed, in English **primed**, to **interpret the meaning** of words as they combine with other particular words, on the basis of preferential configurations, more frequent and attested in real use (p. 10). "Lexical priming also captures the fact that phraseological combinations induce people to **interpret meanings consistently** on the basis of frequent linguistic patterns that accumulate over time in their experience of language" ([00:25:48]; p. 10). "Clearly this has very important, obvious **implications for language learning**" ([00:26:05]); only the handout explains that exposure to the L2 is by definition **smaller and less univocal** than exposure to the L1 (p. 10).
+**Opzione:** A psychologically and psycholinguistically based theory of lexis: people are predisposed to expect words in combinations with other particular words with preferential configurations, and to interpret meanings consistently.
+**Distrattori:**
+- A purely grammatical theory of lexis, unrelated to the human mind: people are predisposed to expect words in combinations with other particular words with preferential configurations, and to interpret meanings consistently.
+- With subject nouns like rot, decay, despair, disappointment, concrete or figurative, all unpleasant and undesirable: a predominantly negative semantic prosody.
+- No: dictionaries indicate give as a synonym of provide, but they have very different semantic prosodies: that of give is much more varied, with no consistently positive meanings associated with it.
+
+**D:** ⚠️ What is textual colligation, according to lesson 20?
+**R:** "Lexical priming, this theory by Michael Hoey, also accounts for the fact that **some words tend to be found preferentially in certain positions of text and discourse**, a phenomenon that is known as **textual colligation**. Note that we are **adding the adjective** in first position, textual colligation" (transcript [00:26:10]–[00:26:30]; handout p. 10: in writing as in speech). "This level of lexical priming indicates that words are **primed**, they are predisposed to mostly appear **at the beginning, in the middle or at the end** of **text, paragraphs or sentences**, depending which unit of analysis we are considering" ([00:26:35]–[00:26:44]; p. 10–11, which calls it the **positional** level of lexical priming). It is the key of question 5 of the test. ⚠️ *Colligation* without the adjective (lesson 18) concerns grammatical configurations, not positions.
+**Opzione:** The tendency of some words to be found preferentially in certain positions of text and discourse: at the beginning, in the middle or at the end of texts, paragraphs or sentences.
+**Distrattori:**
+- The tendency of some words to be found preferentially in certain text types and genres, regardless of their position at the beginning, in the middle or at the end of texts, paragraphs or sentences.
+- The grammatical constructions that connect words (singular, plural, present, past, future, progressive form versus simple present), and the connection of words and phrases with particular grammatical structures and patterns.
+- Aiuto, mano, assistenza, speranza, matita, bacio, spinta, schiaffo, calcio, punizione: a very broad and diverse semantic prosody, with neutral, positive or negative collocates.
+
+**D:** ⚠️ Which examples of textual colligation does lesson 20 give?
+**R:** "The phrase **once upon a time** is a standard phrase typically used **at the very beginning of fairy tales and folk tales**. The equivalent in Italian would be **c'era una volta**... typically is found at the beginning of text. You don't find it in the middle of sentences or at the end of a paragraph. Hardly ever" (transcript [00:26:51]–[00:27:16]; handout p. 11: fairy tales and fables, marking their opening). Hoey "observed, for example, that the lemma **consequence**... is often found in the phraseological combinations **as a consequence** and **in consequence** and related various expressions. And these phrases have a **strong tendency to be used at the beginning of sentences** rather than in the middle or towards the end" ([00:27:18]–[00:27:35], where the transcript has "Hoy" and "inconsequence"; p. 11). "Similarly, Hoey observed that **personal pronouns** are typically found **at the beginning of sentences** in many genres in English. In contrast, **other phrases and expressions seem to avoid** being used in sentence initial positions and typically occur towards the middle or at the end of sentence as a preference" ([00:27:44]–[00:27:51], "how we observe" in the transcript; p. 11: personal pronouns, **especially subject** pronouns).
+**Opzione:** Once upon a time, c'era una volta, at the beginning of fairy tales; as a consequence and in consequence, at the beginning of sentences; personal pronouns, at the beginning of sentences; other expressions avoid the initial position.
+**Distrattori:**
+- Once upon a time, c'era una volta, at the beginning of fairy tales; as a consequence and in consequence, typically at the end of sentences; personal pronouns, at the beginning of sentences; other expressions avoid the initial position.
+- Aiuto, mano, assistenza, speranza, matita, bacio, spinta, schiaffo, calcio, punizione: a very broad and diverse semantic prosody, with neutral, positive or negative collocates.
+- it concerns the grammatical configurations of lexical combinations
+
+**D:** ⚠️ Why are the extended units of meaning and lexical priming particularly important for learners of English, according to the conclusion of lesson 20?
+**R:** "This theory of lexical priming by Michael Hoey underscores the importance of considering **all extended units of meaning** proposed by John Sinclair when using language. Extended units of meaning and lexical priming are particularly important for the **proficient, advanced, fluent and confident use of an L2**, particularly English, because **many of the relevant patterns vary across languages**, so you need to be aware of them in your native main language of habitual use, Italian, and especially to **avoid mistakes** in the language that you're studying, English in our case" (transcript [00:28:03]–[00:28:14]). The handout: with the lexical profile of words one understands how words actually combine and are used in a shared and clear way; this is particularly important for greater **confidence and precision** in mastering the vocabulary of L2 English, especially in one's own fields of university study, research and work, including sectoral and specialised uses; the four units and lexical priming provide conceptual tools to identify consciously the similarities and differences between one's L1 and the L2 (p. 11).
+**Opzione:** Because many of the relevant patterns vary across languages: being aware of them, in Italian too, supports a proficient, advanced, fluent and confident use of an L2 and helps avoid mistakes in English.
+**Distrattori:**
+- Because the relevant patterns are the same across languages: what one knows of them in Italian can be carried across into English without mistakes, for a proficient, fluent and confident use of the L2.
+- Incendio, incidente, guerra, morte in Italian, and fire, accident, war, death in English: a fairly clear correspondence, a similar set of collocates.
+- With subject nouns like rot, decay, despair, disappointment, concrete or figurative, all unpleasant and undesirable: a predominantly negative semantic prosody.
+
+**D:** ⚠️ According to the self-assessment test of lesson 20 (question 1), which statement is true in relation to semantic prosody?
+**R:** **"It concerns the emotional response that some word combinations evoke"**: it paraphrases the lesson's definition, "the feeling or the aura that is evoked by using certain words and especially some combinations of words, reinforced by their collocates" (transcript [00:00:24]; handout p. 4), which captures "the attitudinal meanings that words possess when they are combined" and "the reactions that their use elicits" ([00:00:49]–[00:01:02]; p. 4). B (grammatical accuracy of spoken language) and C (syntactic structure of written texts) are wrong: semantic prosody focuses on the **pragmatic** level, going **beyond the lexical and grammatical** dimensions ([00:03:55]; p. 4). D (neologisms in technical dictionaries) belongs to lexicalisation (lesson 11), not to semantic prosody.
+**Opzione:** it concerns the emotional response that some word combinations evoke
+**Distrattori:**
+- it describes the grammatical accuracy of spoken language
+- it refers to the syntactic structure of written texts
+- it concerns the presence of neologisms in technical dictionaries
+
+**D:** ⚠️ According to the self-assessment test of lesson 20 (question 2), what is semantic prosody often, but not necessarily or exclusively?
+**R:** **"Positive or negative"**: certain words can be perceived with distinct associated meanings and influences, "which, for instance, can be positive or negative, **but not exclusively**, there are also other cases, also due to frequent co-occurrences or preferential collocations" (transcript [00:01:56]; handout p. 4: positive or negative, but not solely or exclusively). "The simplest, most basic type of semantic prosody concerns the positive versus negative polarity", but there can also be other, more subtle and complex types ([00:12:42]–[00:12:52]; p. 7). ⚠️ A, "high or low", is the trap: it plays on the **homonymy** with prosody on its own, a notion of phonology and phonetics that applies only to spoken language ([00:01:25]; p. 4), where pitch is high or low. B and C are not in the lesson.
+**Opzione:** positive or negative
+**Distrattori:**
+- high or low
+- total or partial
+- left or right
+
+**D:** ⚠️ According to the self-assessment test of lesson 20 (question 3), how are prima facie equivalents defined in corpus linguistics?
+**R:** **"Words or phrases in different languages that may seem equivalent due to formal superficial similarity"**: "in corpus linguistics, prima facie equivalents... are words or phrases in two or more languages that appear to be equivalent, which means direct translations of each other, due to formal superficial surface similarity" (transcript [00:10:31]–[00:10:36]; handout p. 6). They "require further investigation to confirm their actual functional equivalence" ([00:10:59]; p. 6). Example: *in caso di* and *in case of*. ⚠️ A and B play on the **Latin** of *prima facie*, which simply means "at first sight" ([00:10:36]; p. 6): the notion concerns any languages, not Latin. D (proverbs and sound patterns) is not in the lesson.
+**Opzione:** words or phrases in different languages that may seem equivalent due to formal superficial similarity
+**Distrattori:**
+- loan-words from Latin that have been incorporated in English vocabulary
+- technical terms in English that are also used in Latin and other classical languages
+- two proverbs in different languages with identical meaning but different sound patterns
+
+**D:** ⚠️ According to the self-assessment test of lesson 20 (question 4), why does semantic prosody differ from semantic preference?
+**R:** **"The typical collocates are not from the same semantic field"**: "the main difference between semantic prosody and semantic preference is that for the former the collocates **do not belong to a single well-defined clearly identifiable semantic field**. So in semantic preference you have the collocates which all belong to one semantic field" (transcript [00:09:50]–[00:10:11]; handout p. 6, which adds that they are not linked to each other by a network of semantic relations). The collocates of *give* clearly do not belong to the same semantic field (p. 7), and the lecturer says the same of those of *provide* ([00:13:40]–[00:13:47]). ⚠️ A and C are **mirror options** that cancel each other out: the lesson compares English and Italian throughout (*undergo* and *subire*, *provide* and *fornire*). D restricts semantic prosody to nouns, while most examples are verbs, *impressive* is an adjective and *largely* and *broadly* are adverbs ([00:21:58]–[00:22:31]; p. 9). ⚠️ D is word for word the key of question 2 of lesson 18 (colligation, the statement that is **not** true), and A almost that of question 4 of lesson 18: the distractors come from the test of lesson 18.
+**Opzione:** the typical collocates are not from the same semantic field
+**Distrattori:**
+- it is relevant only to English, but not to other languages
+- it applies to other languages, but not to English
+- it concerns only nouns, but not verbs
+
+**D:** ⚠️ According to the self-assessment test of lesson 20 (question 5), which linguistic phenomenon is part of Michael Hoey's theory of lexical priming?
+**R:** **"Textual colligation"**: lexical priming "also accounts for the fact that some words tend to be found preferentially in certain positions of text and discourse, a phenomenon that is known as textual colligation" (transcript [00:26:10]–[00:26:18]; handout p. 10): at the beginning, in the middle or at the end of texts, paragraphs or sentences ([00:26:35]–[00:26:44]; p. 10–11). B (textual coherence), C (semantic cohesion) and D (syntactic contrast) are not terms of the lesson. ⚠️ *Colligation* without the adjective, the second extended unit of meaning (lesson 18), concerns grammatical configurations, not positions in a text.
+**Opzione:** textual colligation
+**Distrattori:**
+- textual coherence
+- semantic cohesion
+- syntactic contrast
