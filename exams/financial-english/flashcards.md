@@ -3958,3 +3958,312 @@
 - is produced only in the humanities and social sciences, but not in engineering and life sciences
 - is created only in major research centres and laboratories at the Universities of Oxford and Cambridge
 - is never adapted or translated into other languages
+
+## Lezione 14 — The life cycle of terms
+
+**D:** ⚠️ What drives the creation and development of terminology, according to lesson 14?
+**R:** "Terminology is created and developed as part of a **continuous process** driven by **scientific discovery and progress**, **technological innovation**, **expert communication** and **international integration**" ([00:00:25]; handout p. 4, with the same four drivers in the same order and the international integration "of the various systems of knowledge"). ⚠️ Terminology develops **bottom-up**, and **no single official authority or body** decides when terms become meaningful ([00:05:06]–[00:05:22]; p. 5): the political preference of governments, distractor A of question 1 of the test, is not a driver.
+**Opzione:** A continuous process driven by scientific discovery and progress, technological innovation, expert communication and international integration.
+**Distrattori:**
+- A continuous process driven by scientific discovery and progress, technological innovation, expert communication and the political preferences of governments.
+- The process of becoming old, the process of falling out of use.
+- A natural phenomenon due to languages being living entities, which over time may contribute to the erosion of the vitality of a discipline.
+
+**D:** ⚠️ Why were Latin and Greek the basis of scientific terminology, and do they still provide material for new terms, according to lesson 14?
+**R:** Terminology "was substantially based on **Latin and Greek words** and subsequently **roots** of Latin and Greek words" ([00:00:40]), "as these were the **languages of research, scholarship, knowledge creation, scientific publications and teaching** in previous centuries" ([00:01:15]). "For a long time, Latin and Greek have provided a set of **roots, prefixes and suffixes** to create new words and terms and **continue to do so today**, for example in the specialized terminology of **medicine** and many other disciplines" ([00:01:48]). The handout says "for a long time and often still today", without the medicine example (p. 4). ⚠️ The trend towards coining terms directly in English coexists with classical roots: "many terms **retain** their classical roots" ([00:06:50]; p. 6).
+**Opzione:** They were the languages of research, scholarship, knowledge creation, scientific publications and teaching in previous centuries; their roots, prefixes and suffixes are still used today to create new terms, for example in medicine.
+**Distrattori:**
+- They were the languages of research, scholarship, knowledge creation, scientific publications and teaching in previous centuries; their roots, prefixes and suffixes are no longer used today, as English has replaced them.
+- Borrowed words and terms may eventually replace the native specialised vocabulary; sometimes a borrowed term can become more popular than its native equivalent, which then becomes obsolete, for instance due to perceived prestige.
+- Many use it as their primary work language, or to communicate discoveries and disseminate results: it supports the global communication of highly internationalised scientific fields, also for scientists from non-English-speaking countries.
+
+**D:** ⚠️ What does using roots from classical languages contribute to, according to lesson 14?
+**R:** "Using roots from classical languages contributes to **a more universal linguistic and conceptual framework**, helping **international scientists to communicate more effectively**" ([00:01:34]). The handout speaks of frameworks that are more universal, more understandable and homogeneous, and calls this **the main reason** why Latin and Greek have provided prefixes and suffixes (affixes) and roots for specialised terms (p. 4).
+**Opzione:** A more universal linguistic and conceptual framework, helping international scientists to communicate more effectively.
+**Distrattori:**
+- A more exclusive linguistic and conceptual framework, restricting effective communication to scientists who know Latin and Greek.
+- Terminology, as a component of specialised language, tends towards simplification, so there is constant pressure for it to be more simplified and more efficient in serving communicative purposes.
+- For example in historical contexts or in literature, to refer to the past, or by traditionalist, conservative groups of scholars or scientists who see no reason to change or update terminology.
+
+**D:** ⚠️ Which drivers of modern terminology does lesson 14 present?
+**R:** 1) "The **milestones of scientific progress**, for example **new discoveries, novel concepts and unprecedented knowledge**, require new words, which are terms **both during their development** and **to stabilize**, to confirm, if you like, their acquisition and enable their communication, particularly in fields that are developing rapidly today, like **computer science and artificial intelligence**" ([00:02:15]–[00:02:38]); 2) "**New technologies, tools, methods, theories, scientific protocols, etc.** are major drivers for new terms. They initially appear among experts and some of them then spread to the broader public" ([00:02:48]–[00:02:58]); 3) "**International integration and global communication** play a role today as scientific terms are shared not only via English but also across languages" ([00:03:06]) (handout p. 4–5, which adds the failures of scientific progress beside its successes, and says that international integration matters "more than in the past").
+**Opzione:** The milestones of scientific progress, such as new discoveries, novel concepts and unprecedented knowledge; new technologies, tools, methods, theories, scientific protocols, etc.; international integration and global communication.
+**Distrattori:**
+- The milestones of scientific progress, such as new discoveries, novel concepts and unprecedented knowledge; new technologies, tools, methods, theories, scientific protocols, etc.; national isolation and local communication.
+- Terms tend to be no longer needed and used, due to differences in practices, beliefs and social and cultural structures that make them gradually irrelevant.
+- The term does not disappear entirely, but its meaning changes over time, becoming obsolete in its original sense, which is replaced by a new meaning.
+
+**D:** ⚠️ How are scientific terms shared today through international integration and global communication, according to lesson 14?
+**R:** "International integration and global communication play a role today as scientific terms are shared **not only via English** but **also across languages** through **direct borrowing, calquing, adaptation and translation**" ([00:03:06]; handout p. 4–5, «prestiti diretti, calchi, adattamenti e traduzioni»). The transcript writes "calking".
+**Opzione:** Not only via English, but also across languages, through direct borrowing, calquing, adaptation and translation.
+**Distrattori:**
+- Only via English, without being shared across languages through direct borrowing, calquing, adaptation or translation.
+- Not only helpful, but also an integral part of achieving, describing and communicating progress in the understanding of a discipline.
+- The process of becoming old, the process of falling out of use.
+
+**D:** ⚠️ Which ways and processes of creating new scientific terms does lesson 14 list?
+**R:** "There are various ways and processes through which new scientific terms are created, **including** the following" ([00:03:29]): 1) **neologisms**, "when scientists create new words to indicate materials, objects, concepts and theories" ([00:03:37]); 2) "many modern terms are **created directly from English words or phrases** reflecting new concepts and technologies and can be adapted to other languages" ([00:03:48]); 3) "**acronyms and abbreviations** can be coined for new techniques or devices" ([00:04:01]); 4) **hybrid terms**, "created by combining existing words or parts of existing words, including through affixes, as in the cases of biotechnology and nanotechnologies" ([00:04:08]) (handout p. 5, same order, «tra cui»). ⚠️ The list is open. The repetition of identical syllables is distractor A of question 2 of the test.
+**Opzione:** Neologisms; terms created directly from English words or phrases, adaptable to other languages; acronyms and abbreviations for new techniques or devices; hybrid terms, combining existing words or parts of words (biotechnology, nanotechnology).
+**Distrattori:**
+- Neologisms; terms created directly from English words or phrases, adaptable to other languages; acronyms and abbreviations for new techniques or devices; hybrid terms, created by repeating identical syllables (biotechnology, nanotechnology).
+- For example in historical contexts or in literature, to refer to the past, or by traditionalist, conservative groups of scholars or scientists who see no reason to change or update terminology.
+- It can impede understanding and communication for non-experts, as for patients without medical training trying to make sense of a diagnosis formulated by a doctor using technical terms.
+
+**D:** ⚠️ What are hybrid terms, and which examples does lesson 14 give?
+**R:** "Hybrid terms specifically occur when new words are created by **combining existing words or parts of existing words**, including through **affixes**, as in the cases of **biotechnology** and **nanotechnologies**, among many other examples" ([00:04:08]; handout p. 5, "for example through the use of affixes"). ⚠️ They are not created from scratch: lesson 11 calls a word created from scratch a **coinage or neologism**.
+**Opzione:** New words created by combining existing words or parts of existing words, including through affixes, as in biotechnology and nanotechnology.
+**Distrattori:**
+- New words created from scratch, not based on existing words or parts of existing words, as in biotechnology and nanotechnology.
+- The term does not disappear entirely, but its meaning changes over time, becoming obsolete in its original sense, which is replaced by a new meaning.
+- As terms have served their purpose, they may be replaced by others that better reflect the current, latest state of the art and the newest discoveries.
+
+**D:** ⚠️ Between which opposing needs is there a tension in specialised terminology, and what does standardisation mean, according to lesson 14?
+**R:** "There's a **tension** in specialized terminology between **evolution and standardization**" ([00:04:28]): "the opposing contrasting needs of **evolution, namely innovation**, and **standardization**, which means **the stabilization of recognized forms that become permanent and finally officially accepted as terms** within a language" ([00:04:40]). The handout defines standardisation as the systematic, explicit and shared organisation of newly acquired knowledge, as reflected in terminology. It stabilises the recognised forms of new terms definitively and permanently, "at least as long as there is a need" for them, and the two tendencies are divergent but "in a sense complementary" (p. 5). Question 4 of the test: "innovation and standardisation".
+**Opzione:** Between evolution, namely innovation, and standardisation, which means the stabilisation of recognised forms that become permanent and finally officially accepted as terms within a language.
+**Distrattori:**
+- Between evolution, namely standardisation, and innovation, which means the stabilisation of recognised forms that become permanent and finally officially accepted as terms within a language.
+- Insofar as they are the linguistic reflection of expert knowledge, terms have life cycles of different lengths: some last very long, while others emerge very quickly and may fall out of use equally rapidly and eventually disappear.
+- Particularly under the pressure of making room for new products and new technologies, due for instance to commercial interests, as when new brand names are heavily pushed in public discourse by advertisements and press releases.
+
+**D:** ⚠️ What is terminology about, and does it typically develop bottom-up or top-down, according to lesson 14?
+**R:** "Terminology is about **systematically developing and using vocabulary consistently**, typically in a **bottom-up process driven by scientific practice rather than top-down**" ([00:05:06]; handout p. 5). ⚠️ Lesson 06 describes standard varieties as driven bottom-up by individuals **and** supported top-down by formal bodies; for terminology the lecturer adds that there is **no single official authority** ([00:05:22]).
+**Opzione:** Systematically developing and using vocabulary consistently, typically in a bottom-up process driven by scientific practice rather than top-down.
+**Distrattori:**
+- Systematically developing and using vocabulary consistently, typically in a top-down process driven by official bodies rather than bottom-up.
+- Both as a reflection and as an instigator of innovative scientific, educational and professional practices in all scientific fields.
+- Terminology, as a component of specialised language, tends towards simplification, so there is constant pressure for it to be more simplified and more efficient in serving communicative purposes.
+
+**D:** ⚠️ Who decides when terms become scientifically and linguistically meaningful, according to lesson 14?
+**R:** "There is **no single official authority or body** that can decide when terms become scientifically and linguistically meaningful. This happens as a **spontaneous, self-regulated process** among the members of an **expert community**" ([00:05:22]–[00:05:33]). The handout speaks of an authority "with the investiture and the power" to decide, and of a scientific and expert community, "as well as a linguistic one" (p. 5). ⚠️ This rules out the governments of question 1 and the British government and monarchy of question 3 of the test.
+**Opzione:** No single official authority or body: it happens as a spontaneous, self-regulated process among the members of an expert community.
+**Distrattori:**
+- A single official authority or body, which formally approves the terms proposed by the members of an expert community.
+- Many use it as their primary work language, or to communicate discoveries and disseminate results: it supports the global communication of highly internationalised scientific fields, also for scientists from non-English-speaking countries.
+- A natural phenomenon due to languages being living entities, which over time may contribute to the erosion of the vitality of a discipline.
+
+**D:** ⚠️ In which direction do scientific terms often evolve in their usage, and which examples does lesson 14 give?
+**R:** "Often a process takes place in which terms evolve **from a technical and specialized to common usage**, becoming part of everyday use" ([00:05:42]), "as is the case for the English terms **big data** or **quantum computing**" ([00:05:56]). Originally they were used only by "a small circle of experts"; today they appear in newspapers, TV news, radio broadcasts, blogs and casual conversations ([00:06:13], only in the lecture). ⚠️ The handout says **sometimes** («talvolta»), and adds that *big data* stays unchanged in Italian, while *quantum computing* can be rendered as *informatica quantistica* (p. 5–6).
+**Opzione:** From technical and specialised to common usage, becoming part of everyday use, as with big data and quantum computing.
+**Distrattori:**
+- From common to technical and specialised usage, ceasing to be part of everyday use, as with big data and quantum computing.
+- They were the languages of research, scholarship, knowledge creation, scientific publications and teaching in previous centuries; their roots, prefixes and suffixes are still used today to create new terms, for example in medicine.
+- Between evolution, namely innovation, and standardisation, which means the stabilisation of recognised forms that become permanent and finally officially accepted as terms within a language.
+
+**D:** ⚠️ What does the growing trend towards normalisation mean in the creation of terms, according to lesson 14?
+**R:** "In parallel to this, there is a **growing trend towards normalization**. This means that **while many terms retain their classical roots**, there is a trend towards **using local languages, particularly English, to coin terms directly**" ([00:06:43]–[00:06:50]; handout p. 6, "the local languages currently in use"). ⚠️ It is not the "codification and normalisation" of standard varieties in lesson 06.
+**Opzione:** While many terms retain their classical roots, there is a trend towards using local languages, particularly English, to coin terms directly.
+**Distrattori:**
+- While many terms are coined directly in local languages, particularly English, there is a trend towards returning to classical roots.
+- Insofar as they are the linguistic reflection of expert knowledge, terms have life cycles of different lengths: some last very long, while others emerge very quickly and may fall out of use equally rapidly and eventually disappear.
+- Socio-cultural change; technological innovation and scientific progress; language efficiency; borrowing; a borrowed term becoming more popular than its native equivalent; shifts in meaning; induced decline.
+
+**D:** ⚠️ What is creating a word to indicate something new, according to lesson 14?
+**R:** "Creating a word to indicate something new is **not only helpful** but it is **also an integral part** of **achieving, describing and communicating progress** in the understanding of a discipline" ([00:07:42]). Scientific terminology "encompasses words and expressions that are originally created to **name new discoveries or inventions** that become the **lexical labels** for them" ([00:07:26]). The handout has four verbs, achieving, understanding, describing and communicating the scientific progress of a discipline, and calls the act of naming things "an integral part of the process of scientific progress" (p. 6).
+**Opzione:** Not only helpful, but also an integral part of achieving, describing and communicating progress in the understanding of a discipline.
+**Distrattori:**
+- Helpful, but not an integral part of achieving, describing and communicating progress in the understanding of a discipline.
+- Not only via English, but also across languages, through direct borrowing, calquing, adaptation and translation.
+- A more universal linguistic and conceptual framework, helping international scientists to communicate more effectively.
+
+**D:** ⚠️ What did the term nanotechnology originally describe, and how did it spread, according to lesson 14?
+**R:** It was coined "to describe **precise engineering at the atomic level**" ([00:08:51]; handout p. 7). "After some time of usage **only among experts** within engineering the term and the concept that is expressed by the term became **familiar to the general public**, albeit with **some approximation**" ([00:09:03]): ordinary people use it "with some degree of flexibility and approximation" ([00:09:30]). The handout adds that it also spread to other languages, as the Italian *nanotecnologie* shows (p. 7). ⚠️ On the date the sources diverge: **around the mid-1970s** for the lecturer ([00:08:51]), **in 1970** for the handout (p. 7).
+**Opzione:** Precise engineering at the atomic level: after some time of usage only among experts, it became familiar to the general public, albeit with some approximation.
+**Distrattori:**
+- Precise engineering at the atomic level: after some time of usage among the general public, it became restricted to experts, who gave it a precise meaning.
+- Terms tend to be no longer needed and used, due to differences in practices, beliefs and social and cultural structures that make them gradually irrelevant.
+- Borrowed words and terms may eventually replace the native specialised vocabulary; sometimes a borrowed term can become more popular than its native equivalent, which then becomes obsolete, for instance due to perceived prestige.
+
+**D:** ⚠️ When was the term nanotechnology first coined, according to lesson 14?
+**R:** ⚠️ The sources diverge: "**around the mid-1970s**" for the lecturer ([00:08:51]), "**in 1970**" for the handout (p. 7). They agree that it was coined to describe precise engineering at the atomic level.
+
+**D:** ⚠️ What can the use of specialised jargon do for non-experts, and which example does lesson 14 give?
+**R:** "While terminology is **essential for communication among experts** in any sufficiently structured discipline and field, the use of **specialized jargon can impede understanding and communication for non-experts**" ([00:10:32]). The example: "**patients without medical training** trying to make sense of a **diagnosis** formulated by a doctor using technical terms" ([00:10:47]; handout p. 8, where such diagnoses may be completely obscure). Only the lecturer adds that the doctor "should accommodate for these challenges" by using simpler, more everyday language ([00:11:18]).
+**Opzione:** It can impede understanding and communication for non-experts, as for patients without medical training trying to make sense of a diagnosis formulated by a doctor using technical terms.
+**Distrattori:**
+- It makes understanding and communication easier for non-experts, as for patients without medical training trying to make sense of a diagnosis formulated by a doctor using technical terms.
+- While many terms retain their classical roots, there is a trend towards using local languages, particularly English, to coin terms directly.
+- Factors involving cultural sensitivities, technological advancements and the natural evolution of language; calques, translations, borrowings and loanwords from other languages can also replace native terms, or at any rate coexist with them.
+
+**D:** ⚠️ Through which avenues does naming things help to organise and manage knowledge, according to lesson 14?
+**R:** "Naming things, which means **assigning conventional lexical labels** that are used to refer to objects, concepts and notions, performs a very important function in the **organization and management of knowledge**, especially new knowledge" ([00:11:35]), "particularly through the following avenues" ([00:11:53]; the handout says "for example"): 1) "the **control** that is exercised over the subject matter, also giving the perception that knowledge in that area is managed as it is created with a clear organization" ([00:11:59]); 2) "**giving shape to reality** in a way that is communicated and shared with others" ([00:12:14]); 3) it "helps people to **deal with problems and solve challenges** within the area" ([00:12:31]); 4) "creating **linguistic and conceptual connections** that foster progress **also across disciplines**" ([00:12:41]) (handout p. 8, same order; under 2 it adds teaching, especially at university).
+**Opzione:** Control over the subject matter, giving the perception that knowledge is managed as it is created with a clear organisation; giving shape to reality in a way that is communicated and shared with others; helping people to deal with problems and solve challenges; creating linguistic and conceptual connections that foster progress, also across disciplines.
+**Distrattori:**
+- Control over the subject matter, giving the perception that knowledge is managed as it is created with a clear organisation; giving shape to reality in a way that is communicated and shared with others; helping people to deal with problems and solve challenges; keeping each discipline separate, avoiding connections with other fields.
+- Socio-cultural change; technological innovation and scientific progress; language efficiency; borrowing; a borrowed term becoming more popular than its native equivalent; shifts in meaning; induced decline.
+- The milestones of scientific progress, such as new discoveries, novel concepts and unprecedented knowledge; new technologies, tools, methods, theories, scientific protocols, etc.; international integration and global communication.
+
+**D:** ⚠️ Which purposes does the use of disciplinary terminology serve, according to lesson 14?
+**R:** 1) "**Precision** … refers to the **concise and specific reference to new and complex concepts**" ([00:13:18]); 2) "**classification and standardization** … refers to **locating new findings in relation to past knowledge** and **establishing them as true and widely accepted** in a field, so that knowledge can progress" ([00:13:27]–[00:13:33]); 3) "**specialized communication** is supported and served effectively also for the purposes of **dissemination of results** and to **enable collaboration**" ([00:13:49]) (handout p. 8–9, "including the following"; it adds **didactic purposes**, passing on knowledge to university students).
+**Opzione:** Precision, the concise and specific reference to new and complex concepts; classification and standardisation, locating new findings in relation to past knowledge and establishing them as true and widely accepted; specialised communication, also for the dissemination of results and to enable collaboration.
+**Distrattori:**
+- Precision, the concise and specific reference to new and complex concepts; classification and standardisation, locating new findings in relation to past knowledge and establishing them as true and widely accepted; specialised communication, restricted to experts and kept apart from the dissemination of results.
+- The milestones of scientific progress, such as new discoveries, novel concepts and unprecedented knowledge; new technologies, tools, methods, theories, scientific protocols, etc.; international integration and global communication.
+- Neologisms; terms created directly from English words or phrases, adaptable to other languages; acronyms and abbreviations for new techniques or devices; hybrid terms, combining existing words or parts of words (biotechnology, nanotechnology).
+
+**D:** ⚠️ What role does English play for scientists around the world today, according to lesson 14?
+**R:** "Many scientists around the world today use **English as their primary work language** or as the language through which they need to **communicate discoveries and disseminate scientific results**. English supports the **global communication of highly internationalized scientific fields**" ([00:14:26]–[00:14:42]), "even though the scientists … come from all sorts of national linguistic and cultural backgrounds, including from **non-English speaking countries**" ([00:14:48]). The handout says "mainly, though not exclusively", and in many cases the language required "in the absence of other equally effective options" (p. 9). Question 3 of the test: "it is vital to support communication among experts internationally".
+**Opzione:** Many use it as their primary work language, or to communicate discoveries and disseminate results: it supports the global communication of highly internationalised scientific fields, also for scientists from non-English-speaking countries.
+**Distrattori:**
+- Many use it as their primary work language, or to communicate discoveries and disseminate results: it supports the global communication of highly internationalised scientific fields, but only for scientists from English-speaking countries.
+- Particularly under the pressure of making room for new products and new technologies, due for instance to commercial interests, as when new brand names are heavily pushed in public discourse by advertisements and press releases.
+- They were the languages of research, scholarship, knowledge creation, scientific publications and teaching in previous centuries; their roots, prefixes and suffixes are still used today to create new terms, for example in medicine.
+
+**D:** ⚠️ What does the evolution of scientific terminology, especially in English, act as, according to lesson 14?
+**R:** "The evolution of scientific terminology, especially in English, acts **as a reflection and as an instigator** of innovative **scientific, educational and professional practices** in all scientific fields" ([00:15:33]). The handout says a reflection and a push for innovative **scientific and educational** practices (p. 9). Just before, "language is key to marking the achievement of and adaptation to new knowledge", primarily through specialised terminology ([00:15:07]–[00:15:13]).
+**Opzione:** Both as a reflection and as an instigator of innovative scientific, educational and professional practices in all scientific fields.
+**Distrattori:**
+- As a reflection, but not as an instigator, of innovative scientific, educational and professional practices in all scientific fields.
+- Systematically developing and using vocabulary consistently, typically in a bottom-up process driven by scientific practice rather than top-down.
+- No single official authority or body: it happens as a spontaneous, self-regulated process among the members of an expert community.
+
+**D:** ⚠️ Which challenges associated with disciplinary terminology does lesson 14 list?
+**R:** "Here I've just listed **a few** of them" ([00:16:21]): 1) "**ambiguity and inconsistency**, which are due for example to terms that have **different meanings in various contexts** which can create confusion or misunderstandings" ([00:16:31]); 2) "the **opposite process** is also problematic", where "different scientists, **schools of thought** or **theoretical frameworks** use **different, competing terms** to refer effectively to the **same or to very similar concepts**" ([00:16:44]–[00:16:48]) (handout p. 9–10, "including the following"). As a result "there is a **lack of standardization** that can give rise, at least potentially, to some **inconsistent or inaccurate uses** of the terminology", which can hinder correct information exchange ([00:17:13]–[00:17:26]; p. 10). ⚠️ Inconsistency is distractor B of question 4 of the test: a challenge, not something important to the creation of terms.
+**Opzione:** Ambiguity and inconsistency, due for example to terms with different meanings in various contexts; and the opposite process, where different scientists, schools of thought or theoretical frameworks use different, competing terms for the same or very similar concepts.
+**Distrattori:**
+- Ambiguity and inconsistency, due for example to terms with different meanings in various contexts; and the opposite process, where different scientists, schools of thought or theoretical frameworks agree on a single term for each concept.
+- A continuous process driven by scientific discovery and progress, technological innovation, expert communication and international integration.
+- Precise engineering at the atomic level: after some time of usage only among experts, it became familiar to the general public, albeit with some approximation.
+
+**D:** ⚠️ Why is maintaining and updating terminologies a complex challenge, and what limits fragmentation, according to lesson 14?
+**R:** "Fast technological progress and new discoveries mean that terminology must **constantly be created and updated**" ([00:17:43]). "Maintaining and updating terminologies … represents a **complex challenge** due to the ongoing evolution that is **distributed among many places around the world** and in that sense **English brings everything together**" ([00:17:58]). Fragmentation "is avoided in its most important adverse effects **partly** because of the **unifying role of English** as the language that more than any other at present brings together international scientists at conferences, in publications, at universities" ([00:18:16]). The handout calls English the glue of these phenomena, which lets the scientific community avoid **excessive** fragmentation (p. 10).
+**Opzione:** The ongoing evolution is distributed among many places around the world; fragmentation is avoided in its most important adverse effects partly because of the unifying role of English, which brings international scientists together.
+**Distrattori:**
+- The ongoing evolution is distributed among many places around the world; fragmentation is avoided in its most important adverse effects partly because of a single official terminology authority, which brings international scientists together.
+- From technical and specialised to common usage, becoming part of everyday use, as with big data and quantum computing.
+- New words created by combining existing words or parts of existing words, including through affixes, as in biotechnology and nanotechnology.
+
+**D:** ⚠️ What does obsolescence mean, according to the lecturer of lesson 14?
+**R:** "Obsolescence is a fairly difficult formal term, but it will be quite similar to Italian. It means **the process of becoming old, the process of falling out of use**" ([00:19:05]–[00:19:11], only in the lecture; the handout uses the term in the title of §4, p. 11).
+**Opzione:** The process of becoming old, the process of falling out of use.
+**Distrattori:**
+- The process of becoming established, the process of entering common use.
+- The primary, typically more literal, meaning of words.
+- One or more letters added to the end of an existing word to derive a new word.
+
+**D:** ⚠️ What life cycles do terms have, and why, according to lesson 14?
+**R:** "Insofar as they are the **linguistic reflection of expert knowledge**, terms have **life cycles of different lengths**, of different durations, as would be the case to many products and to many artifacts that we use in our everyday lives" ([00:19:24]). "Some terms **last very long** within one or more disciplines …, while others **emerge very quickly** and may **fall out of favour and out of use equally rapidly** and eventually disappear" ([00:19:42]). ⚠️ The lecturer speaks of the "**transient nature** of terminology" ([00:19:18]); the handout says that terminology has a **permanent** nature, since it fixes and reflects the consensus of a self-regulating scientific community, but **at the same time** transient features, since it must reflect the updates of experts' knowledge, and that some terms remain in use for many generations (p. 11).
+**Opzione:** Insofar as they are the linguistic reflection of expert knowledge, terms have life cycles of different lengths: some last very long, while others emerge very quickly and may fall out of use equally rapidly and eventually disappear.
+**Distrattori:**
+- Insofar as they are the linguistic reflection of expert knowledge, terms all have life cycles of the same length: they emerge, remain in use for a fixed period and then disappear.
+- A more universal linguistic and conceptual framework, helping international scientists to communicate more effectively.
+- It can impede understanding and communication for non-experts, as for patients without medical training trying to make sense of a diagnosis formulated by a doctor using technical terms.
+
+**D:** ⚠️ Due to which factors do terms become obsolete, and what role does the interaction across languages play, according to lesson 14?
+**R:** "Terms become obsolete and finally disappear from use due to **a variety of factors** which involve **cultural sensitivities, technological advancements and the natural evolution of language**" ([00:19:58]). "The **interaction across multiple languages** also plays a role, for example due to **calques, translations, borrowings and loanwords** from other languages that **can replace**, sometimes or at any rate **coexist with, native terms**" ([00:20:11]). The handout speaks of interacting factors, "for example" linguistic and cultural sensitivities, technological advances and the natural evolution of human languages, and of native terms replaced "(in particular in English)" (p. 11).
+**Opzione:** Factors involving cultural sensitivities, technological advancements and the natural evolution of language; calques, translations, borrowings and loanwords from other languages can also replace native terms, or at any rate coexist with them.
+**Distrattori:**
+- Factors involving cultural sensitivities, technological advancements and the natural evolution of language; calques, translations, borrowings and loanwords from other languages can never replace native terms, only coexist with them.
+- Not only helpful, but also an integral part of achieving, describing and communicating progress in the understanding of a discipline.
+- Systematically developing and using vocabulary consistently, typically in a bottom-up process driven by scientific practice rather than top-down.
+
+**D:** ⚠️ Which main reasons behind the obsolescence and disappearance of terms does lesson 14 list, in order?
+**R:** "Some of the main reasons. Of course, there can also be other more specific reasons" ([00:21:03]–[00:21:07]): 1) **socio-cultural change** ([00:21:10]); 2) **technological innovation and scientific progress** ([00:21:33]); 3) **language efficiency** ([00:21:50]); 4) **borrowing** ([00:22:13]); 5) a **borrowed term** becoming **more popular** than its native equivalent, for perceived **prestige** ([00:22:38]); 6) **shifts in meaning** ([00:23:05]); 7) **induced decline** ([00:23:29]) (handout p. 11–12, same order). ⚠️ The list is open. Length in dictionaries, glossaries and Nobel Prize winners, the distractors of question 5 of the test, are not among them.
+**Opzione:** Socio-cultural change; technological innovation and scientific progress; language efficiency; borrowing; a borrowed term becoming more popular than its native equivalent; shifts in meaning; induced decline.
+**Distrattori:**
+- Socio-cultural change; technological innovation and scientific progress; growing language complexity; borrowing; a borrowed term becoming more popular than its native equivalent; shifts in meaning; induced decline.
+- Neologisms; terms created directly from English words or phrases, adaptable to other languages; acronyms and abbreviations for new techniques or devices; hybrid terms, combining existing words or parts of words (biotechnology, nanotechnology).
+- Between evolution, namely innovation, and standardisation, which means the stabilisation of recognised forms that become permanent and finally officially accepted as terms within a language.
+
+**D:** ⚠️ How does socio-cultural change make terms obsolete, according to lesson 14?
+**R:** "Terms may become obsolete as they tend to be **no longer needed and used** due to **differences in practices, beliefs, social, cultural structures** that make them **gradually irrelevant** and therefore no longer needed" ([00:21:15]). The handout says that the need to use them decreases after changes in practices, beliefs and **scientific**, social and cultural structures (p. 11).
+**Opzione:** Terms tend to be no longer needed and used, due to differences in practices, beliefs and social and cultural structures that make them gradually irrelevant.
+**Distrattori:**
+- Terms tend to be no longer needed and used, because practices, beliefs and social and cultural structures never change, which makes them gradually irrelevant.
+- Not only via English, but also across languages, through direct borrowing, calquing, adaptation and translation.
+- While many terms retain their classical roots, there is a trend towards using local languages, particularly English, to coin terms directly.
+
+**D:** ⚠️ Why do technological innovation and scientific progress make terms obsolete, according to lesson 14?
+**R:** "As terms have **served their purpose**, they may be **replaced by others** that better reflect the current, new, **latest state of the art** and the **newest discoveries**" ([00:21:33]; handout p. 11, "since terms serve communicative purposes").
+**Opzione:** As terms have served their purpose, they may be replaced by others that better reflect the current, latest state of the art and the newest discoveries.
+**Distrattori:**
+- As terms have served their purpose, they may be replaced by others that better reflect the earliest state of the art and the oldest discoveries.
+- No single official authority or body: it happens as a spontaneous, self-regulated process among the members of an expert community.
+- From technical and specialised to common usage, becoming part of everyday use, as with big data and quantum computing.
+
+**D:** ⚠️ Why is language efficiency a reason for the obsolescence of terms, according to lesson 14?
+**R:** "Terminology as a component of specialized language **tends towards simplification** and therefore there's constant pressure for terminology to be **more simplified and more efficient** in serving communicative purposes" ([00:21:50]). The handout says a component of language, which tends to simplification and **economy** (p. 11). ⚠️ The length of terms in dictionaries is distractor A of question 5 of the test, not this reason.
+**Opzione:** Terminology, as a component of specialised language, tends towards simplification, so there is constant pressure for it to be more simplified and more efficient in serving communicative purposes.
+**Distrattori:**
+- Terminology, as a component of specialised language, tends towards complexity, so there is constant pressure for it to be more elaborate and more detailed in serving communicative purposes.
+- Both as a reflection and as an instigator of innovative scientific, educational and professional practices in all scientific fields.
+- New words created by combining existing words or parts of existing words, including through affixes, as in biotechnology and nanotechnology.
+
+**D:** ⚠️ How can borrowing make native terms obsolete, and what role does prestige play, according to lesson 14?
+**R:** "When languages incorporate words and specialized terms from other languages, from outside, they may eventually **replace the native specialized vocabulary**. And Italian is very rich of these examples … borrowed from English" ([00:22:19]–[00:22:30]). "Sometimes a **borrowed term** can become **more popular or more widely used than its native equivalent**, with the latter … becoming **obsolete**, for instance due to **perceived prestige**, the sort of foreign word being perceived as **more elegant or more sophisticated**" ([00:22:38]). The handout calls them **prestige loans**, when foreign words express refinement and affectation (p. 11), with *meeting* for *riunione*, *network* for *rete*, *step* for *passo*, *performance* for *prestazione* (activity 2, p. 12). Lesson 03 defines prestige loans as foreign words used for stylistic effect.
+**Opzione:** Borrowed words and terms may eventually replace the native specialised vocabulary; sometimes a borrowed term can become more popular than its native equivalent, which then becomes obsolete, for instance due to perceived prestige.
+**Distrattori:**
+- Borrowed words and terms may eventually replace the native specialised vocabulary; sometimes a native term can become more popular than its borrowed equivalent, which then becomes obsolete, for instance due to perceived prestige.
+- Precise engineering at the atomic level: after some time of usage only among experts, it became familiar to the general public, albeit with some approximation.
+- The ongoing evolution is distributed among many places around the world; fragmentation is avoided in its most important adverse effects partly because of the unifying role of English, which brings international scientists together.
+
+**D:** ⚠️ What happens with shifts in meaning, as a reason for the obsolescence of terms, according to lesson 14?
+**R:** "Shifts in meaning occur when a term **does not disappear entirely**, but its **meaning changes**, evolves over time, **becoming obsolete in its original sense**, which is **replaced by a new meaning**. So in that sense, a word is kept, a word is maintained, but its meaning … changes and evolves over time" ([00:23:05]–[00:23:18]; handout p. 12, «scorrimenti di significato»). Lesson 11 presents semantic shift as a mechanism of lexicalisation (*awesome*).
+**Opzione:** The term does not disappear entirely, but its meaning changes over time, becoming obsolete in its original sense, which is replaced by a new meaning.
+**Distrattori:**
+- The term disappears entirely, while its original meaning survives over time, expressed by a new term that replaces it.
+- A continuous process driven by scientific discovery and progress, technological innovation, expert communication and international integration.
+- They include words with the same number of syllables and similar pronunciation.
+
+**D:** ⚠️ How can the decline in the use of some terms be induced, according to lesson 14?
+**R:** "The decline in the use of some terms may also be **induced**, particularly under the pressure of **making room for new products, new technologies**, due for instance to **commercial interests**" ([00:23:29]). "New terminology, **new brand names** for example, are so consistently and heavily pushed in public discourse, by **advertisements**, by **press releases**, that eventually they become widely used" ([00:23:43], only in the lecture). The handout speaks of an intentional attempt to favour the success of new products and alternative technologies, for commercial interests "only indirectly connected" to actual scientific progress and technological innovation (p. 12).
+**Opzione:** Particularly under the pressure of making room for new products and new technologies, due for instance to commercial interests, as when new brand names are heavily pushed in public discourse by advertisements and press releases.
+**Distrattori:**
+- Particularly under the pressure of keeping old products and technologies on the market, due for instance to commercial interests, as when established brand names are heavily pushed in public discourse by advertisements and press releases.
+- The ongoing evolution is distributed among many places around the world; fragmentation is avoided in its most important adverse effects partly because of the unifying role of English, which brings international scientists together.
+- The creation and appearance of new words in a language: it takes place when a concept, an idea or a notion acquires a word or phrase, which is thereby added to the official lexis.
+
+**D:** ⚠️ Where may obsolete terms still be used once they have fallen out of use, according to lesson 14?
+**R:** Their use "may still continue but confined for example in **historical context** or in **literature** to refer to the past" ([00:24:24]). "Otherwise terms that have generally fallen out of favor may continue to be used by scientific **traditionalist conservative groups** of scholars or scientists who **do not see a reason to change or update terminology**" ([00:24:38]–[00:24:45]), as a reaction to innovation. The handout speaks of a use that is no longer "organic", in historical reconstructions or literary works set in the past, and of groups that resist the adoption of new terms (p. 12).
+**Opzione:** For example in historical contexts or in literature, to refer to the past, or by traditionalist, conservative groups of scholars or scientists who see no reason to change or update terminology.
+**Distrattori:**
+- For example in historical contexts or in literature, to refer to the past, or by progressive groups of young scientists who want to update terminology.
+- Factors involving cultural sensitivities, technological advancements and the natural evolution of language; calques, translations, borrowings and loanwords from other languages can also replace native terms, or at any rate coexist with them.
+- As terms have served their purpose, they may be replaced by others that better reflect the current, latest state of the art and the newest discoveries.
+
+**D:** ⚠️ What is the eventual disappearance of terms, and what may it contribute to over time, according to lesson 14?
+**R:** "While the eventual disappearance of terms is a **natural phenomenon** due to **languages being living entities**, over time it may contribute to the **erosion of the vitality of a particular discipline**" ([00:25:05]). ⚠️ The handout makes the erosion conditional on the absence of a renewal of the "active" technical terms, and adds the decrease of the lexical and terminological heritage of the language (p. 13). Question 5 of the test: "language is a living entity that evolves".
+**Opzione:** A natural phenomenon due to languages being living entities, which over time may contribute to the erosion of the vitality of a discipline.
+**Distrattori:**
+- A natural phenomenon due to languages being living entities, which over time always strengthens the vitality of a discipline.
+- An artificial phenomenon imposed on languages from outside, which over time may contribute to the erosion of the vitality of a discipline.
+- They are seen as closely related to each other and interdependent, rather than as separate, independent systems.
+
+**D:** ⚠️ According to the self-assessment test of lesson 14 (question 1), what is terminology created and developed as a result of?
+**R:** **"The ongoing process of scientific discovery and progress"**: terminology "is created and developed as part of a continuous process driven by **scientific discovery and progress**, technological innovation, expert communication and international integration" ([00:00:25]; handout p. 4). The key gives the **first** of the four drivers. Distractors of the test: the governments of A clash with the bottom-up process, in which "there is no single official authority or body that can decide when terms become scientifically and linguistically meaningful" ([00:05:06]–[00:05:22]; p. 5); students who fail exams (C) and textbooks that need to sell more copies (D) are not drivers of terminology.
+**Opzione:** the ongoing process of scientific discovery and progress
+**Distrattori:**
+- the political preference of governments
+- university students who consistently fail exams
+- school textbooks that need to sell more copies
+
+**D:** ⚠️ According to the self-assessment test of lesson 14 (question 2), what is one typical element of terminological creation?
+**R:** **"The use of affixes of Latin and Greek origin"**: "for a long time, Latin and Greek have provided a set of **roots, prefixes and suffixes** to create new words and terms and continue to do so today" ([00:01:48]). At this point the lecturer says "roots, prefixes and suffixes", and the handout calls prefixes and suffixes together affixes («affissi», p. 4); the lecturer uses the word for hybrid terms, created "through affixes" ([00:04:08]). Classical roots make for "a more universal linguistic and conceptual framework" ([00:01:34]). Distractors of the test: repeating identical syllables (A) is not one of the ways of creating terms, which are neologisms, terms from English words, acronyms and abbreviations, and hybrid terms ([00:03:37]–[00:04:08]; p. 5); terms name new discoveries and concepts for experts, so being easy for the elderly (B) or familiar to the young (C) is beside the point.
+**Opzione:** the use of affixes of Latin and Greek origin
+**Distrattori:**
+- the repetition of identical syllables
+- words that are easy to understand for elderly people
+- words that young people already know and use
+
+**D:** ⚠️ According to the self-assessment test of lesson 14 (question 3), which statement about specialised terminology in English is true?
+**R:** **"It is vital to support communication among experts internationally"**: "English supports the **global communication** of highly internationalized scientific fields" ([00:14:42]), and "given its status as the global vehicle of knowledge and research, English plays a **vital role** in this area" ([00:15:59]; handout p. 9). Distractors of the test: B and C are the same option with a different authority, but there is "no single official authority or body" that decides on terms ([00:05:22]; p. 5). D reverses the lesson: English brings together scientists from all over the world, including "from non-English speaking countries" ([00:14:48]), "at conferences, in publications, at universities" ([00:18:16]; p. 10).
+**Opzione:** it is vital to support communication among experts internationally
+**Distrattori:**
+- it requires formal approval by the British government
+- it requires formal approval by the British monarchy
+- it is used only within the Member States of the European Union, but not elsewhere
+
+**D:** ⚠️ According to the self-assessment test of lesson 14 (question 4), which elements are particularly important with respect to the creation of specialised terminology?
+**R:** **"Innovation and standardisation"**: "there's a tension in specialized terminology between evolution and standardization", the "opposing contrasting needs of **evolution, namely innovation**, and **standardization**" ([00:04:28]–[00:04:40]; handout p. 5). The question is tagged with §3, but its key is in §2. Distractors of the test: **inconsistency** (B) is one of the **challenges** of disciplinary terminology, together with ambiguity ([00:16:31]; p. 9); secrecy (A), vagueness and subjectivity (D) are the opposite of the precision and the specialised communication that terminology serves ([00:13:18]–[00:13:49]; p. 8–9).
+**Opzione:** innovation and standardisation
+**Distrattori:**
+- creativity and secrecy
+- obscurity and inconsistency
+- vagueness and subjectivity
+
+**D:** ⚠️ According to the self-assessment test of lesson 14 (question 5), why may terms become obsolete and fall out of use?
+**R:** **"Scientists gradually stop using them, due to the fact that language is a living entity that evolves"**: terms become obsolete "due to a variety of factors which involve cultural sensitivities, technological advancements and the **natural evolution of language**" ([00:19:58]), and "the eventual disappearance of terms is a **natural phenomenon** due to **languages being living entities**" ([00:25:05]; handout p. 11–13). Distractors of the test: none is among the reasons the lesson lists, from socio-cultural change to induced decline ([00:21:10]–[00:23:29]; p. 11–12). Language efficiency pushes terminology towards simplification, but the length of terms in dictionaries (A) is not the point.
+**Opzione:** scientists gradually stop using them, due to the fact that language is a living entity that evolves
+**Distrattori:**
+- they are too long to be comfortably written in dictionaries
+- they are found only in monolingual glossaries, but not in multilingual ones
+- they are used too often by Nobel Prize winners in their lectures
