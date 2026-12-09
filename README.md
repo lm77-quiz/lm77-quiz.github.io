@@ -9,7 +9,7 @@ curriculum *Banking and Finance*, giocabili nel browser: <https://lm77-quiz.gith
 - **Econometria Finanziaria e Finanza empirica** — 1164 flashcard
 - **Analisi dei Mercati Finanziari** — 1310 flashcard
 - **Tecnologia Blockchain e diritto del Fintech** — 1086 flashcard
-- **Financial English** — 341 flashcard
+- **Financial English** — 419 flashcard
 
 ## Come si usa
 

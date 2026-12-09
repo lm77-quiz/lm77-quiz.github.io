@@ -2731,3 +2731,626 @@
 - they are clearly divided into discreet and well-defined separate categories
 - with regard to register, the concepts of field and tenor concern the age and gender of the speaker, respectively
 - context is irrelevant to the identification and definition of registers
+
+## Lezione 10 — Genres and text types
+
+**D:** ⚠️ Compared with oral texts, what tendencies do written texts show as regards formality, vocabulary, rules and the presentation of information, according to lesson 10?
+**R:** Written texts "have a **tendency towards formality**, using **more precise, widely accepted vocabulary**, and **closely following grammatical and syntactic rules**, in the majority of cases by and large" (transcript [00:00:26]). "Information is presented in a **structured and organized way**, with carefully formulated sentences aiming for clear and logical order" ([00:00:42]). The handout speaks of vocabulary widely accepted in the standard varieties, links the structure to the prepared and planned nature of written texts, and notes that these features are general, since much depends on the skills and commitment of individual authors (p. 4). ⚠️ "Not particularly structured or organized" is the trap of question 1 of the test: it is spoken texts that are "less structured and more spontaneous" ([00:02:50]; p. 5).
+**Opzione:** A tendency towards formality, with more precise, widely accepted vocabulary, closely following grammatical and syntactic rules; information is presented in a structured and organised way.
+**Distrattori:**
+- A tendency towards formality, with more precise, widely accepted vocabulary, closely following grammatical and syntactic rules; information is not particularly structured or organised.
+- More informal and conversational, often with simpler words, a more limited vocabulary and occasionally slang; very often less structured and more spontaneous, tending to use shorter, less complex sentences.
+- A group of people who use language similarly in related communicative events.
+
+**D:** ⚠️ Compared with written texts, what tendencies do spoken texts show as regards formality, vocabulary, structure and sentences, according to lesson 10?
+**R:** Spoken texts "tend to be **more informal and more conversational**, often using **simpler words, more limited vocabulary** and possibly **occasionally also slang**" (transcript [00:02:33]). "Very often spoken or oral texts are **less structured and more spontaneous** than written texts and they tend to use **shorter, less complex sentences**" ([00:02:50]). Very often, depending on the situation, they "can be **improvised** with **self-corrections** and possibly some relatively disorganized structures", as in a dialogue among friends of a very informal nature ([00:03:23]–[00:03:37]). The handout hedges: **often (though not always)** informal and conversational, usually less structured, more spontaneous and **less controlled** (p. 4–5). ⚠️ In question 1 of the test these features, made absolute ("**only** short common words", "**always** more informal"), are offered for written texts.
+**Opzione:** More informal and conversational, often with simpler words, a more limited vocabulary and occasionally slang; very often less structured and more spontaneous, tending to use shorter, less complex sentences.
+**Distrattori:**
+- More informal and conversational, often with simpler words, a more limited vocabulary and occasionally slang; very often more structured and less spontaneous, tending to use longer, more complex sentences.
+- A tendency towards formality, with more precise, widely accepted vocabulary, closely following grammatical and syntactic rules; information is presented in a structured and organised way.
+- Scientific research articles, business reports, legal documents, recipes, news reports, essays and advertisements.
+
+**D:** ⚠️ Due to the lack of context and face-to-face interaction, what do written texts rely on, according to lesson 10?
+**R:** "Due to the **lack of context and face-to-face interaction**, **strong reliance is made on words** to express meanings with the support of **chapters, headings, paragraphs, layouts and graphics** for clear presentation", additional elements "that accompany, support and clarify the verbal linguistic information" (transcript [00:00:54]). The handout attributes the lack of context and of direct interaction to the **asynchronicity** of written texts, and lists chapters, paragraphs, titles and subtitles, graphic layout and any tables and graphs (p. 4). ⚠️ **Non-verbal cues** such as tone of voice, facial expressions and body language are the advantage of **spoken** texts ([00:03:04]; p. 5). Layout, typographic conventions, punctuation and paragraphs are the wrong options B and C of question 2 of the test.
+**Opzione:** Strong reliance on words to express meanings, with the support of chapters, headings, paragraphs, layouts and graphics for clear presentation.
+**Distrattori:**
+- Strong reliance on words alone to express meanings, without the support of chapters, headings, paragraphs, layouts and graphics.
+- Non-verbal cues, like tone of voice, facial expressions and body language, which add layers of meaning to what is being said.
+- Categories of oral or written language samples, which are organised according to their main purpose and key features.
+
+**D:** What does the writer of a written text have time for, according to lesson 10?
+**R:** "The writer has **time for planning changes** if he or she is not happy about something. They can **rewrite a word, a sentence, or a whole passage** to make improvements and to **revise, to proofread** their text" (transcript [00:01:18]–[00:01:25]). For the handout it is of **crucial importance** that, in principle, the writer has the time and the opportunity to prepare, change, improve and revise the text **before sending or sharing it**, by any medium, paper or printed, digital or electronic (p. 4). ⚠️ Spoken texts, instead, can be improvised, with **self-corrections** made while speaking ([00:03:23]; p. 5).
+**Opzione:** Time for planning changes: they can rewrite a word, a sentence or a whole passage to make improvements, and revise and proofread their text.
+**Distrattori:**
+- No time for planning changes: once written, a word, a sentence or a whole passage cannot be rewritten, revised or proofread.
+- Several people collaborate in the same communicative action, also exchanging roles, so that the interaction is managed jointly, not unilaterally.
+- They are flexible and can evolve: discourse community members can adopt the standard norms or deviate from them, creating new genres or subgenres.
+
+**D:** ⚠️ What is lexical density, and which texts tend to display a higher degree of it, according to lesson 10?
+**R:** "A technical concept in **quantitative linguistics** that means that **more content words are used relative to grammatical words**" (transcript [00:01:38]). "Content words or semantic words are typically **nouns, verbs, adjectives**. In contrast, grammatical or functional words are **articles, prepositions, pronouns**" ([00:01:51]–[00:01:59]). "Written texts tend to display a **higher degree of lexical density** … compared with oral or spoken text" ([00:02:07]–[00:02:26]); spoken texts "generally have **lower lexical density**", proportionately more grammatical or functional words over content or semantic words ([00:03:44]). The handout says "as a rule and on average" and gives only articles and prepositions as grammatical words (p. 4–5); quantitative linguistics is only in the lecture. ⚠️ Higher lexical density is part of the key of question 1 of the test (written texts) and is the trap of question 2 (offered for face-to-face speech).
+**Opzione:** More content words (nouns, verbs, adjectives) relative to grammatical words (articles, prepositions, pronouns); written texts tend to display a higher degree of it than spoken texts.
+**Distrattori:**
+- More content words (nouns, verbs, adjectives) relative to grammatical words (articles, prepositions, pronouns); spoken texts tend to display a higher degree of it than written texts.
+- Texts that combine a number of the features of the main text types.
+- Language variation, varieties and evolution.
+
+**D:** ⚠️ What advantage do spoken texts have over written texts to add layers of meaning, according to lesson 10?
+**R:** "Spoken text have the advantage of **non-verbal cues**, non-verbal indicators like **tone of voice, facial expressions, body language**, etc. to **add layers of meaning** to what is being said, to the actual language as such" (transcript [00:03:04]–[00:03:16]). The handout calls them **paralinguistic** tools that accompany and complete verbal meaning, and lists **volume** and tone of voice, facial expressions, body language, **gestures**, «ecc.» (p. 5): volume and gestures are only in the handout. This is the key of question 2 of the test. ⚠️ Layout, typographic conventions, punctuation and paragraphs support **written** texts ([00:00:54]; p. 4).
+**Opzione:** Non-verbal cues, like tone of voice, facial expressions and body language, which add layers of meaning to what is being said.
+**Distrattori:**
+- Layout and typographic conventions, like headings, paragraphs and punctuation, which add layers of meaning to what is being said.
+- A transcribed newspaper interview, a transcribed university lecture and a transcribed live football match commentary.
+- They are flexible and can evolve: discourse community members can adopt the standard norms or deviate from them, creating new genres or subgenres.
+
+**D:** ⚠️ What does it mean that oral texts are often co-constructed, according to the handout of lesson 10?
+**R:** Only in the handout (p. 5): oral texts are often **co-constructed**, which means that **several people collaborate** in the same communicative action, also **exchanging roles**. In a conversation the sender typically becomes the receiver and vice versa, so the dynamic of the oral interaction is **managed jointly, not unilaterally**. Unilateral management happens instead, for example, in **university lectures**, in **official speeches** by people who hold important offices, and in **homilies or sermons**, that is, where there is no direct interaction or debate. The lecturer does not mention co-construction.
+**Opzione:** Several people collaborate in the same communicative action, also exchanging roles, so that the interaction is managed jointly, not unilaterally.
+**Distrattori:**
+- One person leads the communicative action without exchanging roles, so that the interaction is managed unilaterally, not jointly.
+- Time for planning changes: they can rewrite a word, a sentence or a whole passage to make improvements, and revise and proofread their text.
+- The so-called Great Vowel Shift.
+
+**D:** ⚠️ What are hybrid, highly planned spoken texts, according to lesson 10?
+**R:** "A very interesting and peculiar case" and "an interesting **exception**": "in addition to the very clear-cut categories" of written and spoken texts, there are "more **intermediate, more in-between or hybrid** cases, of **highly and carefully planned texts that are delivered orally**, that are actually spoken, but on the basis of a **very meticulous preparation**" (transcript [00:04:11]–[00:04:38]). For the handout they are often texts **first written** calmly **and then read in public**: born with the typical features of written texts, then "transformed" into texts that are read, or recited (p. 5–6; «piantificati» on p. 5 is a typo for *pianificati*, planned). ⚠️ They are not the **complex or hybrid text types**, texts that combine features of several text types ([00:17:03]; p. 12).
+**Opzione:** Intermediate, in-between cases: highly and carefully planned texts that are delivered orally, on the basis of a very meticulous preparation.
+**Distrattori:**
+- Intermediate, in-between cases: spontaneous, improvised texts that are delivered orally, without any preparation.
+- Texts that combine a number of the features of the main text types.
+- It is a branch of applied linguistics that focuses on the interactions between language and society.
+
+**D:** ⚠️ Which examples of hybrid, highly planned spoken texts does the lecturer of lesson 10 give?
+**R:** "**Pre-planned formal speeches, official press statements or poetry readings**" (transcript [00:04:51]); "a **welcome address** at the formal event or the **inauguration** of something" ([00:05:24]); "high profile **political or institutional and ceremonial speeches**, **news TV or radio presenters**" ([00:05:39]). The pictures of the lecture's slide show King Charles, the UN Secretary General Guterres giving a press conference, the announcement of the Academy Award winners and a news anchor on TV ([00:05:39]–[00:06:06]). The handout has the same kinds of examples (official and formal speeches, press conferences, poetry readings, prepared statements to the media, TV or radio news) and adds an MP's planned speech in Parliament, recorded audio or video messages with pre-set contents, and public or private ceremonies with a predictable course (p. 6). The list is open. ⚠️ A **dialogue among friends** of a very informal nature is the lecturer's example of **improvised** spoken text ([00:03:37]).
+**Opzione:** Pre-planned formal speeches, official press statements or poetry readings, such as a welcome address at a formal event or the inauguration of something.
+**Distrattori:**
+- Pre-planned formal speeches, official press statements or dialogues among friends of a very informal nature.
+- A thank-you note with a personal tone, a professional request email, the front page of a national daily newspaper and the opening of the first chapter of a novel.
+- Narrative, descriptive, expository, argumentative or persuasive, and procedural or instructional.
+
+**D:** ⚠️ Which typical features of written language do highly planned spoken texts exhibit, according to lesson 10?
+**R:** Oral texts "that exhibit typical features of written language. Insofar as they are **very clearly structured**, there are **no hesitations or reformulations** and they **flow very naturally**, as in the cases of **written texts that are to be read aloud**" (transcript [00:05:02]–[00:05:11]). "In all these cases, typically, the speaking is very natural, is very fluent, is very confident, partly because the messages that are to be delivered are **fairly short, fairly compact**, and they have been **organized, planned, and prepared in advance** on the basis of written text, which are used as a sort of **starting point**" ([00:06:17]). The handout adds a logical progression of arguments and information, and no **unintended** repetitions (p. 6); the short and compact messages are only in the lecture.
+**Opzione:** They are very clearly structured, with no hesitations or reformulations, and flow very naturally, as written texts that are to be read aloud.
+**Distrattori:**
+- They are very clearly structured, with no hesitations or reformulations, and flow very naturally, as spontaneous conversations among friends.
+- Very short, compact, juxtaposed sentences, not linked with each other but listed one after the other, which reflect the time pressure of the live commentary.
+- They are typically driven by purpose, identified by their communicative intentions and objectives, and based on community conventions and agreements, a shared, often implicit, understanding of what a genre is.
+
+**D:** Which four written texts does the handout of lesson 10 give as examples in Figures 1–4?
+**R:** "Four examples of written texts in English, very different from each other", to analyse and compare in search of their common features and of what differentiates them (handout p. 7): **Figure 1**, a **thank-you note with a personal tone**, handwritten (p. 7); **Figure 2**, a **professional request email**, "Request for Meeting" (p. 7); **Figure 3**, the **front page** of a **national daily newspaper** with its **lead article**, *The Times* (p. 8); **Figure 4**, the **opening of the first chapter of a novel** (p. 9). The lecturer shows them together ("They're all very different", transcript [00:06:43]–[00:06:49]) and leaves them to the students' reflection ([00:07:17]). ⚠️ The transcribed interview, lecture and football commentary are the **oral** texts of Figures 5–7 (p. 10–11).
+**Opzione:** A thank-you note with a personal tone, a professional request email, the front page of a national daily newspaper and the opening of the first chapter of a novel.
+**Distrattori:**
+- A thank-you note with a personal tone, a professional request email, the front page of a national daily newspaper and a transcribed newspaper interview.
+- A transcribed newspaper interview, a transcribed university lecture and a transcribed live football match commentary.
+- Diatopic; diaphasic; diamesic; diastratic.
+
+**D:** ⚠️ Which three transcribed oral texts does lesson 10 analyse, in order?
+**R:** 1) A **transcribed interview** for a newspaper, a journalist asking questions to an elderly gentleman (transcript [00:07:32]–[00:07:39]; handout p. 10, Figure 5); 2) a **transcribed lecture** at university, a genuine lecture on animal welfare and elephants ([00:11:05]–[00:12:09]; p. 10, Figure 6); 3) a **transcribed live football match commentary** on TV ([00:13:46]; p. 11, Figure 7). For the handout they were transcribed with slightly different technical conventions (p. 11). ⚠️ Poetry readings are among the examples of **hybrid, highly planned** spoken texts ([00:04:51]; p. 6), not among these transcriptions.
+**Opzione:** A transcribed newspaper interview, a transcribed university lecture and a transcribed live football match commentary.
+**Distrattori:**
+- A transcribed newspaper interview, a transcribed university lecture and a transcribed poetry reading.
+- A thank-you note with a personal tone, a professional request email, the front page of a national daily newspaper and the opening of the first chapter of a novel.
+- Pre-planned formal speeches, official press statements or poetry readings, such as a welcome address at a formal event or the inauguration of something.
+
+**D:** ⚠️ In the transcribed interview of lesson 10, how do the journalist and the interviewee use language?
+**R:** "The journalist asks **fairly compact, short, brief, to the point questions**. And obviously, the questions of the journalist are **highly prepared**. They were **planned beforehand**. Probably the journalist could also consult some notes in order to sort of guide the interview" (transcript [00:09:23]–[00:09:37]). "In contrast, the two comments by the interviewee … show that the interviewee uses language in a **much more natural, much more instinctive way**", with interruptions and pauses; words like "yeah, sure, so" and "oh, you see" "signal **spontaneous speech**" ([00:09:44]–[00:10:01]). "Even within the same oral spoken text that involves only two people, **each of them, based on their role, uses language quite differently**" ([00:10:28]). The handout's Figure 5 writes the interviewee's fillers and hesitations ("um", "uh", "you know?", "the… sirens"), which the lecturer does not read aloud (p. 10).
+**Opzione:** The journalist asks short, to-the-point questions, highly prepared and planned beforehand; the interviewee uses language in a much more natural, instinctive way, which signals spontaneous speech.
+**Distrattori:**
+- The interviewee gives short, to-the-point answers, highly prepared and planned beforehand; the journalist uses language in a much more natural, instinctive way, which signals spontaneous speech.
+- More content words (nouns, verbs, adjectives) relative to grammatical words (articles, prepositions, pronouns); written texts tend to display a higher degree of it than spoken texts.
+- They are typically driven by purpose, identified by their communicative intentions and objectives, and based on community conventions and agreements, a shared, often implicit, understanding of what a genre is.
+
+**D:** ⚠️ What kind of text is the transcribed university lecture of lesson 10, how does it unfold, and which part of the interview does it look more like?
+**R:** "Unlike the previous example, this is a **monological** text. There's **only one person talking**, which is the lecturer" (transcript [00:11:10]–[00:11:14]). "Even though this is a monological type of communicative situation, at the beginning, the lecturer … **asks questions to the students**. Are you all set? Can you hear me at the back? Yes? No?" ([00:12:40]–[00:12:58]). "After these sort of initial comments, which are very brief, the speaker goes into **lecture mode**": a **highly prepared content**, perhaps with notes, in "a very organized, kind of structured fashion" ([00:13:05]–[00:13:17]). "Definitely this part looks more like that of the **journalist** than that of the interviewee, because you remember that the interviewee had many **pauses**, many **hesitations**, many **fillers**" ([00:13:26]). The lecture is on animal welfare and elephant society (handout p. 10, Figure 6).
+**Opzione:** A monological text: after brief initial questions to the students, the lecturer goes into lecture mode with highly prepared content, like the journalist's part rather than the interviewee's.
+**Distrattori:**
+- A monological text: after brief initial questions to the students, the lecturer goes into lecture mode with highly prepared content, like the interviewee's part rather than the journalist's.
+- Very short, compact, juxtaposed sentences, not linked with each other but listed one after the other, which reflect the time pressure of the live commentary.
+- Strong reliance on words to express meanings, with the support of chapters, headings, paragraphs, layouts and graphics for clear presentation.
+
+**D:** ⚠️ What features does the transcribed live football match commentary of lesson 10 show, and what do they reflect?
+**R:** "Here you see **very short sentences**. The sentences become very short, very sort of **compact**. They're kind of **juxtaposed**. There's **no particular syntactic complexity** because the various sentences are **not linked with each other**. They're not connected with each other, but they're just **listed one after the other**. That reflects the **time pressure** of the live football commentary" (transcript [00:14:53]–[00:15:12]). The handout's Figure 7 goes on with a second paragraph, on the team's next match, which the lecturer does not read: "And then he goes on with some more commentaries" ([00:14:40]; p. 11).
+**Opzione:** Very short, compact, juxtaposed sentences, not linked with each other but listed one after the other, which reflect the time pressure of the live commentary.
+**Distrattori:**
+- Very short, compact, juxtaposed sentences, not linked with each other but listed one after the other, which reflect the careful preparation of the commentary in advance.
+- The journalist asks short, to-the-point questions, highly prepared and planned beforehand; the interviewee uses language in a much more natural, instinctive way, which signals spontaneous speech.
+- Time for planning changes: they can rewrite a word, a sentence or a whole passage to make improvements, and revise and proofread their text.
+
+**D:** ⚠️ What general point does the lecturer of lesson 10 make with the three transcribed oral texts?
+**R:** "Even though these are all examples of spoken oral language, and in all cases is English used by **very competent users** and speakers of the language, **each type of text**, its situational constraint, **each communicative event has its own peculiar features** because the **language adapts**, including the spoken oral language which adapts to the **specific circumstances**, to the type of the **topic**, to **who is involved** and what is the interaction, the sort of **relationship** between them" (transcript [00:15:17]–[00:15:41]). Activity 6 asks which linguistic, textual and situational features are found only in one of the three texts (handout p. 11).
+**Opzione:** Each communicative event has its own peculiar features, because spoken language too adapts to the specific circumstances, the topic, who is involved and their relationship.
+**Distrattori:**
+- All spoken texts share the same features, because they are produced by very competent users of the language, whatever the circumstances.
+- They ensure mutual comprehensibility and are normally used for official communication.
+- Scientific research articles, business reports, legal documents, recipes, news reports, essays and advertisements.
+
+**D:** ⚠️ What are text types, according to lesson 10?
+**R:** "Text types are **categories of oral or written language samples** which are **organized according to their main purpose and key features**" (transcript [00:16:31]). The handout: text types or text typologies, categories or classes of samples of written or oral language divided according to their main purposes and salient qualities (p. 12). ⚠️ In question 3 of the test the **incorrect** statement is that text types "can be differentiated **exclusively** on the basis of the **number of words** that texts have"; that they apply both to written and oral texts is true.
+**Opzione:** Categories of oral or written language samples, which are organised according to their main purpose and key features.
+**Distrattori:**
+- Categories of written language samples only, which are organised according to their main purpose and key features.
+- It is a branch of applied linguistics that focuses on the interactions between language and society.
+- A group of people who use language similarly in related communicative events.
+
+**D:** ⚠️ Which main text types does lesson 10 list, in order?
+**R:** "Some of the main text types are **narrative**, **descriptive**, **expository**, **argumentative or persuasive**, and **procedural or instructional**" (transcript [00:16:41]; handout p. 12, same order). For the handout, narrative texts tell a story, descriptive ones represent a situation, expository ones explain or inform about something, argumentative or persuasive ones present opinions or points of view trying to convince readers or listeners, and procedural or instructional ones give step-by-step indications (p. 12). The list is open ("some of the main"). ⚠️ **Academic and professional** is one of the three classes of **genres** ([00:24:09]; p. 14). "Narrative and descriptive are examples of text types" is a true statement in question 3 of the test.
+**Opzione:** Narrative, descriptive, expository, argumentative or persuasive, and procedural or instructional.
+**Distrattori:**
+- Narrative, descriptive, expository, argumentative or persuasive, and academic or professional.
+- Diatopic; diaphasic; diamesic; diastratic.
+- Mostly oral genres: conversation, personal narrative (telling others about first-hand experiences) and fictional narrative, such as jokes or fairy tales.
+
+**D:** ⚠️ What are complex or hybrid text types, according to lesson 10?
+**R:** "Some texts can **combine a number of these features**, thus forming **complex or hybrid text types**" (transcript [00:17:03]; handout p. 12). ⚠️ They are not the **hybrid, highly planned spoken texts** of the first part of the lesson, which are written in advance and delivered orally ([00:04:11]–[00:04:38]; p. 5–6).
+**Opzione:** Texts that combine a number of the features of the main text types.
+**Distrattori:**
+- Texts that have none of the features of the main text types.
+- Intermediate, in-between cases: highly and carefully planned texts that are delivered orally, on the basis of a very meticulous preparation.
+- Classes of similar or related communicative events, which share some key characteristics; specific genres have in common the same communicative purpose.
+
+**D:** ⚠️ What do narrative text types do, what are their typical features, and which examples does lesson 10 give?
+**R:** "They typically **tell a story** which can be **genuine in nonfiction** or **invented, made up in fictional stories**. Typical features include **real or fantasy characters**, a **setting**, a context and environment, and a **plot** with a series of connected events. Examples of narrative text types include **novels and short stories**" (transcript [00:17:13]–[00:17:35]). The handout adds characters invented but partly based on something existing, and, besides the plot, the *intreccio*, the way the facts are presented and narrated (p. 12). ⚠️ A narrative text can be **invented**: the story is not necessarily genuine.
+**Opzione:** They typically tell a story, genuine (non-fiction) or invented (fiction); typical features include real or fantasy characters, a setting and a plot with a series of connected events; e.g. novels and short stories.
+**Distrattori:**
+- They typically tell a story, but only a genuine, non-fiction one; typical features include real characters, a setting and a plot with a series of connected events; e.g. novels and short stories.
+- Pre-planned formal speeches, official press statements or poetry readings, such as a welcome address at a formal event or the inauguration of something.
+- Several people collaborate in the same communicative action, also exchanging roles, so that the interaction is managed jointly, not unilaterally.
+
+**D:** ⚠️ What do descriptive text types offer, what do they rely on, and which examples does lesson 10 give?
+**R:** "They offer **representations and accounts of people, places, events, objects**, etc. These texts typically rely on **sensory details** and employ **descriptive language**. Relevant examples include **travel guides, tourist guides or promotional texts** that describe some product or service" (transcript [00:17:40]–[00:17:58]; handout p. 12: tourist guides, promotional texts, «ecc.»). For the handout, descriptive texts represent a situation (p. 12).
+**Opzione:** Representations and accounts of people, places, events, objects, etc.; they typically rely on sensory details and descriptive language; e.g. travel or tourist guides and promotional texts.
+**Distrattori:**
+- Representations and accounts of people, places, events, objects, etc.; they typically avoid sensory details and descriptive language; e.g. travel or tourist guides and promotional texts.
+- Each communicative event has its own peculiar features, because spoken language too adapts to the specific circumstances, the topic, who is involved and their relationship.
+- Non-verbal cues, like tone of voice, facial expressions and body language, which add layers of meaning to what is being said.
+
+**D:** ⚠️ What is the aim of expository text types, what do they use, and which examples does lesson 10 give?
+**R:** "Their aim is to **explain, inform and or educate** about one or more topics. Expository text types, for this reason, typically use **facts, definitions, statistics and explanations** of situations or processes. Examples include **textbooks, news reports, encyclopedia entries**, etc." (transcript [00:18:10]–[00:18:29]; handout p. 12, same examples). ⚠️ To **convince** readers or listeners to agree to a point of view is the objective of **argumentative or persuasive** texts ([00:18:42]; p. 12).
+**Opzione:** To explain, inform and/or educate about one or more topics, typically using facts, definitions, statistics and explanations of situations or processes; e.g. textbooks, news reports, encyclopedia entries.
+**Distrattori:**
+- To convince readers or listeners to agree to a point of view, typically using facts, definitions, statistics and explanations of situations or processes; e.g. textbooks, news reports, encyclopedia entries.
+- They are very clearly structured, with no hesitations or reformulations, and flow very naturally, as written texts that are to be read aloud.
+- The journalist asks short, to-the-point questions, highly prepared and planned beforehand; the interviewee uses language in a much more natural, instinctive way, which signals spontaneous speech.
+
+**D:** ⚠️ What is the objective of argumentative or persuasive text types, how do they pursue it, and which examples does lesson 10 give?
+**R:** "Their objective is to **convince readers or listeners to agree** to a particular point of view or **to take specific actions** as a result of the communicative event. These argumentative or persuasive text types **present an argument or a claim**, which is an idea, a proposition, a suggestion, and try to **support it with evidence, facts, reasoning, and examples** in order to persuade other people. Instances of such texts include **essays, articles, editorials** in newspapers and **speeches**, for example speeches given by a politician during elections" (transcript [00:18:42]–[00:19:11]). The handout notes that the reasoning is **not necessarily entirely rational and objective**, has no facts among the supports, and gives essays, newspaper articles, editorials or leading articles, and speeches (p. 12).
+**Opzione:** To convince readers or listeners to agree to a point of view or to take specific actions, by presenting an argument or claim and trying to support it with evidence, facts, reasoning and examples; e.g. essays, articles, editorials and speeches.
+**Distrattori:**
+- To convince readers or listeners to agree to a point of view or to take specific actions, by presenting an argument or claim without trying to support it with evidence, facts, reasoning or examples; e.g. essays, articles, editorials and speeches.
+- A tendency towards formality, with more precise, widely accepted vocabulary, closely following grammatical and syntactic rules; information is presented in a structured and organised way.
+- Classes of similar or related communicative events, which share some key characteristics; specific genres have in common the same communicative purpose.
+
+**D:** ⚠️ What do procedural or instructional text types do, what do they often include, and which examples does lesson 10 give?
+**R:** "They, as the name suggests, give **clear guidance**, often with **step-by-step explanations** on how to do something following a process. They often include **numbered steps in sequence**, **descriptions of procedures**, **diagrams, images** to support the clarity and effectiveness of the message that they convey, **overviews and summaries** to guide readers to do what they intend to do. Clear examples of this are **recipes** … **Instruction manuals**, for example, to operate a device or some kind of product. And **how-to guides**" (transcript [00:19:32]–[00:20:15]). The handout adds tables, synoptic boxes and video tutorials like those on YouTube, and gives recipes, user manuals and operating guides (p. 12–13).
+**Opzione:** Clear guidance, often with step-by-step explanations on how to do something, often including numbered steps, descriptions of procedures, diagrams, images, overviews and summaries; e.g. recipes, instruction manuals and how-to guides.
+**Distrattori:**
+- Clear guidance, rarely with step-by-step explanations on how to do something, rarely including numbered steps, descriptions of procedures, diagrams, images, overviews and summaries; e.g. recipes, instruction manuals and how-to guides.
+- A monological text: after brief initial questions to the students, the lecturer goes into lecture mode with highly prepared content, like the journalist's part rather than the interviewee's.
+- More content words (nouns, verbs, adjectives) relative to grammatical words (articles, prepositions, pronouns); written texts tend to display a higher degree of it than spoken texts.
+
+**D:** ⚠️ How does John Swales define genre, in the passage quoted in lesson 10?
+**R:** "**Genre comprises a class of communicative events, the members of which share some set of communicative purposes.** These purposes are recognized by the **expert members of the parent discourse community** and thereby constitute a **rationale for the genre**. In addition to purpose, exemplars of a genre exhibit various **patterns of similarity in terms of structure, style, content and intended audience**" (transcript [00:21:11]–[00:21:29]; handout p. 14, in Italian, with "[...]" before the last sentence). On this basis, a genre can be thought of "as a **broad classification for types of oral or written communication**" ([00:21:42]). ⚠️ "Communicative purposes, similar structure, style, content and intended audience" is the key of question 4 of the test; word endings, prefixes and syllables are its distractors.
+**Opzione:** A class of communicative events whose members share some set of communicative purposes, recognised by the expert members of the parent discourse community; exemplars also show patterns of similarity in structure, style, content and intended audience.
+**Distrattori:**
+- A class of communicative events whose members share some set of communicative purposes, recognised by the expert members of the parent discourse community; exemplars also show patterns of similarity in word endings, prefixes and syllables.
+- More informal and conversational, often with simpler words, a more limited vocabulary and occasionally slang; very often less structured and more spontaneous, tending to use shorter, less complex sentences.
+- Non-linguistic circumstances of the real world, such as wars, migrations, the development and enforcement of particular laws, and the role played by political, civil, social and religious authorities.
+
+**D:** ⚠️ Whose definition of genre, and from which source, does the lecturer of lesson 10 quote?
+**R:** "I base my explanation on a **very influential book by John Swales** that came out in **1990**. And on **page 58**, Swales describes and defines genre as follows" (transcript [00:20:53]–[00:21:04]). The handout's bibliography lists Swales, John M. (1990) *Genre Analysis: English in academic and research settings*, Cambridge University Press (p. 16). ⚠️ In the text the handout writes "Swales (**1998**: 58)" (p. 14), against both its own bibliography and the lecture: the year is 1990. Hyon (2018) and Cornbleet and Carter (2001) are among the recommended books of the bibliography, not the source of the definition (p. 16). ⚠️ Jakobson is the author of the model of language functions of lesson 09.
+**Opzione:** John Swales, in a very influential book that came out in 1990, on page 58.
+**Distrattori:**
+- Roman Jakobson, in a very influential book that came out in 1990, on page 58.
+- Sunny Hyon, in a book on genre and English for Specific Purposes that came out in 2018.
+- Sandra Cornbleet and Ronald Carter, in a book on the language of speech and writing that came out in 2001.
+
+**D:** ⚠️ How are genres defined in applied linguistics, and what do specific genres have in common, according to lesson 10?
+**R:** "In applied linguistics, genres are defined as **classes of similar or related communicative events**, which means a set of specific cases of oral or written communication that **share some key characteristics**. Specific genres have in common the **same communicative purpose**, which means that they have common goals that the components of a class, the texts that collectively make up that genre, intend to achieve" (transcript [00:21:55]–[00:22:16]; handout p. 14). ⚠️ Word endings, prefixes and syllables, the distractors of question 4 of the test, are features of single words, not of classes of communicative events.
+**Opzione:** Classes of similar or related communicative events, which share some key characteristics; specific genres have in common the same communicative purpose.
+**Distrattori:**
+- Classes of similar or related communicative events, which share some key characteristics; the texts of a specific genre have different communicative purposes.
+- Strong reliance on words to express meanings, with the support of chapters, headings, paragraphs, layouts and graphics for clear presentation.
+- They are very clearly structured, with no hesitations or reformulations, and flow very naturally, as written texts that are to be read aloud.
+
+**D:** ⚠️ What is a discourse community, according to lesson 10?
+**R:** "A genre typically groups texts that **circulate within a small or broad**, depending on the circumstances, discourse community. And the discourse community, this is also a **technical term related to genre studies**, is **a group of people who use language similarly in related communicative events**" (transcript [00:22:25]–[00:22:34]; handout p. 14, which adds "also in terms of themes and contents"). It is the key of question 5 of the test, almost word for word. ⚠️ A shared job, vote, birthplace or residence do not define it: they are the distractors of question 5. Discourse communities have a shared, often implicit, understanding of what a genre is, and their members can adopt the norms of genres or deviate from them ([00:22:59]–[00:23:25]).
+**Opzione:** A group of people who use language similarly in related communicative events.
+**Distrattori:**
+- A group of people who do the same kind of job, whether or not they use language similarly.
+- A monological text: after brief initial questions to the students, the lecturer goes into lecture mode with highly prepared content, like the journalist's part rather than the interviewee's.
+- The addressee or receiver.
+
+**D:** ⚠️ What drives genres, and on what are they based, according to lesson 10?
+**R:** "Genres are typically **driven by purpose** which means that an essential way to **identify a genre** and differentiate it from the others is to identify its **communicative intentions and objectives**" (transcript [00:22:45]–[00:22:48]). "Also, genres are based on **community conventions and agreements**, which means particular discourse communities that can be more or less large or specific have a **shared, often implicit, understanding** of what a genre is" ([00:22:59]; handout p. 14, which adds how a genre of their interest is made up).
+**Opzione:** They are typically driven by purpose, identified by their communicative intentions and objectives, and based on community conventions and agreements, a shared, often implicit, understanding of what a genre is.
+**Distrattori:**
+- They are typically driven by purpose, identified by their communicative intentions and objectives, and based on the individual choices of each author, with no shared understanding of what a genre is.
+- Each communicative event has its own peculiar features, because spoken language too adapts to the specific circumstances, the topic, who is involved and their relationship.
+- Intermediate, in-between cases: highly and carefully planned texts that are delivered orally, on the basis of a very meticulous preparation.
+
+**D:** ⚠️ Are genre conventions fixed, and what can discourse community members do with them, according to lesson 10?
+**R:** "Genre conventions are **flexible and can evolve**. [Discourse] community members can, for instance, **adopt the standard norms** of genres **or decide to deviate** from them. And when they do this, they can **create new genres** or open up, pave the way to **subgenres** that may become established over time" (transcript [00:23:20]–[00:23:33], where the speech recognition writes "Discuss community members"). For the handout, members can adopt the standard norms or **force them to the point of violating them**, creating over time new genres or sub-genres that did not exist, or were not recognised, until then (p. 14).
+**Opzione:** They are flexible and can evolve: discourse community members can adopt the standard norms or deviate from them, creating new genres or subgenres.
+**Distrattori:**
+- They are fixed and cannot evolve: discourse community members must adopt the standard norms and cannot deviate from them, so no new genres or subgenres arise.
+- Mostly oral genres: conversation, personal narrative (telling others about first-hand experiences) and fictional narrative, such as jokes or fairy tales.
+- John Swales, in a very influential book that came out in 1990, on page 58.
+
+**D:** ⚠️ Which examples of genres does the lecturer of lesson 10 give?
+**R:** "Examples of genres include, **for instance**, **scientific research articles, business reports, legal documents, recipes, news reports, essays and advertisements**" (transcript [00:23:53]). ⚠️ The handout's list is longer (p. 14): scientific and research articles, business reports, **financial statements** (bilanci), legal documents (**contracts, judgments, wills, directives**, «ecc.»), recipes, news reports, essays, **treatises**, **official speeches**, advertisements. The list is open. ⚠️ Narrative, descriptive, expository, argumentative and procedural are **text types**, not genres ([00:16:41]; p. 12), although recipes, news reports and essays are also among their examples.
+**Opzione:** Scientific research articles, business reports, legal documents, recipes, news reports, essays and advertisements.
+**Distrattori:**
+- Narrative, descriptive, expository, argumentative or persuasive, and procedural or instructional.
+- Diatopic, diaphasic and diachronic.
+- The metalingual function.
+
+**D:** ⚠️ Into which three classes can genres be further classified, with which examples, according to lesson 10?
+**R:** "Genres can be further classified into **academic and professional genres**, such as scientific papers, business and financial analysis reports, educational texts, etc. There are also the so-called **everyday and media genres**, which include recipes, again, news reports, advertisements," and formal, business and personal letters and emails (transcript [00:24:09]–[00:24:24]). "And then we also have the so-called **discourse genres** which are **mostly oral** and they include **conversation, personal narrative** … and **fictional narrative**" ([00:24:54]–[00:25:12]). Everyday and media genres are so called because they are **quite common in daily experiences** of most people, and their use is influenced by the **media, especially digital media** ([00:24:37]–[00:24:44]; only in the lecture). Same order in the handout (p. 14–15), which gives scientific articles, financial reports and economic analyses, educational texts; recipes, news reports, advertisements, formal, business and personal letters (written «leggere», a typo) and emails; conversation, personal narrative, fiction narrative.
+**Opzione:** Academic and professional genres (scientific papers, business and financial analysis reports, educational texts, etc.); everyday and media genres (recipes, news reports, advertisements, formal, business and personal letters and emails); discourse genres, mostly oral (conversation, personal narrative, fictional narrative).
+**Distrattori:**
+- Academic and professional genres (scientific papers, business and financial analysis reports, educational texts, etc.); everyday and media genres (recipes, news reports, advertisements, formal, business and personal letters and emails); discourse genres, mostly written (conversation, personal narrative, fictional narrative).
+- Diamesic and diastratic.
+- They ensure mutual comprehensibility and are normally used for official communication.
+
+**D:** ⚠️ What are discourse genres, and what do they include, according to lesson 10?
+**R:** "The so-called discourse genres which are **mostly oral** and they include **conversation**, **personal narrative**, for example telling others about **direct first-hand experiences** like when you tell a friend about something that happened to you this morning or yesterday, and **fictional narrative**": **jokes or fairy tales**, things that are **not factually true** but are designed to share some entertainment value or to spend some relaxing time together, as when a parent reads a fairy tale to a child to get them to sleep (transcript [00:24:54]–[00:25:12]). The handout: conversation, personal narrative, fiction narrative (jokes, fables, fairy tales, «ecc.») (p. 15). ⚠️ What is not factually true is **fictional** narrative, not personal narrative.
+**Opzione:** Mostly oral genres: conversation, personal narrative (telling others about first-hand experiences) and fictional narrative, such as jokes or fairy tales.
+**Distrattori:**
+- Mostly oral genres: conversation, personal narrative (telling others about events that are not factually true) and fictional narrative, such as jokes or fairy tales.
+- John Swales, in a very influential book that came out in 1990, on page 58.
+- It is used in a large variety of circumstances and tends to be transactional.
+
+**D:** ⚠️ According to the self-assessment test of lesson 10 (question 1), which statement applies to written texts compared with oral texts?
+**R:** **"They tend more towards formality and typically have higher lexical density"**: written texts "have a tendency towards formality" ([00:00:26]) and "tend to display a higher degree of lexical density", more content words relative to grammatical words ([00:01:35]–[00:02:26]; handout p. 4). Distractors of the test: "not particularly structured or organized" **reverses** the structure of written texts, in which "information is presented in a structured and organized way" ([00:00:42]; p. 4); "only short common words" and "always more informal and more interesting" are features of **spoken** texts ([00:02:33]; p. 4–5) made absolute, and nothing in the lesson calls any text "more interesting".
+**Opzione:** they tend more towards formality and typically have higher lexical density
+**Distrattori:**
+- only short common words are used
+- they are always more informal and more interesting
+- they are not particularly structured or organized
+
+**D:** ⚠️ According to the self-assessment test of lesson 10 (question 2), which features are typically an integral part of face-to-face speaking interactions, but not of written texts?
+**R:** **"Non-verbal factors, including tone of voice, facial expressions and body language"**: "spoken text have the advantage of non-verbal cues, non-verbal indicators like tone of voice, facial expressions, body language, etc." ([00:03:04]; handout p. 5, which adds volume of voice and gestures). Distractors of the test: layout and typographic conventions, punctuation and paragraphs support **written** texts, which rely on words "with the support of chapters, headings, paragraphs, layouts and graphics" ([00:00:54]; p. 4). Higher lexical density is a feature of **written** texts, while spoken texts "generally have lower lexical density" ([00:03:44]; p. 5): it is the key of question 1, offered here for the opposite medium.
+**Opzione:** non-verbal factors, including tone of voice, facial expressions and body language
+**Distrattori:**
+- layout and typographic conventions
+- use of punctuation and paragraphs
+- lexical density tends to be higher
+
+**D:** ⚠️ According to the self-assessment test of lesson 10 (question 3), which of these statements about text types is incorrect?
+**R:** **"Text types can be differentiated exclusively on the basis of the number of words that texts have"**: the question asks for the **incorrect** statement. Text types "are categories of oral or written language samples which are organized according to their **main purpose and key features**" ([00:16:31]; handout p. 12): the number of words plays no part, and "exclusively" is the absolute quantifier that marks the false option. The other three options are **true**: text types apply to oral **or** written samples, they are differentiated by main purpose and key features, and narrative and descriptive are the first two of the main text types ([00:16:31]–[00:16:41]; p. 12).
+**Opzione:** text types can be differentiated exclusively on the basis of the number of words that texts have
+**Distrattori:**
+- text types can apply both to written and oral/spoken texts
+- narrative and descriptive are examples of text types
+- they can be differentiated on the basis of their main objectives and defining characteristics
+
+**D:** ⚠️ According to the self-assessment test of lesson 10 (question 4), which correct features, along with others, define genres?
+**R:** **"Communicative purposes, similar structure, style, content and intended audience"**: it condenses Swales's definition. A genre "comprises a class of communicative events, the members of which share some set of communicative purposes", and "exemplars of a genre exhibit various patterns of similarity in terms of structure, style, content and intended audience" ([00:21:11]–[00:21:29]; handout p. 14). Distractors of the test: word endings, prefixes and syllables are features of single words, not of classes of communicative events, and none of them is in the definition.
+**Opzione:** communicative purposes, similar structure, style, content and intended audience
+**Distrattori:**
+- most frequent endings of words
+- most frequent prefixes found in words
+- using words with a similar number of syllables
+
+**D:** ⚠️ According to the self-assessment test of lesson 10 (question 5), what is a discourse community in relation to genre?
+**R:** **"A set of individuals who use language similarly in communicative events that are related"**: "the discourse community, this is also a technical term related to genre studies, is a group of people who use language similarly in related communicative events" ([00:22:34]; handout p. 14), almost word for word. Distractors of the test: the closest is "the same kind of job, but with different employers": a profession can share genres, but what defines a discourse community is the **shared use of language**, not the job or the employer. A political vote and a place of birth or residence have nothing to do with it.
+**Opzione:** a set of individuals who use language similarly in communicative events that are related
+**Distrattori:**
+- people who vote for the same political party
+- a group of people who were born and/or live in the same place
+- a set of individuals who have the same kind of job, but with different employers
+
+## Lezione 11 — Lexis and lexicalisation in English
+
+**D:** ⚠️ What do lexis and vocabulary refer to, and how do they differ, according to lesson 11?
+**R:** Both refer, "with different nuances, with slight differences, to the **set of words and units that consist of words** that are used in a language" ([00:00:25]; handout p. 3). **Lexis** "indicates a **broader, more systemic view** of language, including not only individual words but also **phrases and expressions** along with their inherent **grammatical properties**"; **vocabulary** "is normally understood as the **collection of words known or used by a person, a group of people, or in a specific context**, making it a concept of a **more practical and applied** nature" ([00:00:40]–[00:00:56]; p. 3). ⚠️ The trap is the swap: the systemic view is lexis, the practical one vocabulary.
+**Opzione:** Lexis is a broader, more systemic view of language, including words, phrases and expressions with their grammatical properties; vocabulary is normally understood as the collection of words known or used by a person, a group or in a specific context.
+**Distrattori:**
+- Vocabulary is a broader, more systemic view of language, including words, phrases and expressions with their grammatical properties; lexis is normally understood as the collection of words known or used by a person, a group or in a specific context.
+- Prefixes change the meaning of a word but usually not its word class; suffixes often do change the word class, such as turning a verb into a noun. Together they are called affixes.
+- Clipping and blending are further mechanisms of word derivation; borrowing, compounding, conversion, acronyms and initialisms, and coinage or neologism belong to word formation.
+
+**D:** ⚠️ What does the term phrase mean in English linguistics, according to lesson 11?
+**R:** "The concept and term of phrase in English, which is very important, **does not correspond to sentence** as commonly known, but it means a **sequence of adjacent consecutive words**. For example, *the end of*, *when you go*, *at the bus stop*" ([00:01:13]–[00:01:34]; handout p. 3). The handout warns that *phrase* is not the Italian *frase*, which is a sentence, what lies between two full stops, and adds that a phrase is a series of two, three, four, five or more adjacent words, **whether or not they are syntactically and semantically complete** (p. 3).
+**Opzione:** A sequence of adjacent, consecutive words, such as the end of, when you go, at the bus stop: it does not correspond to a sentence.
+**Distrattori:**
+- A sequence of adjacent, consecutive words that is syntactically and semantically complete: it corresponds to a sentence.
+- Truncating an existing word, removing one or more syllables to make it more concise and typically more informal, without changing its meaning: telephone → phone, hamburger → burger, memorandum → memo, laboratory → lab.
+- Importing a loan word from another language, which over time may become adapted and fully incorporated into the lexis of the receiving language.
+
+**D:** ⚠️ How are lexis and grammar seen in modern linguistics, according to lesson 11?
+**R:** "In modern linguistics, lexis and grammar are seen as **closely related to each other and interdependent**, rather than as being **separate, independent systems**" ([00:01:48]; handout p. 3).
+**Opzione:** They are seen as closely related to each other and interdependent, rather than as separate, independent systems.
+**Distrattori:**
+- They are seen as separate, independent systems, rather than as closely related to each other and interdependent.
+- It also refers to the creation of new words, like derivation, but involves a higher degree of lexical innovation and creativity.
+- As maps of lexis: they help to visualise, conceptualise, study, learn, memorise and analyse the vocabulary of specific areas, and encourage a step-by-step, gradual, incremental approach to consolidating and extending lexical knowledge.
+
+**D:** ⚠️ For which key elements and features of words do lexis and vocabulary share a concern, according to lesson 11?
+**R:** "Lexis and vocabulary share the concern for a number of key elements and features of words and groups of words, like the following" ([00:02:02]): 1) **meaning**, "the types of meanings associated with different words, including their **primary meaning**, which also goes under the name of **denotation**, and any further **figurative meanings**" ([00:02:16]); 2) **form and function**, which "involve the **spelling, pronunciation, part of speech**, which means grammatical category or categories of the words and **how they are formed**" ([00:02:36]) (handout p. 3, which calls the primary meaning more literal and the figurative meanings **connotation**). The lecturer then adds that **context** "is also very important to the study of lexis and vocabulary", because it can affect the meaning and the interpretation of words ([00:02:53], only in the lecture). The transcript writes "LexisM Vocabulary".
+**Opzione:** Meaning, including the primary meaning (denotation) and any further figurative meanings; form and function, that is, spelling, pronunciation, part of speech and how words are formed.
+**Distrattori:**
+- Meaning, limited to the primary meaning (denotation) and excluding any figurative meanings; form and function, that is, spelling, pronunciation, part of speech and how words are formed.
+- Including creating new words from existing ones, adopting words from other languages, and forming fixed phrases that function as a single unit of meaning.
+- With -ly, adjectives become adverbs (slow → slowly); with -ness, adjectives become nouns (sweet → sweetness); with -er, verbs become nouns for somebody who performs an action (teach → teacher).
+
+**D:** ⚠️ What does connotation refer to, as opposed to denotation, according to the handout of lesson 11?
+**R:** The handout lists among the types of meaning "their primary, more literal meaning (**denotation**) and any further **figurative** meanings (**connotation**)" (p. 3). The lecturer names only denotation: "their primary meaning, which also goes under the name of denotation, and any further figurative meanings" ([00:02:16]). ⚠️ In question 1 of the test, "the figurative and creative use of language" is the trap for denotation: it describes connotation.
+**Opzione:** Any further figurative meanings of words, beyond their primary, more literal meaning.
+**Distrattori:**
+- The primary, more literal meaning of words, as opposed to any further figurative meanings.
+- A new word that is created from scratch.
+- A word with a more specific, defined meaning than a more general superordinate word, as fork and spoon are hyponyms of cutlery.
+
+**D:** ⚠️ What are lexical sets and semantic fields, according to the lecturer of lesson 11?
+**R:** "**Lexical sets**, in particular, are groups of words with **related meanings or uses**" ([00:03:14]). "**More broadly**, **semantic fields** are groups of related words with **semantic**, which means related to meaning, **similarities** that concern a **specific subject or area**" ([00:03:23]). Both definitions are only in the lecture: the handout moves from form and function straight to the features of semantic fields (p. 3–4).
+**Opzione:** Lexical sets are groups of words with related meanings or uses; more broadly, semantic fields are groups of related words with semantic similarities concerning a specific subject or area.
+**Distrattori:**
+- Semantic fields are groups of words with related meanings or uses; more broadly, lexical sets are groups of related words with semantic similarities concerning a specific subject or area.
+- Lexis is a broader, more systemic view of language, including words, phrases and expressions with their grammatical properties; vocabulary is normally understood as the collection of words known or used by a person, a group or in a specific context.
+- Clipping and blending are further mechanisms of word derivation; borrowing, compounding, conversion, acronyms and initialisms, and coinage or neologism belong to word formation.
+
+**D:** ⚠️ How are words organised within a semantic field, and what is at its core, according to lesson 11?
+**R:** "Within semantic fields, one can represent words based on a **hierarchical structured organization**. At the core, at the center of semantic fields is a **shared subject or a common idea**. The words of the semantic field in question represent some of their **specific aspects**" ([00:03:38]–[00:03:56], only in the lecture). The handout speaks of hierarchical and conceptual structures when it calls semantic fields maps of lexis (p. 5).
+**Opzione:** On a hierarchical, structured basis: at the core is a shared subject or common idea, and the words represent some of its specific aspects.
+**Distrattori:**
+- On a flat, non-hierarchical basis: at the core is a shared subject or common idea, and the words represent some of its specific aspects.
+- The process through which new words are formed, for example by adding a prefix or a suffix to an existing word or by changing its form, to create a new word with a related but distinct meaning or grammatical category.
+- Originally separate, distinct words are merged or compounded into one word, as in cupboard (cup + board) and wheelchair (wheel + chair).
+
+**D:** ⚠️ What kind of words are semantic fields made up of, according to lesson 11?
+**R:** "Semantic fields are **not made up of words that are synonyms**, and this means words that have the same or very similar meanings, but on the contrary, semantic fields are made up of words that are **logically, conceptually and semantically related** to each other" ([00:05:01]; handout p. 4). ⚠️ In question 2 of the test, words "with the same number of syllables and similar pronunciation" is the feature that does **not** apply.
+**Opzione:** Of words that are logically, conceptually and semantically related to each other, not of synonyms.
+**Distrattori:**
+- Of synonyms, that is, words with the same or very similar meanings.
+- They include words with the same number of syllables and similar pronunciation.
+- New words formed by joining the initials of multi-word phrases, as in FAQ, laser, CEO and UFO.
+
+**D:** ⚠️ What is a hypernym, and which example does lesson 11 give?
+**R:** Hypernyms are "**relatively more general words** whose meanings **include other more specific words and concepts**. For example, in English, **animal** and **pet** are hypernyms, **superordinate** words of … the more detailed words like **dog** or **cat**, insofar as they refer to broader, more general concepts" ([00:05:42]–[00:05:53]; handout p. 4, «iperonimi»). The transcript writes "hypernames". ⚠️ The direction is the trap: the general word is the hypernym, the specific one the hyponym.
+**Opzione:** A relatively more general word whose meaning includes more specific words and concepts, as animal and pet are for dog and cat.
+**Distrattori:**
+- A relatively more general word whose meaning includes more specific words and concepts, as dog and cat are for animal and pet.
+- Any further figurative meanings of words, beyond their primary, more literal meaning.
+- Changing the part of speech or grammatical category of a word without changing its form, as with the verb to google, from the name of the search engine.
+
+**D:** ⚠️ What is a hyponym, and which example does lesson 11 give?
+**R:** "Hyponym means a word of a **more specific and defined detailed meaning**, compared with the more general **superordinate** lexical item" ([00:06:15]; handout p. 4). "**Fork** and **spoon**, these two words are hyponyms of **cutlery**", because they "indicate more specific, precisely defined and identified **types or items** of cutlery" ([00:06:34]–[00:06:49]); the lecturer adds **knife**. "Cutlery is the general umbrella term or the hypernym, the superordinate word" ([00:07:08]). ⚠️ A hyponym has a **more specific** meaning than its hypernym, not the same meaning: semantic fields are not made up of synonyms ([00:05:01]). Question 3 of the test applies the definition: *bicycle* is a hyponym of *vehicle*.
+**Opzione:** A word with a more specific, defined meaning than a more general superordinate word, as fork and spoon are hyponyms of cutlery.
+**Distrattori:**
+- A word with the same or a very similar meaning as a more general superordinate word, as fork and spoon are hyponyms of cutlery.
+- The primary, typically more literal, meaning of words.
+- The meaning of a word changes over time: awesome originally meant inspiring awe, commanding respect or intimidating, and now also means great or very good, especially among young people.
+
+**D:** ⚠️ Which five semantic fields does lesson 11 review, in order, in the list of examples that follows the discussion of hypernyms and hyponyms?
+**R:** In the same order in the lecture and in the handout, each list open ("etc."): 1) **weather**, or weather-related phenomena: rain, thunder, cloud, fog, storm, ice, sun, heat ([00:07:49]–[00:08:00]); 2) **nature**: sea, ocean, wave, tide, tree, wood, forest, lawn, meadow, river, mountain, flower, sky ([00:09:21]); 3) **feelings and emotions**: joy, sadness, sorrow, anger, fear, hope, love, affection, worry, anxiety ([00:09:41]–[00:09:46]); 4) **conflict or war**: battle, struggle, weapon, sword, rifle, defeat ([00:09:58]–[00:10:07]); 5) **study**: school, university, exam, book, student, teacher, lecturer, professor, course, subject ([00:10:18]–[00:10:47]) (handout p. 5). ⚠️ **Cutlery**, which the handout also calls a semantic field (p. 4), belongs to the earlier example of hyponyms (fork, spoon), not to this list of five.
+**Opzione:** Weather (or weather-related phenomena); nature; feelings and emotions; conflict or war; study.
+**Distrattori:**
+- Weather (or weather-related phenomena); nature; feelings and emotions; conflict or war; cutlery.
+- With -ly, adjectives become adverbs (slow → slowly); with -ness, adjectives become nouns (sweet → sweetness); with -er, verbs become nouns for somebody who performs an action (teach → teacher).
+- Text, originally a noun, used as a verb; download, originally a verb, used as a noun; up and down, originally prepositions, used as nouns (ups and downs).
+
+**D:** ⚠️ As what can semantic fields be thought of, and what are they useful for, according to lesson 11?
+**R:** "We can also think of semantic fields … as **maps, geographies of lexis**", because their rationale is "a **hierarchical, conceptual and semantic** structure and organization" ([00:11:42]–[00:11:51]; handout p. 5). They can be narrower or broader "depending on the **hypernym** … that you choose as the umbrella word … and on the **number and variety of hyponyms** that are grouped under it" ([00:12:07]). They are "very helpful … maps, to **visualize, conceptualize, study, learn, and especially memorize**, but also study and **analyze** the vocabulary of specific areas, and to encourage a **step-by-step, gradual, incremental approach** to consolidating and extending your lexical knowledge" ([00:12:36]–[00:12:54]). The handout does not have "visualise" (p. 5).
+**Opzione:** As maps of lexis: they help to visualise, conceptualise, study, learn, memorise and analyse the vocabulary of specific areas, and encourage a step-by-step, gradual, incremental approach to consolidating and extending lexical knowledge.
+**Distrattori:**
+- As maps of lexis: they help to visualise, conceptualise, study, learn, memorise and analyse the vocabulary of specific areas, but discourage a step-by-step, gradual, incremental approach to consolidating and extending lexical knowledge.
+- The creation and appearance of new words in a language: it takes place when a concept, an idea or a notion acquires a word or phrase, which is thereby added to the official lexis.
+- A new word may first be a one-off, sporadic coinage by a single speaker; if numerous and/or influential people adopt it and it reaches a critical mass of usage, it can become a recognised convention, incorporated in the language.
+
+**D:** ⚠️ How does lesson 11 define word derivation?
+**R:** "We can define word derivation as **the process through which new words are created**, are formed. For example, by **adding a prefix or a suffix** to an existing word, or by **changing the form** of an existing word, to create a new one with a **related, with a similar, but distinct meaning or grammatical category**" ([00:14:06]–[00:14:24]; handout p. 7). Lesson 01 had already described the derivation of related words through prefixes and suffixes (build/rebuild, terror/terrorism). ⚠️ The new word is related but **distinct**.
+**Opzione:** The process through which new words are formed, for example by adding a prefix or a suffix to an existing word or by changing its form, to create a new word with a related but distinct meaning or grammatical category.
+**Distrattori:**
+- The process through which new words are formed, for example by adding a prefix or a suffix to an existing word or by changing its form, to create a new word with exactly the same meaning and grammatical category.
+- Lexical sets are groups of words with related meanings or uses; more broadly, semantic fields are groups of related words with semantic similarities concerning a specific subject or area.
+- Of words that are logically, conceptually and semantically related to each other, not of synonyms.
+
+**D:** ⚠️ Which further examples of word derivation does the lecturer of lesson 11 give, and how does lesson 01 classify similar forms?
+**R:** "You can think of this as the change from a **masculine to a feminine** adjective, for example, in English, the possessive, **his or her**, or in Italian, **buono, buona**, for example, or **any form of a verb**, **I run**, as opposed to **he, she runs**. Okay, so these are all examples of word derivations" ([00:14:31]–[00:14:49]). They are **only in the lecture**: the handout gives no examples at this point (p. 7). ⚠️ Lesson 01 presents the forms of verbs (*go, goes, going, went, gone*) and of pronouns (*he, him, his*) as **inflection**, and *his shoe* / *her shoe* as the agreement of the possessive with the possessor.
+
+**D:** ⚠️ What is a prefix, and which prefixes does lesson 11 use as examples?
+**R:** "A prefix consists of **one or more letters** that you add **at the beginning**, at the start of an existing word to create a new, different one" ([00:14:53]; handout p. 7): **un-** for **negation** (*representative* → *unrepresentative*, [00:15:13]; *happy* → *unhappy*, "again an adjective … which indicates the opposite meaning", [00:15:41]) and **re-** for **repetition** (*start* → *restart*, "start again", [00:15:19]). The handout has un-, re- and "etc.", with *unhappy* as its only example (p. 7). The lecturer compares *felice* → *infelice*, where the Italian prefix is *in-* ([00:15:59]). ⚠️ A suffix, by contrast, is added to the end (question 4 of the test).
+**Opzione:** One or more letters added at the beginning of an existing word to create a new one, such as un- for negation (unrepresentative, unhappy) and re- for repetition (restart).
+**Distrattori:**
+- One or more letters added at the beginning of an existing word to create a new one, such as un- for repetition (unrepresentative, unhappy) and re- for negation (restart).
+- One or more letters added to the end of an existing word to derive a new word.
+- A relatively more general word whose meaning includes more specific words and concepts, as animal and pet are for dog and cat.
+
+**D:** ⚠️ Which suffixes does lesson 11 use as examples, and what does each do?
+**R:** **-ly** "is added to **adjectives** in English to create **adverbs**": *slow* → *slowly* ([00:16:31]); **-ness** is "very useful if you have to turn an **adjective into a noun**": *sweet* → *sweetness* ([00:16:46]–[00:16:56]); **-er** indicates "**somebody who performs an action**": from the verb *to teach* to the noun *teacher* ([00:17:07]–[00:17:22]) (handout p. 7). The handout adds that the suffix is sometimes **-or**, as in *to act* → *actor* (p. 7).
+**Opzione:** With -ly, adjectives become adverbs (slow → slowly); with -ness, adjectives become nouns (sweet → sweetness); with -er, verbs become nouns for somebody who performs an action (teach → teacher).
+**Distrattori:**
+- With -ly, adjectives become nouns (slow → slowly); with -ness, adjectives become adverbs (sweet → sweetness); with -er, verbs become nouns for somebody who performs an action (teach → teacher).
+- Text, originally a noun, used as a verb; download, originally a verb, used as a noun; up and down, originally prepositions, used as nouns (ups and downs).
+- Weather (or weather-related phenomena); nature; feelings and emotions; conflict or war; study.
+
+**D:** ⚠️ How do prefixes and suffixes differ in their effect on a word, and what are they called together, according to lesson 11?
+**R:** "We can say that **prefixes change the meaning** of a word but **usually not its word class**, they maintain the same grammatical category. In contrast, **suffixes often do change word class**, the grammatical category, such as turning a **verb into a noun** or an **adjective into a verb** or some other combinations. If we collectively refer to both prefixes and suffixes, they are called **affixes**" ([00:17:42]–[00:18:07]). ⚠️ The handout's second example is an **adjective into an adverb**, not into a verb (p. 7), and matches *slow* → *slowly*. Note the hedges: prefixes **usually** keep the word class, suffixes **often** change it.
+**Opzione:** Prefixes change the meaning of a word but usually not its word class; suffixes often do change the word class, such as turning a verb into a noun. Together they are called affixes.
+**Distrattori:**
+- Suffixes change the meaning of a word but usually not its word class; prefixes often do change the word class, such as turning a verb into a noun. Together they are called affixes.
+- Lexis is a broader, more systemic view of language, including words, phrases and expressions with their grammatical properties; vocabulary is normally understood as the collection of words known or used by a person, a group or in a specific context.
+- They are seen as closely related to each other and interdependent, rather than as separate, independent systems.
+
+**D:** ⚠️ What is clipping, and which examples does lesson 11 give?
+**R:** Clipping "involves **truncating, cutting** an existing word, **removing one or more syllables** to make it **more concise, more compact, and typically more informal**, **without, however, changing its meaning**. For example, telephone becomes **phone**, hamburger becomes **burger**, memorandum becomes **memo**, laboratory becomes **lab**" ([00:18:39]–[00:18:55]; handout p. 8, «abbreviazione»). Only the lecturer adds that the clipping can be done "towards the end, or the beginning of the word" ([00:19:03]). ⚠️ It is one of the further mechanisms of **derivation**, with blending.
+**Opzione:** Truncating an existing word, removing one or more syllables to make it more concise and typically more informal, without changing its meaning: telephone → phone, hamburger → burger, memorandum → memo, laboratory → lab.
+**Distrattori:**
+- Truncating an existing word, removing one or more syllables to make it more concise and typically more formal, without changing its meaning: telephone → phone, hamburger → burger, memorandum → memo, laboratory → lab.
+- Joining two or more existing words to create a new one, as in breakfast + lunch → brunch and smoke + fog → smog.
+- New words formed by joining the initials of multi-word phrases, as in FAQ, laser, CEO and UFO.
+
+**D:** ⚠️ What is blending, and which examples does lesson 11 give for it?
+**R:** Blending "refers to **joining two or more existing words** to create a new one. So **breakfast and lunch** … you get **brunch**, which is something in between a breakfast and a lunch. Or **smoke and fog** … you get **smog**" ([00:19:10]–[00:19:30]; handout p. 8, «fusione»). ⚠️ The course defines **compounding** with the same words, but its examples are *blackbird* and *headache*; blending is a mechanism of **derivation**, compounding of **word formation**.
+**Opzione:** Joining two or more existing words to create a new one, as in breakfast + lunch → brunch and smoke + fog → smog.
+**Distrattori:**
+- Joining two or more existing words to create a new one, as in black + bird → blackbird and head + ache → headache.
+- Truncating an existing word, removing one or more syllables to make it more concise and typically more informal, without changing its meaning: telephone → phone, hamburger → burger, memorandum → memo, laboratory → lab.
+- Changing the part of speech or grammatical category of a word without changing its form, as with the verb to google, from the name of the search engine.
+
+**D:** ⚠️ Which mechanisms does lesson 11 present as further mechanisms of word derivation, and which as mechanisms of word formation?
+**R:** Beyond prefixes and suffixes, "there are also other mechanisms through which you can create new **derived** word in English": **clipping** and **blending** ([00:18:21]–[00:19:35]; handout p. 8). Then, "moving on with **word formation**" ([00:19:45]): **borrowing**, **compounding**, **conversion** (p. 8–9), **acronyms and initialisms** ("a bit more on word formation", [00:22:43]; p. 9) and **coinage or neologism** ([00:23:15]; p. 10). ⚠️ Blending and compounding have the same definition: what places them is the section, and the examples.
+**Opzione:** Clipping and blending are further mechanisms of word derivation; borrowing, compounding, conversion, acronyms and initialisms, and coinage or neologism belong to word formation.
+**Distrattori:**
+- Clipping and compounding are further mechanisms of word derivation; borrowing, blending, conversion, acronyms and initialisms, and coinage or neologism belong to word formation.
+- Prefixes change the meaning of a word but usually not its word class; suffixes often do change the word class, such as turning a verb into a noun. Together they are called affixes.
+- Including creating new words from existing ones, adopting words from other languages, and forming fixed phrases that function as a single unit of meaning.
+
+**D:** ⚠️ How does word formation differ from word derivation, according to lesson 11?
+**R:** "Word formation … can also refer to the **creation of new words**. So word formation is a **similar process to word derivation**, but with one difference. It involves a **higher degree of lexical innovation and creativity**" ([00:19:45]–[00:19:57]; handout p. 8).
+**Opzione:** It also refers to the creation of new words, like derivation, but involves a higher degree of lexical innovation and creativity.
+**Distrattori:**
+- It also refers to the creation of new words, like derivation, but involves a lower degree of lexical innovation and creativity.
+- A relatively more general word whose meaning includes more specific words and concepts, as animal and pet are for dog and cat.
+- Typically, when the word is recorded in dictionaries, or in some cases in glossaries or other similar lexical databases: it then officially becomes part of the lexis of the language.
+
+**D:** ⚠️ What is borrowing, as a mechanism of word formation in lesson 11?
+**R:** Borrowing means "**importing a loan word from another language**, and over time that word **may become adapted** and **fully incorporated** into the lexis of the **receiving language**" ([00:20:02]). The handout says the borrowed word becomes completely integrated into the receiving language, also thanks to possible adaptations (p. 8, «prestito lessicale»). Lesson 03 had described loan words as borrowed initially temporarily, possibly with some adaptation. ⚠️ The adaptation is possible, not required, and the word does get incorporated.
+**Opzione:** Importing a loan word from another language, which over time may become adapted and fully incorporated into the lexis of the receiving language.
+**Distrattori:**
+- Importing a loan word from another language, which always keeps its original form and is never incorporated into the lexis of the receiving language.
+- A sequence of adjacent, consecutive words, such as the end of, when you go, at the bus stop: it does not correspond to a sentence.
+- A noun used mostly in British English for a shop that sells exclusively alcoholic drinks to be consumed elsewhere; the meaning of the whole differs from that of the individual words.
+
+**D:** ⚠️ What is compounding, and which examples does lesson 11 give for it?
+**R:** Compounding "happens when you **join together two or more existing words** to create a new one. So you have **black**, the adjective, you have **bird**, the noun, and this creates **blackbird**, which is a type of bird. Or you have **head**, the body part, and **ache** to indicate pain … **headache**" ([00:20:17]–[00:20:40]; handout p. 9, «composti»; the transcript writes "black bird"). ⚠️ The course defines **blending** with the same words, but its examples are *brunch* and *smog*; compounding is a mechanism of **word formation**, blending of **derivation**.
+**Opzione:** Joining together two or more existing words to create a new one, as in black + bird → blackbird and head + ache → headache.
+**Distrattori:**
+- Joining together two or more existing words to create a new one, as in breakfast + lunch → brunch and smoke + fog → smog.
+- One or more letters added at the beginning of an existing word to create a new one, such as un- for negation (unrepresentative, unhappy) and re- for repetition (restart).
+- Typically, when the word is recorded in dictionaries, or in some cases in glossaries or other similar lexical databases: it then officially becomes part of the lexis of the language.
+
+**D:** ⚠️ What is conversion, and which example does lesson 11 give first?
+**R:** Conversion is "when you **change the part of speech** or grammatical category of a word **without, however, changing its form**. So you have the verb **to Google** that is formed from the **name of the search engine**" ([00:20:49]–[00:20:58]; handout p. 9, which specifies the spelling and the pronunciation). Lesson 01 describes a related feature of English, **flexibility of function** (*light*, *book*, *walk*, *shop*). ⚠️ The word class changes, the form does not.
+**Opzione:** Changing the part of speech or grammatical category of a word without changing its form, as with the verb to google, from the name of the search engine.
+**Distrattori:**
+- Changing the form of a word without changing its part of speech or grammatical category, as with the verb to google, from the name of the search engine.
+- A sequence of adjacent, consecutive words, such as the end of, when you go, at the bus stop: it does not correspond to a sentence.
+- The process through which new words are formed, for example by adding a prefix or a suffix to an existing word or by changing its form, to create a new word with a related but distinct meaning or grammatical category.
+
+**D:** ⚠️ Which examples of conversion does lesson 11 give, and what was each word originally?
+**R:** "In English it's quite common to **keep words as they are**, but **changing and extending their grammatical functions**" ([00:21:24]; handout p. 9): **text**, "originally is a **noun**, can be used as a **verb**. I will text you tomorrow morning" ([00:21:42]); **download**, "originally is a **verb**, but can be used as a **noun**. Be careful, some downloads … can be harmful to your computer" ([00:21:54]); **up and down**, "originally two **prepositions** … can be used as **nouns**": "It's normal to have some **ups and downs** during your career" ([00:22:10]–[00:22:18]; the handout says "a career").
+**Opzione:** Text, originally a noun, used as a verb; download, originally a verb, used as a noun; up and down, originally prepositions, used as nouns (ups and downs).
+**Distrattori:**
+- Text, originally a verb, used as a noun; download, originally a noun, used as a verb; up and down, originally prepositions, used as nouns (ups and downs).
+- Meme and rizz are created from scratch; selfie, crowdfunding, cyberspace and hangry recycle parts of existing words.
+- Weather (or weather-related phenomena); nature; feelings and emotions; conflict or war; study.
+
+**D:** ⚠️ How are acronyms and initialisms formed, and which examples does lesson 11 give?
+**R:** "Acronyms and initialisms happen when new words are formed from **joining the initials**, the first letters at the beginning, of **multi-word phrases**. For example, **FAQ** from frequently asked questions, or **LASER** … light amplification by stimulated emission of radiation, or **CEO** which means chief executive officer or finally **UFO** from unidentified flying objects" ([00:22:45]–[00:23:07]; handout p. 9, which glosses CEO as «amministratore delegato» and says "Object"). ⚠️ Phone, burger, memo and lab are **clipping**, not acronyms.
+**Opzione:** New words formed by joining the initials of multi-word phrases, as in FAQ, laser, CEO and UFO.
+**Distrattori:**
+- New words formed by joining the initials of multi-word phrases, as in phone, burger, memo and lab.
+- A new word that is created from scratch.
+- Any further figurative meanings of words, beyond their primary, more literal meaning.
+
+**D:** ⚠️ Which neologisms does lesson 11 give as created from scratch, and which as recycling parts of existing words?
+**R:** With **coinage or neologism** "an entirely brand new word is created **from scratch**, from zero … not based on pre-existing words or parts of words. As in the examples of **meme**, **rizz**, which is a slang word to indicate romantic appeal or charm" ([00:23:15]–[00:23:30]; handout p. 10). "In other cases, newly coined words are **recycling parts of existing words** as their starting points, or to combine them": **selfie**, **crowdfunding**, **cyberspace**, **hangry**, "somebody who's irritable because they are hungry … a fusion of hungry and angry" ([00:23:48]–[00:24:09]; p. 10, where selfie is based on *self-*, crowdfunding is a fusion of *crowd* and *fund(ing)*, cyberspace the union of *cyber* and *space*). The transcript writes "riz" and "Crowdfinding". For the lecturer these words "didn't exist, say, 20 or 30 years ago" ([00:24:33]).
+**Opzione:** Meme and rizz are created from scratch; selfie, crowdfunding, cyberspace and hangry recycle parts of existing words.
+**Distrattori:**
+- Meme and selfie are created from scratch; rizz, crowdfunding, cyberspace and hangry recycle parts of existing words.
+- Lexical sets are groups of words with related meanings or uses; more broadly, semantic fields are groups of related words with semantic similarities concerning a specific subject or area.
+- A word with a more specific, defined meaning than a more general superordinate word, as fork and spoon are hyponyms of cutlery.
+
+**D:** ⚠️ What does lexicalisation refer to, according to lesson 11?
+**R:** "Lexicalization refers, if you like, to the **creation, to the appearance of new words** within the vocabulary of a language. And it's a process that takes place when a **concept, an idea, or notion acquires a word or phrase**, as the case may be in a language, thereby being **added to its official lexis**" ([00:25:02]–[00:25:10]). ⚠️ The handout starts from the other end: a sequence of letters (in writing) or sounds (in speech) takes on the status of a word for a concept, an idea or a notion, because it becomes gradually and conventionally shared by a substantial, or influential even if small, part of the speakers (p. 11).
+**Opzione:** The creation and appearance of new words in a language: it takes place when a concept, an idea or a notion acquires a word or phrase, which is thereby added to the official lexis.
+**Distrattori:**
+- The disappearance of words from a language: it takes place when a concept, an idea or a notion loses its word or phrase, which is thereby removed from the official lexis.
+- On a hierarchical, structured basis: at the core is a shared subject or common idea, and the words represent some of its specific aspects.
+- Meaning, including the primary meaning (denotation) and any further figurative meanings; form and function, that is, spelling, pronunciation, part of speech and how words are formed.
+
+**D:** ⚠️ In which ways can lexicalisation happen, according to lesson 11?
+**R:** "This can happen in several ways, **including** creating **new words from existing ones**, **adopting words from other languages**, or **forming fixed phrases that function as a single unit of meaning**" ([00:25:23]). The handout adds through the addition of affixes and loan words, and ends with "etc." (p. 11). "The process of lexicalization is a **key aspect of language change**, language evolution and of **lexical expansion**, which contributes to the **evolution and vitality** of languages, particularly English" ([00:25:40]; p. 11).
+**Opzione:** Including creating new words from existing ones, adopting words from other languages, and forming fixed phrases that function as a single unit of meaning.
+**Distrattori:**
+- Including creating new words from existing ones, adopting words from other languages, and forming fixed phrases that keep the separate meanings of their individual words.
+- As maps of lexis: they help to visualise, conceptualise, study, learn, memorise and analyse the vocabulary of specific areas, and encourage a step-by-step, gradual, incremental approach to consolidating and extending lexical knowledge.
+- Of words that are logically, conceptually and semantically related to each other, not of synonyms.
+
+**D:** ⚠️ What is the transition from phrase to word, as a mechanism of lexicalisation, and which examples does lesson 11 give?
+**R:** "You can have a **transition from phrase to word**. This means that **originally separate distinct words are merged or compounded**. For example, the word **cupboard** in English, which results from uniting **cup and board**, and **wheelchair** which is the fusion, the combination of **wheel and chair**" ([00:26:07]–[00:26:25]; handout p. 11). ⚠️ The transcript reads "cardboard", almost certainly a transcription error: *cup* + *board* gives **cupboard**, the handout's word.
+**Opzione:** Originally separate, distinct words are merged or compounded into one word, as in cupboard (cup + board) and wheelchair (wheel + chair).
+**Distrattori:**
+- A single word is split into separate, distinct words, as in cupboard (cup + board) and wheelchair (wheel + chair).
+- On a hierarchical, structured basis: at the core is a shared subject or common idea, and the words represent some of its specific aspects.
+- It also refers to the creation of new words, like derivation, but involves a higher degree of lexical innovation and creativity.
+
+**D:** ⚠️ What is semantic or meaning shift, and how does lesson 11 illustrate it with awesome?
+**R:** Semantic or meaning shift "happens when the **meaning of a particular word changes over time** or a new word takes on new different meaning. For example, the word **awesome** originally meant **inspiring awe, commanding respect or intimidating**. But it has now **broadened**, diversified its meaning to also mean **great or very good**, especially used by **young people**. I watched an awesome film last night" ([00:26:30]–[00:27:06]; handout p. 11, «scorrimenti semantici o cambiamenti di significato (risemantizzazione)»). ⚠️ The handout's version: originally something or someone that inspires fear or intimidates; now also something very appreciated and successful, "Oh man, the film last night was absolutely awesome!" (p. 11).
+**Opzione:** The meaning of a word changes over time: awesome originally meant inspiring awe, commanding respect or intimidating, and now also means great or very good, especially among young people.
+**Distrattori:**
+- The meaning of a word changes over time: awesome originally meant great or very good, and now also means inspiring awe, commanding respect or intimidating, especially among young people.
+- Importing a loan word from another language, which over time may become adapted and fully incorporated into the lexis of the receiving language.
+- A noun used mostly in British English for a shop that sells exclusively alcoholic drinks to be consumed elsewhere; the meaning of the whole differs from that of the individual words.
+
+**D:** ⚠️ What is an off-licence, and what does it show about lexicalisation, according to lesson 11?
+**R:** "Lexicalization processes go **beyond the formation of individual words** and also include how words are **typically repeatedly used together**, where the **meaning of the whole phrase is different from the individual words**, as in the noun **off-licence**" ([00:27:12]). It "indicates a **shop** that is typically found in neighborhoods, and it's a word that is used **mostly in British English**, and these shops sell **exclusively alcoholic drinks to be consumed elsewhere**, typically to be taken home" ([00:27:30]–[00:27:32]; the transcript writes "of license"). ⚠️ For the handout it is a British English word for a shop normally open until late at night, a sort of small supermarket selling alcoholic drinks and spirits to take away (p. 12).
+**Opzione:** A noun used mostly in British English for a shop that sells exclusively alcoholic drinks to be consumed elsewhere; the meaning of the whole differs from that of the individual words.
+**Distrattori:**
+- A noun used mostly in British English for a shop that sells exclusively alcoholic drinks to be consumed on the premises; the meaning of the whole differs from that of the individual words.
+- The meaning of a word changes over time: awesome originally meant inspiring awe, commanding respect or intimidating, and now also means great or very good, especially among young people.
+- A new word may first be a one-off, sporadic coinage by a single speaker; if numerous and/or influential people adopt it and it reaches a critical mass of usage, it can become a recognised convention, incorporated in the language.
+
+**D:** ⚠️ Which examples does lesson 11 give of sequences of words that become well-established and accepted to express a certain meaning?
+**R:** "Lexicalization also involves processes whereby **sequences of words become well-established and accepted** to express a certain meaning. For example, the sequences **make a choice**, **have a look**, and we'll see many more of these in due course" ([00:27:48]–[00:27:59]; handout p. 12, which says they become consolidated in current use). ⚠️ Cupboard and wheelchair are single words that come from a **transition from phrase to word**, not sequences of words.
+**Opzione:** Make a choice and have a look.
+**Distrattori:**
+- Cupboard and wheelchair.
+- Brunch and smog.
+- FAQ, laser, CEO and UFO.
+
+**D:** ⚠️ What does institutionalisation indicate in relation to lexicalisation, according to lesson 11?
+**R:** "Institutionalization indicates that when a new word or expression is first created, this might be a **one-off**, a sort of **sporadic coinage by a single speaker**. However, if other **numerous and or influential people** adopt that word and start using it, and this reaches a **critical mass of usage**, then the coinage or neologism **can become a recognized convention** and become accepted, which leads to institutionalizing the word, its proper **incorporation in the language**" ([00:28:08]–[00:28:27]; handout p. 12). ⚠️ "And/or": numerous **or** influential people are enough. ⚠️ In lesson 06, institutionalisation is a different notion: a defining feature of standard varieties, accepted and incorporated into official use.
+**Opzione:** A new word may first be a one-off, sporadic coinage by a single speaker; if numerous and/or influential people adopt it and it reaches a critical mass of usage, it can become a recognised convention, incorporated in the language.
+**Distrattori:**
+- A new word becomes a recognised convention as soon as a single speaker coins it, with no need for other people to adopt it or for a critical mass of usage.
+- Joining two or more existing words to create a new one, as in breakfast + lunch → brunch and smoke + fog → smog.
+- One or more letters added at the beginning of an existing word to create a new one, such as un- for negation (unrepresentative, unhappy) and re- for repetition (restart).
+
+**D:** ⚠️ When can the process of lexicalisation be considered completed, according to lesson 11?
+**R:** "Typically, when a word is **recorded, is included in dictionaries**, or in some cases **glossaries** or other similar **lexical databases**, the lexicalization process can be considered to be completed, and the word **officially** becomes part of the lexis of that particular language" ([00:28:50]). The handout says the **official** dictionaries of a language or, depending on the word's domain, glossaries or other lexical and **terminological** databases, with an explicit recognition of an "institutional" nature (p. 12).
+**Opzione:** Typically, when the word is recorded in dictionaries, or in some cases in glossaries or other similar lexical databases: it then officially becomes part of the lexis of the language.
+**Distrattori:**
+- Typically, when the word is first coined by a single speaker: it then officially becomes part of the lexis of the language.
+- Originally separate, distinct words are merged or compounded into one word, as in cupboard (cup + board) and wheelchair (wheel + chair).
+- Joining together two or more existing words to create a new one, as in black + bird → blackbird and head + ache → headache.
+
+**D:** ⚠️ According to the self-assessment test of lesson 11 (question 1), what does denotation refer to?
+**R:** **"The primary, typically more literal, meaning of words"**: lexis and vocabulary are concerned with "the types of meanings associated with different words, including their **primary meaning**, which also goes under the name of **denotation**, and any further figurative meanings" ([00:02:16]); the handout calls it the primary, more literal meaning, and the figurative meanings **connotation** (p. 3). Distractors of the test: "the figurative and creative use of language" is the trap, because it describes **connotation**; sound and rhyme, and the structure of loan-words, are not types of meaning.
+**Opzione:** the primary, typically more literal, meaning of words
+**Distrattori:**
+- the figurative and creative use of language
+- the sound of complex words and their rhyming patterns
+- the structure of loan-words adapted from other languages
+
+**D:** ⚠️ According to the self-assessment test of lesson 11 (question 2), which feature does not apply to semantic fields?
+**R:** **"They include words with the same number of syllables and similar pronunciation"**: semantic fields are made up of words that are "logically, conceptually and semantically related to each other" ([00:05:01]; handout p. 4), so what links them is meaning, not sound. The three distractors are true, in the lecturer's own words: the identification, structure and contents of semantic fields "are to a very large extent **flexible and arbitrary**" ([00:04:24]); the lexis and vocabulary of a language "are **structured** and logically arranged" ([00:04:39]); semantic fields "can be **broad** but also … **narrow**" ([00:04:50]) (p. 4). The platform writes "sematic" for *semantic*.
+**Opzione:** they include words with the same number of syllables and similar pronunciation
+**Distrattori:**
+- they can be defined in a flexible and arbitrary fashion
+- they provide a structured organisation of a set of words
+- they can be broad or narrow
+
+**D:** ⚠️ According to the self-assessment test of lesson 11 (question 3), which word is a hyponym of the hypernym vehicle?
+**R:** **"Bicycle"**: a hyponym is "a word of a more specific and defined detailed meaning, compared with the more general superordinate lexical item" ([00:06:15]; handout p. 4), as fork and spoon are of cutlery, and a bicycle is a specific type of vehicle. *Vehicle* is not one of the lesson's examples: the key holds by the definition. Distractors of the test: none is a type of vehicle. *Elephant* would fall under *animal*, the lesson's own hypernym ([00:05:53]); *write* is a verb and *slow* an adjective, the base of *slowly* in this lesson ([00:16:31]). The elephant is also the topic of the transcribed lecture in lesson 10.
+**Opzione:** bicycle
+**Distrattori:**
+- elephant
+- write
+- slow
+
+**D:** ⚠️ According to the self-assessment test of lesson 11 (question 4), what is a suffix?
+**R:** **"One or more letters added to the end of an existing word to derive a new word"**: "a suffix is the **final part** that is added **to the end**, to the conclusion of an existing word **to derive a related word**" ([00:16:12]–[00:16:26]; handout p. 7), as in *slowly*, *sweetness* and *teacher*. The key takes "one or more letters" from the definition of the **prefix**, which is added at the beginning ([00:14:53]). Distractors of the test: a suffix is made of letters, not a symbol; it is not a word at all, let alone a comparative adjective or a rare word. The *-er* of *teacher* forms nouns from verbs ([00:17:07]), not comparatives.
+**Opzione:** one or more letters added to the end of an existing word to derive a new word
+**Distrattori:**
+- a special non-alphabetical symbol used in English
+- a special kind of comparative adjective
+- a word that is used only very rarely
+
+**D:** ⚠️ According to the self-assessment test of lesson 11 (question 5), what is a coinage or neologism?
+**R:** **"A new word that is created from scratch"**: with "coinage or neologism … an entirely brand new word is **created from scratch**, from zero. This happens when the new word is not based on pre-existing words or parts of words", as in *meme* and *rizz* ([00:23:15]–[00:23:30]; handout p. 10), almost word for word. In other cases neologisms recycle parts of existing words, as in *selfie*, *crowdfunding*, *cyberspace* and *hangry* ([00:23:48]; p. 10). Distractors of the test: a neologism is a word, not a rhyming pattern, a kind of novel or a type of pronunciation.
+**Opzione:** a new word that is created from scratch
+**Distrattori:**
+- a special form of rhyming pattern used in contemporary poetry
+- a form of non-fiction novel that was popular in the early 20th century
+- a type of pronunciation that only highly educated people can understand
