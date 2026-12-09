@@ -3354,3 +3354,293 @@
 - a special form of rhyming pattern used in contemporary poetry
 - a form of non-fiction novel that was popular in the early 20th century
 - a type of pronunciation that only highly educated people can understand
+
+## Lezione 12 — The lexical system of English
+
+**D:** ⚠️ What does the lexis of English include, according to lesson 12?
+**R:** "The Lexis of English includes **hundreds of thousands of words**, or to be more technical, **lexical items**, and **multi-word phrases that act as single units**" (transcript [00:00:28]). The handout gives the Italian technical term for multi-word expressions, «espressioni polirematiche», which behave as autonomous units (p. 3). ⚠️ Hundreds of thousands is the size of the lexis of English; between 20,000 and 35,000 is the total vocabulary of an adult native speaker ([00:24:36]).
+**Opzione:** Hundreds of thousands of words, or lexical items, and multi-word phrases that act as single units.
+**Distrattori:**
+- Between 20,000 and 35,000 words, or lexical items, and multi-word phrases that act as single units.
+- Hundreds of thousands of words, or lexical items, but no multi-word phrases, which never act as single units.
+- Complexity and formality; word choice and word length; repetition; self-reference and qualifiers.
+
+**D:** ⚠️ What do idioms and slang add to vocabulary, according to the lecturer of lesson 12?
+**R:** "Idioms and slang add **emotional effects and directness and impact** to vocabulary" (transcript [00:01:01]). ⚠️ The handout says emotional effects and impact, without directness (p. 3).
+**Opzione:** Emotional effects and directness and impact.
+**Distrattori:**
+- Emotional detachment and indirectness, with less impact.
+- More formal words and more precise language.
+- Denotative, literal meanings without figurative uses.
+
+**D:** ⚠️ How must idioms often be interpreted, and is the principle of semantic compositionality followed in them, according to lesson 12?
+**R:** "In particular, idioms **must often** be interpreted as **entire units** in a **figurative sense** without decoding individually, separately, the constituent words in a **literal** way" ([00:01:09]). "In idioms, this principle is **typically not followed**. It does not apply to idioms as commonly defined" ([00:01:39]–[00:01:43]): one cannot guess their overall correct meaning by simply adding up the supposed meanings of the individual words, because this would result in nonsense ([00:02:24]). ⚠️ The handout has no "often" (idioms «vanno interpretate» as entire units, without decoding the words in a literal and denotative way) and says that the principle is not respected «di norma», as a rule (p. 3).
+**Opzione:** They must often be interpreted as entire units in a figurative sense, without decoding the constituent words in a literal way; the principle of semantic compositionality is typically not followed in them.
+**Distrattori:**
+- They must often be interpreted as entire units in a figurative sense, without decoding the constituent words in a literal way; the principle of semantic compositionality is always followed in them.
+- A reader can pause, reread and check unfamiliar words in a dictionary, whereas a listener has to grasp the information in real time; spoken language therefore needs simpler, more direct vocabulary and is typically more redundant.
+- A small number of frequently used words that make up a large percentage of typical communication, both in writing and in speech; typically grammatical or function words, like articles and prepositions.
+
+**D:** ⚠️ Which are the first five idioms of the lecturer's list of ten in lesson 12, in order, and what does each mean?
+**R:** In order, as in the handout (p. 3): **a piece of cake**, "something is very easy, very straightforward to do" ([00:02:58]); **under the weather**, "they're feeling sick, that they're not feeling well" ([00:03:08]); **bite the bullet**, "you have to deal with a difficult, unpleasant, challenging situation" ([00:03:15]); **call it a day**, "to stop working" ([00:04:45]); **hit the sack**, "informal to mean as an idiom going to bed, going to sleep" ([00:05:06]). ⚠️ For *call it a day* the handout says to finish something, to end what one is doing (p. 3). In the video the first three idioms are on one slide and the other seven on the next.
+**Opzione:** A piece of cake: something very easy, very straightforward to do; under the weather: feeling sick, not feeling well; bite the bullet: having to deal with a difficult, unpleasant, challenging situation; call it a day: to stop working; hit the sack: going to bed, going to sleep.
+**Distrattori:**
+- A piece of cake: something very easy, very straightforward to do; under the weather: having to deal with a difficult, unpleasant, challenging situation; bite the bullet: feeling sick, not feeling well; call it a day: to stop working; hit the sack: going to bed, going to sleep.
+- Idioms, like kick the bucket; phrasal verbs, like get down to; fixed expressions, like by and large.
+- Hot: very warm, high temperature, connoting very attractive, angry; cool: low temperature, connoting popular, fashionable; dead: without life, connoting very or too quiet, without action.
+
+**D:** ⚠️ Which are the last five idioms of the lecturer's list of ten in lesson 12, in order, and what does each mean?
+**R:** In order, as in the handout (p. 4): **hit the nail on the head**, "being right about something" ([00:05:33]); **the ball is in his, her, your, their court**, "it's up to the other people to make a decision or to act" ([00:06:13]); **break the ice**, "to start a conversation or the interaction with somebody else, to be the first in a group of people, very often strangers" ([00:06:43]); **beat about or beat around the bush**, "to wait very long, to waste time, to avoid certain topics, to keep things on hold" ([00:07:15]); **throw in the towel**, "you give up, you quit, you stop trying" ([00:07:50]). Only the lecturer says that the ball is in … court borrows from the field of sports and throw in the towel from boxing ([00:05:58], [00:07:32]).
+**Opzione:** Hit the nail on the head: being right about something; the ball is in his, her, your or their court: it is up to the other people to make a decision or to act; break the ice: to start a conversation or the interaction with somebody else; beat about or around the bush: to wait very long, to waste time, to avoid certain topics; throw in the towel: to give up, to quit, to stop trying.
+**Distrattori:**
+- Hit the nail on the head: to wait very long, to waste time, to avoid certain topics; the ball is in his, her, your or their court: it is up to the other people to make a decision or to act; break the ice: to start a conversation or the interaction with somebody else; beat about or around the bush: being right about something; throw in the towel: to give up, to quit, to stop trying.
+- Crazy: insane, mentally unstable, connoting positive, exciting; shark: predatory animal, connoting highly skilled, talented; master: a skilled person, a teacher or leader, connoting a slave owner, an overbearing person.
+- Complexity and formality; word choice and word length; repetition; self-reference and qualifiers.
+
+**D:** ⚠️ Where are idioms used, according to the lecturer of lesson 12?
+**R:** "These are very few of the very many, literally thousands of idioms that are used in everyday English, **mostly probably in informal colloquial English**, but some of these idioms **can also be used in writing**, when you write an email to a friend or a text or a WhatsApp message, for example, and they can **certainly also be used in more formal situations** to be able to succinctly, clearly give some very specific meanings" (transcript [00:08:03]–[00:08:32]; only in the video lecture).
+**Opzione:** Mostly, probably, in informal colloquial English, but some can also be used in writing, such as an email to a friend or a WhatsApp message, and certainly also in more formal situations, to give very specific meanings succinctly.
+**Distrattori:**
+- Only in informal colloquial English: they can never be used in writing, such as an email to a friend or a WhatsApp message, nor in more formal situations.
+- 5,000 to 10,000 words a day; a total vocabulary of about 20,000 to 35,000 words; about 2,500 or 3,000 words to understand 90% of everyday English.
+- Structural, which looks at the components of words, separating prefixes and suffixes from the root; philology, interested in etymology, the origin of words; semantics, which studies the meaning of words and of language more generally.
+
+**D:** How do idioms differ from proverbs, according to lesson 12?
+**R:** "Idioms, as we've said, are **phrases with meanings that are different from the literal interpretations of the words that form them**. While proverbs, on the other hand, are typically **complete, full sayings that summarize some received wisdom or advice**" (transcript [00:08:48]–[00:08:57]). The handout speaks of pills of wisdom or advice on how to behave (p. 4).
+**Opzione:** Idioms are phrases with meanings that are different from the literal interpretations of the words that form them; proverbs are typically complete, full sayings that summarise some received wisdom or advice.
+**Distrattori:**
+- Proverbs are phrases with meanings that are different from the literal interpretations of the words that form them; idioms are typically complete, full sayings that summarise some received wisdom or advice.
+- Strings of words that are used with little or no variation in particular social or cultural contexts, for instance when you greet somebody.
+- Spoken language typically includes more self-referential words, like the personal pronouns I, you, we, which indicate the interactive nature of its exchanges, and qualifying expressions introduced by words such as unless, except.
+
+**D:** ⚠️ Which of these examples of lesson 12 is an idiom and which are proverbs: the cat is out of the bag, an apple a day keeps the doctor away, don't judge a book by its cover?
+**R:** "The phrase, **the cat is out of the bag**, in English, is actually an **idiom** because that means that a secret has been revealed, typically unintentionally, by mistake. In that sense, it's an idiom because you cannot interpret the words literally, denotatively" ([00:09:12]–[00:09:24]). "In contrast, sayings like **an apple a day keeps the doctor away**, or **don't judge a book by its cover**, are actually **proverbs** because they offer some common sense advice, some sort of general rules to live your life properly, regardless of whether they're true or not" ([00:09:31]; handout p. 4).
+**Opzione:** The cat is out of the bag is an idiom; an apple a day keeps the doctor away and don't judge a book by its cover are proverbs.
+**Distrattori:**
+- The cat is out of the bag is a proverb; an apple a day keeps the doctor away and don't judge a book by its cover are idioms.
+- The cat is out of the bag and an apple a day keeps the doctor away are idioms; don't judge a book by its cover is a proverb.
+- The cat is out of the bag and don't judge a book by its cover are idioms; an apple a day keeps the doctor away is a proverb.
+
+**D:** ⚠️ What do idioms and proverbs have in common, according to lesson 12?
+**R:** "So idioms and proverbs have in common that they **should not be interpreted literally** because they involve **to different degrees** some **figurative uses of language** which go beyond the literality of the words that are contained in them" (transcript [00:10:16]). ⚠️ Shortly before, the lecturer says that proverbs, regardless of their factual truth, "can be interpreted more literally" ([00:09:59]); the handout gives only the conclusion, «in ogni caso», in any case (p. 4). ⚠️ The handout calls these figurative uses «non letterali, vale a dire denotativi», "not literal, that is, denotative": a slip, because denotation is the literal meaning (p. 12); the lecturer says that idioms cannot be interpreted "literally, denotatively" ([00:09:24]).
+**Opzione:** They should not be interpreted literally, because they involve, to different degrees, some figurative uses of language which go beyond the literality of their words.
+**Distrattori:**
+- They should be interpreted literally, because they involve, to different degrees, some denotative uses of language which never go beyond the literality of their words.
+- Spoken English frequently shows partial or full repetitions of words, for instance with hesitations, false starts and partial reformulations; written English tends to avoid them, because writing is much more highly and carefully planned.
+- In terms of the degree of formality of the register, with a range between the opposite extremes of informal or slang and formal or official, passing through the standard.
+
+**D:** ⚠️ What are multi-word phrases and expressions, according to lesson 12?
+**R:** "These are **sequences of two or more words**, they could also be many more words, that however **function as a single combined unit**, **often** with a meaning that is **different from the literal sum of its parts**" (transcript [00:10:43]). They are pervasive in English ([00:10:59]). The handout says a single lexical and semantic unit, whose overall meaning goes beyond (the sum of) the meanings of the single parts (p. 5).
+**Opzione:** Sequences of two or more words that function as a single combined unit, often with a meaning that is different from the literal sum of their parts.
+**Distrattori:**
+- Sequences of two or more words that function as separate units, always with a meaning that is the literal sum of their parts.
+- Combinations of a main semantic verb, a content verb, and one or more particles, typically prepositions or adverbs; Italian has no real equivalent structure.
+- A small number of frequently used words that make up a large percentage of typical communication, both in writing and in speech; typically grammatical or function words, like articles and prepositions.
+
+**D:** ⚠️ Which three categories of multi-word phrases and expressions does lesson 12 give, and with which examples?
+**R:** "So going through them we have **idioms** like **kick the bucket**, which means to die." **Phrasal verbs**: "it's time to **get down to** business, meaning it's time we get involved with the things we have to do." "Or **fixed expressions**, **by and large**, which means approximately, more or less, in total" (transcript [00:11:11]–[00:11:26]). The handout has the same three in the same order (p. 5). ⚠️ It glosses *by and large* differently: on the whole, all things considered, in general («nel complesso, tutto sommato, in generale»).
+**Opzione:** Idioms, like kick the bucket; phrasal verbs, like get down to; fixed expressions, like by and large.
+**Distrattori:**
+- Idioms, like by and large; phrasal verbs, like get down to; fixed expressions, like kick the bucket.
+- Idioms, like kick the bucket; phrasal verbs, like get down to; proverbs, like by and large.
+- Whether you are a native speaker of English or not, and your level; the level of education; age.
+
+**D:** ⚠️ What are phrasal verbs, and why are they a well-known area of difficulty for Italian learners, according to lesson 12?
+**R:** "Phrasal verbs specifically are **combinations of a main semantic verb, a content verb, and one or more particles**. **Typically** these can be **prepositions or adverbs**" (transcript [00:12:21]–[00:12:31]; handout p. 6, «di norma»). They are "a well-known area of difficulty for learners of English. Because **in Italian, we don't really have an equivalent structure**, an equivalent lexical or phraseological sequence" ([00:11:42]–[00:11:57]; only in the video lecture). ⚠️ *Run out of* has three elements ([00:12:50]): one or more particles, not exactly one.
+**Opzione:** Combinations of a main semantic verb, a content verb, and one or more particles, typically prepositions or adverbs; Italian has no real equivalent structure.
+**Distrattori:**
+- Combinations of a main semantic verb, a content verb, and exactly one particle, typically a preposition or an adverb; Italian has no real equivalent structure.
+- Strings of words that are used with little or no variation in particular social or cultural contexts, for instance when you greet somebody.
+- Hundreds of thousands of words, or lexical items, and multi-word phrases that act as single units.
+
+**D:** ⚠️ Which seven phrasal verbs does the lecturer of lesson 12 list, in order, and what does each mean?
+**R:** In order, as in the handout (p. 6): **look after**, "you take care of somebody or something", for instance an elderly relative who is sick ([00:12:39]–[00:12:45]); **run out of**, "to finish something which is no longer available", and "note that here we have three elements" ([00:12:48]–[00:12:54]); **come up with**, to think of, to propose an idea or a plan ([00:12:58]–[00:13:01]); **get rid of**, "to remove or dispose of something that you don't want anymore" ([00:13:04]–[00:13:06]); **get on with**, "you have a good relationship with somebody that you like" ([00:13:12]–[00:13:15]); **put up with**, "you have to accept, even though you're not particularly excited, something or someone who you find difficult or unpleasant to deal with" ([00:13:20]); **look forward to**, "you're excited and happy about a future event", your anticipation, your expectation ([00:13:44]–[00:13:54]). The list is open: "there are very many phrasal verbs" ([00:13:32]).
+**Opzione:** Look after: take care of somebody or something; run out of: finish something which is no longer available; come up with: think of or propose an idea or a plan; get rid of: remove or dispose of something you don't want anymore; get on with: have a good relationship with somebody; put up with: accept something or someone difficult or unpleasant to deal with; look forward to: be excited and happy about a future event.
+**Distrattori:**
+- Look after: take care of somebody or something; run out of: finish something which is no longer available; come up with: think of or propose an idea or a plan; get rid of: remove or dispose of something you don't want anymore; get on with: accept something or someone difficult or unpleasant to deal with; put up with: have a good relationship with somebody; look forward to: be excited and happy about a future event.
+- Hot: very warm, high temperature, connoting very attractive, angry; cool: low temperature, connoting popular, fashionable; dead: without life, connoting very or too quiet, without action.
+- The cat is out of the bag is an idiom; an apple a day keeps the doctor away and don't judge a book by its cover are proverbs.
+
+**D:** ⚠️ What are fixed expressions, according to lesson 12?
+**R:** "For fixed expressions, we can say that they are **strings of words** that are used with **little or no variation** in particular **social or cultural context**. For instance, when you **greet** somebody, or common phrases that are used in everyday situations" (transcript [00:14:02]–[00:14:13]). The handout mentions the formulas used when meeting someone **and when taking leave**, and other common expressions that recur regularly, normally without changing form significantly (p. 6).
+**Opzione:** Strings of words that are used with little or no variation in particular social or cultural contexts, for instance when you greet somebody.
+**Distrattori:**
+- Strings of words that can be freely varied in any social or cultural context, for instance when you greet somebody.
+- Combinations of a main semantic verb, a content verb, and one or more particles, typically prepositions or adverbs; Italian has no real equivalent structure.
+- A reader can pause, reread and check unfamiliar words in a dictionary, whereas a listener has to grasp the information in real time; spoken language therefore needs simpler, more direct vocabulary and is typically more redundant.
+
+**D:** ⚠️ Which seven fixed expressions does the lecturer of lesson 12 list, in order, and what does each mean?
+**R:** In order, as in the handout (p. 6–7): **How do you do?**, "which is a rhetorical question technically, when you introduce yourself formally to another person that you're meeting for the first time" ([00:14:13]); **as far as I know**, "to indicate the limits of your own knowledge" ([00:14:30]); **all in all**, "in sum, on the whole, in general" ([00:14:35]); **all at once**, "together, suddenly, not gradually" ([00:14:39]); **all of a sudden**, "something happens unexpectedly, without warning, without notice" ([00:14:44]); **for the time being**, "for now as things currently stand implying that they might change in the future"; **in the meantime**, "when something happens simultaneously at the same time as something else" ([00:14:51]).
+**Opzione:** How do you do? (introducing yourself formally to someone you meet for the first time); as far as I know (the limits of your own knowledge); all in all (in sum, on the whole, in general); all at once (together, suddenly, not gradually); all of a sudden (unexpectedly, without warning); for the time being (for now, as things currently stand); in the meantime (at the same time as something else).
+**Distrattori:**
+- How do you do? (introducing yourself formally to someone you meet for the first time); as far as I know (at the same time as something else); all in all (in sum, on the whole, in general); all at once (together, suddenly, not gradually); all of a sudden (unexpectedly, without warning); for the time being (for now, as things currently stand); in the meantime (the limits of your own knowledge).
+- Crazy: insane, mentally unstable, connoting positive, exciting; shark: predatory animal, connoting highly skilled, talented; master: a skilled person, a teacher or leader, connoting a slave owner, an overbearing person.
+- It denotes a dwelling, the place where you live; its connotations involve comfort, warmth and security.
+
+**D:** ⚠️ What does the formulaicity of language mean, and why is it important, according to lesson 12?
+**R:** "This means that **chunks, bits of language** are commonly used as **entire fixed forms** that allow **little or no variation** at all, but **often** are to be understood **not literally, but figuratively**. Parts of language are stable if not fixed formally, which means that they're **repeated equally or very similarly when we write or speak**. And this is very important because it contributes to the **conventional meaning of language**, which **enables people to actually understand each other**, for language to be a transparent, mutually intelligible code of communication, particularly English" (transcript [00:15:28]–[00:16:07]). The handout says in writing and in speech, even without our being consciously aware of it, and that the same principle applies analogously to other languages (p. 7).
+**Opzione:** Chunks of language are commonly used as entire fixed forms that allow little or no variation, often to be understood not literally, but figuratively, and are repeated equally or very similarly when we write or speak; this contributes to the conventional meaning of language, which enables people to understand each other.
+**Distrattori:**
+- Chunks of language are commonly used as entire fixed forms that allow little or no variation, often to be understood not literally, but figuratively, and are repeated only when we speak, never when we write; this contributes to the conventional meaning of language, which enables people to understand each other.
+- Idioms are phrases with meanings that are different from the literal interpretations of the words that form them; proverbs are typically complete, full sayings that summarise some received wisdom or advice.
+- Emotional effects and directness and impact.
+
+**D:** ⚠️ How does the vocabulary of spoken English compare with that of written English, according to lesson 12?
+**R:** "With a very sort of broad generalization, we can say that compared with writing, the vocabulary of oral spoken English tends to be **less varied and more repetitive**, **less formal**, featuring **words with fewer syllables**, so shorter words, with **more colloquialisms** and **more self-referential words**, like typically personal pronouns, for instance, I and you" ([00:16:43]–[00:17:11]; the speech recognition writes "more repressive", the handout says «più ripetitivo», p. 8). "In contrast, written English tends to use **more varied vocabulary** with **more complex or longer sentences**, **more formal words** and, if you like, **more precise language** for a better organized message" ([00:17:19]). There are exceptions, for example due to genres, text types or registers ([00:17:35]; p. 8).
+**Opzione:** Spoken vocabulary tends to be less varied and more repetitive, less formal, with shorter words of fewer syllables, more colloquialisms and more self-referential words; written English tends to use more varied vocabulary, with more complex or longer sentences, more formal words and more precise language.
+**Distrattori:**
+- Written vocabulary tends to be less varied and more repetitive, less formal, with shorter words of fewer syllables, more colloquialisms and more self-referential words; spoken English tends to use more varied vocabulary, with more complex or longer sentences, more formal words and more precise language.
+- Structural, which looks at the components of words, separating prefixes and suffixes from the root; philology, interested in etymology, the origin of words; semantics, which studies the meaning of words and of language more generally.
+- They must often be interpreted as entire units in a figurative sense, without decoding the constituent words in a literal way; the principle of semantic compositionality is typically not followed in them.
+
+**D:** ⚠️ Which four key linguistic differences set apart the vocabulary of written and spoken English, in order, according to lesson 12?
+**R:** "So **one level is complexity and formality** … **Word choice and word length** are also very important in this differentiation … And in particular, spoken English frequently shows partial or full **repetitions** of words … Another differentiation has to do with **self-reference and qualifiers**" (transcript [00:18:19]–[00:19:31]). The handout has the same four in the same order, and calls them the peculiarities that distinguish the two main modalities of diamesic variation (p. 8–9). ⚠️ Audience and intention, and planning, are the **situational**, non-linguistic factors that come next ([00:20:13]–[00:21:14]).
+**Opzione:** Complexity and formality; word choice and word length; repetition; self-reference and qualifiers.
+**Distrattori:**
+- Complexity and formality; word choice and word length; repetition; audience and intention.
+- Complexity and formality; word choice and word length; planning; self-reference and qualifiers.
+- The meaning of words, and in languages more generally.
+
+**D:** ⚠️ What does lesson 12 say about the repetition of words in spoken and in written English?
+**R:** "Spoken English frequently shows **partial or full repetitions of words**. For instance, in case of **hesitations, false starts, partial reformulations** like in casual informal conversations with friends or with family. In contrast, **written English tends to avoid them** because writing is **much more highly and carefully planned**, organized" (transcript [00:19:01]–[00:19:22]). ⚠️ The handout gives another reason: writing avoids these phenomena because they have no reason to exist there (p. 8).
+**Opzione:** Spoken English frequently shows partial or full repetitions of words, for instance with hesitations, false starts and partial reformulations; written English tends to avoid them, because writing is much more highly and carefully planned.
+**Distrattori:**
+- Written English frequently shows partial or full repetitions of words, for instance with hesitations, false starts and partial reformulations; spoken English tends to avoid them, because speaking is much more highly and carefully planned.
+- They should not be interpreted literally, because they involve, to different degrees, some figurative uses of language which go beyond the literality of their words.
+- In terms of the degree of formality of the register, with a range between the opposite extremes of informal or slang and formal or official, passing through the standard.
+
+**D:** What are self-reference and qualifiers, as a difference between spoken and written vocabulary, according to lesson 12?
+**R:** "Spoken language typically includes more so-called **self-referential words**, like the personal pronouns **I, you, we**, which indicates the **interactive nature** of its typical exchanges, which are done with people who participate there and then, in the moment, and **qualifying expressions** that are normally introduced by words such as **unless, except**", as when you set conditions about what might happen in a situation you share with somebody else (transcript [00:19:31]–[00:20:01]). The handout orders the pronouns "I", "we", "you", and says they place the participants with respect to the situation, which underlines the eminently social and interactive nature of these exchanges (p. 9).
+**Opzione:** Spoken language typically includes more self-referential words, like the personal pronouns I, you, we, which indicate the interactive nature of its exchanges, and qualifying expressions introduced by words such as unless, except.
+**Distrattori:**
+- Spoken language typically includes more self-referential words, like unless, except, which indicate the interactive nature of its exchanges, and qualifying expressions introduced by words such as I, you, we.
+- 5,000 to 10,000 words a day; a total vocabulary of about 20,000 to 35,000 words; about 2,500 or 3,000 words to understand 90% of everyday English.
+- Idioms, like kick the bucket; phrasal verbs, like get down to; fixed expressions, like by and large.
+
+**D:** ⚠️ Which situational factors affect the choice of vocabulary in writing and speaking, according to lesson 12?
+**R:** There are "contextual, situational motivations that affect the vocabulary that is used. And they include, **among others**, the following factors": **audience and intention**, because "the choice of vocabulary depends **to a large extent** on the audience and the purpose of the communication, with **writing** generally for **more formal** purposes and uses, and **speaking** for **more immediate everyday or social interactions** of a casual nature"; and **planning, preparation**, because "**writers** normally have **more time and ease** to carefully select and organize their words for clarity and coherence" (transcript [00:20:27]–[00:21:14]; handout p. 9–10, which adds official situations to the formal ones).
+**Opzione:** Among others, the audience and intention of the communication, with writing generally for more formal purposes and speaking for more immediate everyday or social interactions, and planning, because writers normally have more time to carefully select and organise their words.
+**Distrattori:**
+- Among others, the audience and intention of the communication, with writing generally for more formal purposes and speaking for more immediate everyday or social interactions, and planning, because speakers normally have more time to carefully select and organise their words.
+- Hundreds of thousands of words, or lexical items, and multi-word phrases that act as single units.
+- The cat is out of the bag is an idiom; an apple a day keeps the doctor away and don't judge a book by its cover are proverbs.
+
+**D:** ⚠️ What can a reader do that a listener cannot, and what follows for the vocabulary of spoken language, according to lesson 12?
+**R:** "A **reader** looking at a particularly complex, dense text **can pause, reread, look up, check the meaning in a dictionary** of unfamiliar words, whereas in conversation, a **listener** has to grasp, has to understand the information **in real time**, necessitating therefore **simpler, more direct vocabulary**, which is also why oral spoken language is typically **more redundant** than writing. It has built-in repetition" (transcript [00:22:05]–[00:22:39]). Writers and speakers choose their vocabulary accordingly, in relation to diamesic variation ([00:21:45]; the speech recognition writes "diametric"). The handout speaks of a typical face-to-face conversation, and says oral communication is more redundant in English as in other languages (p. 10).
+**Opzione:** A reader can pause, reread and check unfamiliar words in a dictionary, whereas a listener has to grasp the information in real time; spoken language therefore needs simpler, more direct vocabulary and is typically more redundant.
+**Distrattori:**
+- A reader can pause, reread and check unfamiliar words in a dictionary, whereas a listener has to grasp the information in real time; spoken language therefore needs more complex, more varied vocabulary and is typically less redundant.
+- It denotes a dwelling, the place where you live; its connotations involve comfort, warmth and security.
+- They must often be interpreted as entire units in a figurative sense, without decoding the constituent words in a literal way; the principle of semantic compositionality is typically not followed in them.
+
+**D:** ⚠️ Where are contracted forms such as isn't, aren't and don't have typical, and where are they best avoided, according to lesson 12?
+**R:** "One feature that is **more typical of oral spoken texts and of informal written texts** in particular is that of contractions or contracted forms", the shorter forms of certain verbs, for example with negation: **isn't** for is not, **aren't** for are not, **don't have** for do not have, "and then there are many more" ([00:22:47]–[00:23:15]). They are more typical of speech "in the interest of quick, fast, efficient pronunciation, but they **can also be found in informal and familiar written language**, for instance in texts or emails that are sent informally to friends and family. But these shorter contracted verb forms are **typically best avoided in formal and official texts**", for example an essay, a project or a dissertation at university (transcript [00:23:22]–[00:23:52]; handout p. 10).
+**Opzione:** They are more typical of spoken texts and of informal written texts, such as texts or emails to friends and family; they are typically best avoided in formal and official texts, such as an essay or a dissertation at university.
+**Distrattori:**
+- They are more typical of formal and official texts, such as an essay or a dissertation at university; they are typically best avoided in spoken texts and in informal written texts, such as texts or emails to friends and family.
+- Idioms are phrases with meanings that are different from the literal interpretations of the words that form them; proverbs are typically complete, full sayings that summarise some received wisdom or advice.
+- Whether you are a native speaker of English or not, and your level; the level of education; age.
+
+**D:** ⚠️ According to the estimates of lesson 12, how many words does an adult native speaker of English use daily, how large is their total vocabulary, and how many words are needed to understand 90% of everyday English?
+**R:** "Although it is difficult to provide accurate, reliable statistics and data, some estimates indicate that typically an adult native speaker of English uses **between 5,000 and 10,000 words** in their **daily** speaking and writing" ([00:24:11]). This "is much smaller than their **total vocabulary** … which tends to be in the region of about **between 20,000 and 35,000**", depending, for the lecturer only, on education or socioeconomic background ([00:24:36]–[00:24:52]). "To understand **90% of everyday English**, you would need a vocabulary of about **2,500 or 3,000 words**" ([00:25:03]). ⚠️ The handout says up to 90% («fino al 90%»), and that about 2,500–3,000 words are necessary (and sufficient) (p. 10–11).
+**Opzione:** 5,000 to 10,000 words a day; a total vocabulary of about 20,000 to 35,000 words; about 2,500 or 3,000 words to understand 90% of everyday English.
+**Distrattori:**
+- 2,500 to 3,000 words a day; a total vocabulary of about 20,000 to 35,000 words; about 5,000 or 10,000 words to understand 90% of everyday English.
+- 5,000 to 10,000 words a day; a total vocabulary of hundreds of thousands of words; about 2,500 or 3,000 words to understand 90% of everyday English.
+- 20,000 to 35,000 words a day; a total vocabulary of about 5,000 to 10,000 words; about 2,500 or 3,000 words to understand 90% of everyday English.
+
+**D:** ⚠️ What are the very high-frequency words, and which words are they typically, according to lesson 12?
+**R:** "**Both in writing and orality**, there are some very high frequency words, which are a **small number of frequently used words** that make up a **large percentage of typical communication**. Typically, this applies to **grammatical or function words** like **articles and prepositions**" (transcript [00:25:38]–[00:25:50]). ⚠️ The handout adds **pronouns**, and calls them closed-class words, which belong to categories with relatively few members, as against nouns, adjectives and verbs (p. 11).
+**Opzione:** A small number of frequently used words that make up a large percentage of typical communication, both in writing and in speech; typically grammatical or function words, like articles and prepositions.
+**Distrattori:**
+- A small number of frequently used words that make up a large percentage of typical communication, both in writing and in speech; typically content words, like nouns, adjectives and verbs.
+- They should not be interpreted literally, because they involve, to different degrees, some figurative uses of language which go beyond the literality of their words.
+- Mostly, probably, in informal colloquial English, but some can also be used in writing, such as an email to a friend or a WhatsApp message, and certainly also in more formal situations, to give very specific meanings succinctly.
+
+**D:** ⚠️ Which individual factors that affect the use of vocabulary does lesson 12 list, in order?
+**R:** "A number of individual factors affect the use of vocabulary. We can list **just some of them**": **whether you are a native speaker** of English or not, and in the latter case your level, from absolute beginner to advanced; **the level of education**, because "in general well-educated people tend to acquire and use larger, more diverse, more precise vocabulary"; **age**, because babies "have to learn vocabulary and the ability to efficiently use language may decline with old age" (transcript [00:25:50]–[00:26:29]). The handout has the same three in the same order (p. 11). ⚠️ Audience and intention, and planning, are the **situational** factors of the same section ([00:20:48]–[00:21:14]), not individual ones.
+**Opzione:** Whether you are a native speaker of English or not, and your level; the level of education; age.
+**Distrattori:**
+- Whether you are a native speaker of English or not, and your level; the level of education; the audience and intention of the communication.
+- Whether you are a native speaker of English or not, and your level; planning and preparation; age.
+- Emotional effects and directness and impact.
+
+**D:** ⚠️ Which levels of analysis for lexis and vocabulary does lesson 12 present, and what does each look at?
+**R:** Lexis and vocabulary "can be analyzed in many ways that are **complementary** to each other": the **structural** level, "when you look at the components of words to separate **prefixes from suffixes from the root** part of the word" ([00:27:19]); **philology**, which "is interested in **etymology**, which is the **origin of words**, from where they emerged, their origin, when and how" ([00:27:31]); **semantics**, which "studies specifically the **meaning of words and language more generally** with regard to denotation and connotation and families of related words that form semantic fields" ([00:27:41]). Same three in the same order in the handout (p. 12). ⚠️ In question 4 of the test, "the origin of difficult words" is the trap for semantics.
+**Opzione:** Structural, which looks at the components of words, separating prefixes and suffixes from the root; philology, interested in etymology, the origin of words; semantics, which studies the meaning of words and of language more generally.
+**Distrattori:**
+- Structural, which looks at the components of words, separating prefixes and suffixes from the root; philology, which studies the meaning of words and of language more generally; semantics, interested in etymology, the origin of words.
+- They are more typical of spoken texts and of informal written texts, such as texts or emails to friends and family; they are typically best avoided in formal and official texts, such as an essay or a dissertation at university.
+- The figurative, hidden and implicit meanings conveyed by words.
+
+**D:** ⚠️ What does the word home denote, and what are its connotations, according to lesson 12?
+**R:** "Here we have the example of **home**, which **denotatively** means **a dwelling, the place where you live**, but its **connotations** involve **comfort, warmth and security**" (transcript [00:28:29]; handout p. 12, which calls the connotations secondary, more indirect and allusive). ⚠️ Only the handout adds that in baseball "home (plate)" refers, **again denotatively**, to the most important base of the field: a change of context gives another denotation, not a connotation (p. 12).
+**Opzione:** It denotes a dwelling, the place where you live; its connotations involve comfort, warmth and security.
+**Distrattori:**
+- It denotes comfort, warmth and security; its connotations involve a dwelling, the place where you live.
+- It denotes a dwelling, the place where you live; it has no connotations, since its meaning is only literal.
+- It is most evident in idioms and multi-word fixed expressions.
+
+**D:** ⚠️ In the table of lesson 12, what are the denotation and the connotation of hot, cool and dead?
+**R:** From the table of the handout (p. 13, repeated on p. 14): **hot**, denotation very warm, high temperature, connotation **very attractive, angry**; **cool**, denotation low temperature, connotation **popular, fashionable**; **dead**, denotation without life, connotation **very/too quiet, without action**. The lecturer only reads the six words, very frequent everyday words, and explains the three columns (transcript [00:28:46]–[00:29:22]).
+**Opzione:** Hot: very warm, high temperature, connoting very attractive, angry; cool: low temperature, connoting popular, fashionable; dead: without life, connoting very or too quiet, without action.
+**Distrattori:**
+- Hot: very warm, high temperature, connoting popular, fashionable; cool: low temperature, connoting very attractive, angry; dead: without life, connoting very or too quiet, without action.
+- Sequences of two or more words that function as a single combined unit, often with a meaning that is different from the literal sum of their parts.
+- Spoken English frequently shows partial or full repetitions of words, for instance with hesitations, false starts and partial reformulations; written English tends to avoid them, because writing is much more highly and carefully planned.
+
+**D:** ⚠️ In the table of lesson 12, what are the denotation and the connotation of crazy, shark and master?
+**R:** From the table of the handout (p. 13, repeated on p. 14): **crazy**, denotation insane, mentally unstable, connotation **positive, exciting**; **shark**, denotation predatory animal, connotation **highly skilled, talented**; **master**, denotation a skilled person, a teacher or leader, connotation **a slave owner, an overbearing person**. ⚠️ The direction changes: crazy goes from a negative denotation to a positive connotation, master the other way round. The lecturer only reads the words (transcript [00:29:14]–[00:29:28]).
+**Opzione:** Crazy: insane, mentally unstable, connoting positive, exciting; shark: predatory animal, connoting highly skilled, talented; master: a skilled person, a teacher or leader, connoting a slave owner, an overbearing person.
+**Distrattori:**
+- Crazy: insane, mentally unstable, connoting positive, exciting; shark: predatory animal, connoting highly skilled, talented; master: a slave owner, an overbearing person, connoting a skilled person, a teacher or leader.
+- Sequences of two or more words that function as a single combined unit, often with a meaning that is different from the literal sum of their parts.
+- Spoken language typically includes more self-referential words, like the personal pronouns I, you, we, which indicate the interactive nature of its exchanges, and qualifying expressions introduced by words such as unless, except.
+
+**D:** ⚠️ In which further terms can lexis and vocabulary be analysed, according to lesson 12, and what range do they cover?
+**R:** "Lexis and vocabulary can also be analysed in terms of the **degree of formality of the register**, with a range between the opposite extremes of **informal/slang** and **formal/official**, passing through the **standard** and the various intermediate gradations" (handout p. 13). The lecturer describes "a list of words in **standard everyday English** on the left and their corresponding **more informal** versions" on the right (transcript [00:29:40]–[00:30:05]). ⚠️ The table is missing: p. 14 of the handout repeats the table of denotation and connotation, and the lecturer does not read the pairs aloud.
+**Opzione:** In terms of the degree of formality of the register, with a range between the opposite extremes of informal or slang and formal or official, passing through the standard.
+**Distrattori:**
+- In terms of the degree of formality of the register, with a range between the opposite extremes of standard and formal or official, passing through informal or slang.
+- The meaning of a complex expression is the sum of the meanings of its components.
+- Mostly, probably, in informal colloquial English, but some can also be used in writing, such as an email to a friend or a WhatsApp message, and certainly also in more formal situations, to give very specific meanings succinctly.
+
+**D:** ⚠️ According to the self-assessment test of lesson 12 (question 1), what does the term "phrase" refer to in English linguistics?
+**R:** **"A sequence of two or more consecutive words"**: phrase "in English applied linguistics is not equivalent to sentence in the common sense, in the common usage, but refers to a sequence of two, three, four, five or more adjacent consecutive words" ([00:00:44]; handout p. 3, which adds regardless of their syntactic and semantic completeness). Lesson 11 gives the same definition. Distractors of the test: "a specific phase in the development of oral language skills" plays on the sound of the word, *phase* for *phrase*; a short text that describes an image and a rhyming pattern in sonnets have nothing to do with the definition, which concerns adjacent words, whatever their content or form.
+**Opzione:** a sequence of two or more consecutive words
+**Distrattori:**
+- a short text that describes an image
+- a rhyming pattern in sonnets
+- a specific phase in the development of oral language skills
+
+**D:** ⚠️ According to the self-assessment test of lesson 12 (question 2), what does the principle of semantic compositionality state?
+**R:** **"The meaning of a complex expression is the sum of the meanings of its components"**: the principle "states that the meaning of a complex expression is the result of the combined meanings of its individual parts" ([00:01:25]; handout p. 3). Distractors of the test: "idioms can be correctly interpreted in relation to the age of speakers" names idioms, the expressions in which the principle "is typically not followed" ([00:01:39]), and age, one of the individual factors that affect the use of vocabulary ([00:26:29]); "it is easier to write a composition than to talk with a stranger" plays on the sound of the term, *composition* for *compositionality*; the principle concerns meaning, not pronunciation.
+**Opzione:** the meaning of a complex expression is the sum of the meanings of its components
+**Distrattori:**
+- a shorter word can be more difficult to pronounce than a longer one
+- it is easier to write a composition than to talk with a stranger
+- idioms can be correctly interpreted in relation to the age of speakers
+
+**D:** ⚠️ According to the self-assessment test of lesson 12 (question 3), what is true of the formulaicity of language, with regard to English?
+**R:** **"Is most evident in idioms and multi-word fixed expressions"**: "idioms and multi-word fixed expressions, like the ones we've seen, are typical examples of formulaic language" ([00:15:18]; handout p. 7). The key turns "typical examples" into "most evident". Distractors of the test: all three restrict formulaicity with "only". The first two are mirror options that cancel each other out: parts of language "are repeated equally or very similarly when we write or speak" ([00:15:44]; the handout: in writing and in speech). The third, "only to informal uses, when people know each other very well", is contradicted by How do you do?, used "when you introduce yourself formally to another person that you're meeting for the first time" ([00:14:13]).
+**Opzione:** is most evident in idioms and multi-word fixed expressions
+**Distrattori:**
+- applies only to writing, but not to oral/spoken language
+- applies only to oral/spoken language, but not to writing
+- applies only to informal uses, when people know each other very well
+
+**D:** ⚠️ According to the self-assessment test of lesson 12 (question 4), what does semantics study in linguistics?
+**R:** **"The meaning of words, and in languages more generally"** (the platform's wording): semantics "studies specifically the meaning of words and language more generally with regard to denotation and connotation and families of related words that form semantic fields" ([00:27:41]; handout p. 12). Distractors of the test: "the origin of difficult words" is another level of analysis, etymology, which interests philology ([00:27:31]), with "difficult" added; the degree of formality of words is a further way of analysing vocabulary, from informal/slang to formal/official (p. 13), not what semantics studies; the pronunciation of loan-words is not a matter of meaning.
+**Opzione:** the meaning of words, and in languages more generally
+**Distrattori:**
+- the origin of difficult words
+- the pronunciation of loan-words imported into English from other languages
+- the degree of formality of words and phrases
+
+**D:** ⚠️ According to the self-assessment test of lesson 12 (question 5), what does connotation refer to?
+**R:** **"The figurative, hidden and implicit meanings conveyed by words"**: "connotation refers to the additional layers of meaning, which are often implicit or emotional, associated with a word" ([00:28:15]; handout p. 12); home denotes a dwelling, but its connotations involve comfort, warmth and security ([00:28:29]). Distractors of the test: "the literal, most common interpretation of a rare and difficult word" describes denotation, "the literal primary dictionary definition of a word" ([00:27:58]), with "rare and difficult" added, while the lesson's examples are very frequent everyday words ([00:28:46]); the pronunciation of short words and the difficulties of learners have nothing to do with meaning. Question 1 of lesson 11 is the mirror image, with denotation as the key.
+**Opzione:** the figurative, hidden and implicit meanings conveyed by words
+**Distrattori:**
+- the fact that short words are easy to pronounce in English
+- the literal, most common interpretation of a rare and difficult word
+- the difficulty of learners in acquiring complex vocabulary
