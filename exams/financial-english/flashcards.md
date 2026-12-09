@@ -4589,3 +4589,293 @@
 - semantic shift
 - adaptation
 - calque
+
+## Lezione 16 — Phraseology and extended units of meaning
+
+**D:** ⚠️ How does lesson 16 define phraseology?
+**R:** "Phraseology is the **area of applied linguistics** that studies the **combinations of words** and how the **lexical items** of languages **interact with each other** to **create and express meanings**" (transcript [00:00:25]; handout p. 4). It is the key of question 1 of the test, in other words: "lexical combinations and their potential to create and convey meanings". ⚠️ The origin of single words is etymology, the concern of philology (lesson 12), not of phraseology.
+**Opzione:** The area of applied linguistics that studies the combinations of words and how the lexical items of languages interact with each other to create and express meanings.
+**Distrattori:**
+- The area of applied linguistics that studies the origins of single words and how the lexical items of languages have changed their meanings over time.
+- The words and phrases used within a discipline, field of study or profession to communicate knowledge.
+- The systematic study of language based on large, digital, sampled collections of genuine, real texts, called corpora; corpora is the plural form, the singular is corpus, a word that derives from Latin.
+
+**D:** ⚠️ In which uses of the language is phraseology important, according to lesson 16?
+**R:** "Phraseology is very important both in **productive uses** of the language, for example **speaking and writing**, as well as in **receptive** ones, **listening and reading**, and is also crucial for **any interaction**, for instance in **conversation** and when **chatting on messaging apps or social media**" (transcript [00:00:40]; handout p. 4). Receptive uses are "**equally important**, as we need to be able to understand the meanings conveyed by others as a result of their chosen word combinations" ([00:08:36]; p. 6). ⚠️ Productive uses produce language (speaking, writing); receptive uses take it in (listening, reading).
+**Opzione:** Both in productive uses, speaking and writing, and in receptive ones, listening and reading; it is also crucial for any interaction, for instance in conversation and when chatting on messaging apps or social media.
+**Distrattori:**
+- Both in productive uses, listening and reading, and in receptive ones, speaking and writing; it is also crucial for any interaction, for instance in conversation and when chatting on messaging apps or social media.
+- On a conceptual continuum from the more concrete to the more abstract: from collocation, the most concrete applied notion, to semantic prosody, the most abstract.
+- Since language and culture are intimately related, they give an insight into how language reflects especially dominant socio-cultural values, which is particularly interesting for English, given its global use.
+
+**D:** ⚠️ How long has phraseology been studied, and when did its current understanding start to stabilise, according to lesson 16?
+**R:** "Although phraseology has been studied for a **very long time** in linguistics and with reference to a **variety of languages** over time, its **current understanding** that we adopt here for these lectures and for this course started to stabilize in the **early 20th century**" (transcript [00:01:05]; handout p. 4, which adds "starting from its primordial and approximate forms"). ⚠️ The **mid-1990s** are the date of Sinclair's extended units of meaning ([00:12:08]), not of phraseology.
+**Opzione:** For a very long time, in linguistics and with reference to a variety of languages; its current understanding started to stabilise in the early 20th century.
+**Distrattori:**
+- For a very long time, in linguistics and with reference to a variety of languages; its current understanding started to stabilise in the mid-1990s.
+- For many years a professor of modern English language at the University of Birmingham; he contributed especially to corpus linguistics, lexicography, language teaching and discourse analysis, and is recognised as a pioneer of corpus linguistics.
+- Especially in science, technology and digital culture, where progress creates terms for new concepts; words like software, smartphone and gigabyte have entered everyday languages.
+
+**D:** ⚠️ How does lesson 16 distinguish a sentence from a phrase?
+**R:** "In English, the term phrase is **different from sentence**. By **sentence** we mean a **statement confined between two full stops** in writing and its equivalent in oral or spoken language, sometimes called **utterance** more technically in linguistics" (transcript [00:02:03]–[00:02:10]). A **phrase** "indicates a **sequence of consecutive adjacent words** that are **not necessarily grammatically and syntactically complete**, that expresses a **specific meaning**. This meaning is **often non-compositional**", that is, "different from the sum or aggregation of the component words" ([00:02:34]–[00:02:54]; handout p. 4). ⚠️ *Phrase* "may sound similar to *frase* in Italian, but the meaning is completely different" ([00:01:50]): the Italian *frase* is a sentence. The handout adds that a phrase corresponds roughly to «sequenza lessicale», «n-gramma» and «sintagma», with slightly different nuances, and that, unlike a «sintagma», it is not necessarily complete (p. 4).
+**Opzione:** Sentence: a statement between two full stops in writing, or its spoken equivalent, sometimes called utterance; phrase: a sequence of consecutive adjacent words, not necessarily grammatically and syntactically complete, expressing a specific meaning.
+**Distrattori:**
+- Sentence: a statement between two full stops in writing, or its spoken equivalent, sometimes called utterance; phrase: a sequence of consecutive adjacent words, necessarily grammatically and syntactically complete, expressing a specific meaning.
+- A collection of corresponding specialised terminology in two languages.
+- Enabling efficient and effective communication among experts of a discipline.
+
+**D:** ⚠️ What is the difference between a descriptive and a prescriptive approach to language, according to lesson 16?
+**R:** "A **descriptive approach** means that we are interested in **observing how language behaves naturally**, which means language phenomena **as they occur in reality**. This is in contrast to a **prescriptive approach**, which instead is more concerned with **dictating how language is supposed to work or should work according to experts and linguists**" (transcript [00:03:34]–[00:03:47]; handout p. 4, where the prescriptive approach imposes, "or at any rate presupposes", how language should work). Phraseology, as understood in the course, "is representative of a **descriptive and empirical** approach to the study of language" ([00:03:14]).
+**Opzione:** Descriptive: observing how language behaves naturally, as language phenomena occur in reality; prescriptive: dictating how language is supposed to work or should work according to experts and linguists.
+**Distrattori:**
+- Descriptive: dictating how language is supposed to work or should work according to experts and linguists; prescriptive: observing how language behaves naturally, as language phenomena occur in reality.
+- Different but complementary, compatible levels of analysis: each has its own autonomy, but taken together they form a powerful model of lexical and phraseological analysis.
+- Clarity and precision of communication, in writing as well as in oral spoken language, for the experts of a field; for the same reason, it can act as a barrier to understanding for people from outside that field.
+
+**D:** ⚠️ What does an empirical approach to language mean, according to lesson 16?
+**R:** "An **empirical approach** refers to the fact that the focus is on **observing natural language data**. **Actual facts of written and oral spoken language** as it is really used by people **rather than speculating on abstract, hypothetical or fictitious examples**" (transcript [00:04:04]–[00:04:13]; handout p. 5). For the lecturer, this is "very important to our approach to learning and studying English at an upper intermediate and advanced level" ([00:04:26]). ⚠️ The data are of **written and spoken** language alike.
+**Opzione:** The focus is on observing natural language data, actual facts of written and oral spoken language as really used by people, rather than speculating on abstract, hypothetical or fictitious examples.
+**Distrattori:**
+- The focus is on observing natural language data, actual facts of written language only, not of oral spoken language, rather than speculating on abstract, hypothetical or fictitious examples.
+- Collocation, colligation, semantic preference and semantic prosody, which is also known as discourse prosody.
+- Language learning, cross-linguistic comparison, for example between Italian and English, and translation, as well as a range of other purposes.
+
+**D:** ⚠️ How does lesson 16 define corpus linguistics, and what are corpora?
+**R:** "**Corpus linguistics** is the **systematic study of language** based on **large, digital, sampled collections of genuine, real texts**. These collections are called **corpora**. This is the **plural** form, the **singular is corpus**, and as you can guess, this word derives from **Latin**" (transcript [00:04:52]–[00:05:07]; handout p. 5: large collections of representative digital samples of real texts, "both written and oral"). "The concepts and the theories that we present in this teaching unit, this lecture and the following ones, **derive from corpus linguistics**" ([00:04:35]).
+**Opzione:** The systematic study of language based on large, digital, sampled collections of genuine, real texts, called corpora; corpora is the plural form, the singular is corpus, a word that derives from Latin.
+**Distrattori:**
+- The systematic study of language based on large, digital, sampled collections of genuine, real texts, called corpus; corpus is the plural form, the singular is corpora, a word that derives from Latin.
+- Collocation is the foundation of the whole framework; colligation builds on collocation and provides the basis for semantic preference, which feeds into semantic prosody.
+- Efficiency: experts communicate complex concepts quickly and clearly to their peers; essential expertise: familiarity with the terminology demonstrates expertise, lends credibility and is necessary to engage with the subject and its community.
+
+**D:** ⚠️ Which approaches does corpus linguistics use, according to lesson 16?
+**R:** "Corpus linguistics is an **empirical, data-driven methodology** of studying language through actual linguistic data that uses both **quantitative**, for example, **frequency counts, keyword analysis**, and **qualitative**, for instance, **context and discourse analysis** approaches to uncover and analyze the features of **natural language behavior**" (transcript [00:05:14]–[00:05:32]; handout p. 5, which closes the quantitative examples with «ecc.»). ⚠️ Counting occurrences and keywords is quantitative; context and discourse analysis are qualitative.
+**Opzione:** Both quantitative approaches, for example frequency counts and keyword analysis, and qualitative ones, for instance context and discourse analysis, to uncover and analyse the features of natural language behaviour.
+**Distrattori:**
+- Both quantitative approaches, for example context and discourse analysis, and qualitative ones, for instance frequency counts and keyword analysis, to uncover and analyse the features of natural language behaviour.
+- The first two, collocation and colligation, are quite similar terms but involve significant differences in meaning; the third and fourth share the first part, semantic: semantic preference and semantic prosody.
+- To move beyond basic and fragmented use of vocabulary, to achieve fluency and naturalness of expression; this also supports confidence in understanding the language produced by others.
+
+**D:** ⚠️ What does corpus linguistics focus on identifying and describing, and why does this help to learn vocabulary, according to lesson 16?
+**R:** "Corpus linguistics focuses on **identifying and describing patterns and regularities** in language, which means **occurrences of language use with the same or similar form and or function**" (transcript [00:05:50]; handout p. 5, which says it focuses **mostly** on them). "This is in fact why corpus linguistics is particularly helpful to **study and learn the lexis, the vocabulary** of English, and understand **how it interacts with grammar and syntax** in the production and interpretation of meaning" ([00:06:16]; the handout calls it the main reason). ⚠️ Lexis interacts with grammar and syntax: lesson 11 calls lexis and grammar interdependent, not separate systems.
+**Opzione:** Patterns and regularities, i.e. occurrences of language use with the same or similar form and/or function; this is why it helps to study and learn the lexis of English and how it interacts with grammar and syntax.
+**Distrattori:**
+- Patterns and regularities, i.e. occurrences of language use with the same or similar form and/or function; this is why it helps to study and learn the lexis of English as a system separate from grammar and syntax.
+- Around the mid-1990s, after theorising and developing his key concepts over some decades.
+- Abbuono, ribasso: rebate; accantonamento: allowance; aliquota: rate; ammanco: shortage; ammortamento: depreciation, amortization; arrotondamento: rounding.
+
+**D:** ⚠️ Which language behaviour is the focus of this series of lectures, and what does it leave aside, according to lesson 16?
+**R:** "Our particular focus is on **regular, repeated, expected** language behavior" (transcript [00:06:36]; handout p. 5 adds frequent). "But in addition, corpus linguistics concepts are **also very useful** to analyze **deviations from the norm, innovations** in language, **surprising and creative uses**. For example, **puns, play on words, metaphorical uses**, and other figurative linguistic uses. But we **do not consider these in detail** in this series of lectures" ([00:06:47]–[00:07:09]; p. 5). They "can also be applied far beyond this for more peculiar, rare or unusual uses of language" ([00:07:14]).
+**Opzione:** Regular, repeated, expected language behaviour; corpus linguistics concepts are also very useful to analyse deviations from the norm, innovations, surprising and creative uses, but these are not considered in detail.
+**Distrattori:**
+- Regular, repeated, expected language behaviour; corpus linguistics concepts cannot be used to analyse deviations from the norm, innovations, surprising and creative uses, so these are not considered.
+- Disambiguation and clarification; efficient communication; naturalness, to be fluent and confident; the creation of new meanings.
+- As systems, in which forms, functions and meanings are constantly negotiated, reinforced and challenged by language users, including non-native speakers.
+
+**D:** ⚠️ What kind of view of lexical combinations does lesson 16 take, and what does lexical semantics focus on?
+**R:** "In essence, this is a **semantically oriented view of lexical combinations**. Remember that **semantics is the study of meaning in language**. So semantically oriented means **focused on meaning** as it is **expressed, conveyed, encoded and decoded** through language" (transcript [00:09:01]–[00:09:11]; handout p. 6). "In particular for us, **lexical semantics** focuses on the **analysis of word meanings and the relations between them**" ([00:10:01]; only in the lecture). Semantics concerns the fact that "by using language, human beings can express meanings, communicate information, as well as emotions, for example, and can understand each other" ([00:09:31]; emotions only in the lecture). ⚠️ The origin of words is etymology, the concern of philology (lesson 12).
+**Opzione:** A semantically oriented view, focused on meaning as it is expressed, conveyed, encoded and decoded through language; lexical semantics focuses on the analysis of word meanings and the relations between them.
+**Distrattori:**
+- A semantically oriented view, focused on meaning as it is expressed, conveyed, encoded and decoded through language; lexical semantics focuses on the origin of words and how their forms changed over time.
+- They have been studied for decades, with similar attention to written and spoken language, even though, for technical and practical reasons, it is more convenient to analyse writing through corpora.
+- Developed in direct application to English, they can be applied with equal value to any other human natural language, because they are always at work in language, regardless, for example, of the communicative situation and of diamesic variation.
+
+**D:** ⚠️ Who was John Sinclair, and to which fields of English linguistics did he contribute, according to lesson 16?
+**R:** "**John McHardy Sinclair**, this was his full name, was for many years a **professor of modern English language** at the **University of Birmingham** in England in the United Kingdom" (transcript [00:10:55]). "He made substantial contributions to many fields of English linguistics, **especially corpus linguistics, lexicography, language teaching, and discourse analysis**. John Sinclair is recognized as a **pioneer of corpus linguistics**" ([00:11:07]–[00:11:21]). ⚠️ The handout calls him **one of the most influential scholars** in corpus linguistics for English, says that he **died in 2007**, and explains lexicography as the systematic study of the lexis, for example to produce dictionaries (p. 7). "Especially": the list of fields is open.
+**Opzione:** For many years a professor of modern English language at the University of Birmingham; he contributed especially to corpus linguistics, lexicography, language teaching and discourse analysis, and is recognised as a pioneer of corpus linguistics.
+**Distrattori:**
+- For many years a professor of modern English language at the University of Cambridge; he contributed especially to corpus linguistics, lexicography, language teaching and discourse analysis, and is recognised as a pioneer of corpus linguistics.
+- Descriptive: observing how language behaves naturally, as language phenomena occur in reality; prescriptive: dictating how language is supposed to work or should work according to experts and linguists.
+- Some, like assets or cash flow, are occasionally used in Italian as loan words; others, like profit, are quite similar to Italian; in other cases you need to know the equivalent Italian term.
+
+**D:** ⚠️ When did John Sinclair propose the notion of extended units of meaning, according to lesson 16?
+**R:** "In particular, **around the mid 1990s**, John Sinclair proposed the very influential notion of extended units of meaning, which are at work in language" (transcript [00:12:08]); they are key concepts "that Sinclair theorized and developed **over some decades**" ([00:11:40]). ⚠️ The handout: theorised and developed over some decades, and **fixed definitively** towards the mid-1990s (p. 7); its bibliography lists Sinclair (1996), "The Search for Units of Meaning" (p. 12). ⚠️ The **early 20th century** is when the current understanding of **phraseology** started to stabilise ([00:01:05]).
+**Opzione:** Around the mid-1990s, after theorising and developing his key concepts over some decades.
+**Distrattori:**
+- Around the early 20th century, after theorising and developing his key concepts over some decades.
+- Both quantitative approaches, for example frequency counts and keyword analysis, and qualitative ones, for instance context and discourse analysis, to uncover and analyse the features of natural language behaviour.
+- Both in productive uses, speaking and writing, and in receptive ones, listening and reading; it is also crucial for any interaction, for instance in conversation and when chatting on messaging apps or social media.
+
+**D:** ⚠️ Which four types of extended units of meaning did John Sinclair theorise, in order, according to lesson 16?
+**R:** "He theorized the following **four types** of extended units of meaning: **collocation, colligation, semantic preference, and semantic prosody, which is also known as discourse prosody**" (transcript [00:12:20]–[00:12:28]; handout p. 7, same order, distinct but connected). The handout: for semantic prosody **some linguists** use the term «prosodia del discorso», discourse prosody, for the same phenomenon. ⚠️ Semantic prosody is a different notion from the prosodic aspects of speech (lesson 08): not to be confused with them.
+**Opzione:** Collocation, colligation, semantic preference and semantic prosody, which is also known as discourse prosody.
+**Distrattori:**
+- Collocation, colligation, semantic prosody and semantic preference, which is also known as discourse prosody.
+- A semantically oriented view, focused on meaning as it is expressed, conveyed, encoded and decoded through language; lexical semantics focuses on the analysis of word meanings and the relations between them.
+- The focus is on observing natural language data, actual facts of written and oral spoken language as really used by people, rather than speculating on abstract, hypothetical or fictitious examples.
+
+**D:** ⚠️ What does the lecturer of lesson 16 warn students about the names of the four extended units of meaning?
+**R:** "Make sure that you do not mix these up, because **the first two are quite similar**, but the first one is **collocation**, the second one is **colligation**. There are two similar terms, but they involve **significant differences** in terms of meaning and of the concepts that they represent" (transcript [00:12:39]–[00:12:49], where the speech recognition writes "collegation"). "Similarly, the extended units of meaning **number three and four** have the first part in common, **semantic**": semantic preference and semantic prosody ([00:12:59]–[00:13:13]). "Keep them separate and ... understand each of them individually as well as one in relation to the others" ([00:13:16]). ⚠️ The handout warns only about the first two: similar names, also in English, for different though connected phenomena (p. 7).
+**Opzione:** The first two, collocation and colligation, are quite similar terms but involve significant differences in meaning; the third and fourth share the first part, semantic: semantic preference and semantic prosody.
+**Distrattori:**
+- The first two, collocation and colligation, are two names for the same concept, with no difference in meaning; the third and fourth share the first part, semantic: semantic preference and semantic prosody.
+- Patterns and regularities, i.e. occurrences of language use with the same or similar form and/or function; this is why it helps to study and learn the lexis of English and how it interacts with grammar and syntax.
+- Since language and culture are intimately related, they give an insight into how language reflects especially dominant socio-cultural values, which is particularly interesting for English, given its global use.
+
+**D:** ⚠️ How do the four extended units of meaning relate to each other as levels of analysis, according to lesson 16?
+**R:** "The four extended units of meaning as proposed by Sinclair represent **different but complementary, compatible levels** at which language and especially phraseological phenomena and lexical combinations can be **understood, described, and analyzed**" (transcript [00:14:10]). "While each of these four notions ... has its **own autonomy**, **taken together** they form a **powerful model of lexical and phraseological analysis**" ([00:14:34]). ⚠️ The handout: they **cannot be separated completely**, otherwise Sinclair's whole theoretical architecture would be incomplete (p. 8). For clarity, "in this lecture and in the following ones we cover each notion separately" ([00:16:35]; p. 8).
+**Opzione:** Different but complementary, compatible levels of analysis: each has its own autonomy, but taken together they form a powerful model of lexical and phraseological analysis.
+**Distrattori:**
+- Different and alternative levels of analysis: each has its own autonomy, and taken separately each forms a complete model of lexical and phraseological analysis.
+- Regular, repeated, expected language behaviour; corpus linguistics concepts are also very useful to analyse deviations from the norm, innovations, surprising and creative uses, but these are not considered in detail.
+- Both the more conventional standard uses and those that tend to be more peculiar and rare, in relation to the frequency of use and the communicative context.
+
+**D:** ⚠️ To what can the conceptual framework of the extended units of meaning be applied, according to lesson 16?
+**R:** "These four levels ... provide a **conceptual framework**, a model if you like, that can be beneficially applied to **language learning**, **cross-linguistic comparison**, for example, if we want to see the different behavior of words and phrases between Italian ... and English ..., and also in the context of **translation** and **for a range of other purposes** as well" (transcript [00:14:56]; handout p. 8: learning English, interlinguistic comparison, in particular between Italian and English, translation and a long series of other activities). ⚠️ The list is open.
+**Opzione:** Language learning, cross-linguistic comparison, for example between Italian and English, and translation, as well as a range of other purposes.
+**Distrattori:**
+- Only language learning and cross-linguistic comparison, for example between Italian and English, but not translation.
+- Descriptive: observing how language behaves naturally, as language phenomena occur in reality; prescriptive: dictating how language is supposed to work or should work according to experts and linguists.
+- The abbreviations, acronyms and metaphors with specific meanings in a field.
+
+**D:** ⚠️ How are the four extended units of meaning arranged on a continuum, according to lesson 16?
+**R:** "These four concepts go from the **more concrete**, the more applied if you like, to the more general, to the **more abstract**. They can be considered on a **conceptual continuum** that goes from **collocation as the most concrete** applied notion to **semantic prosody, which is the most abstract** of the four notions" (transcript [00:15:27]–[00:15:36]). The handout describes the continuum, from more concrete aspects to progressively more abstract notions, after listing the four in order, without naming its ends (p. 8). "These four concepts are **intimately related** to each other and they really only make sense when taken **as a whole**" ([00:15:53]).
+**Opzione:** On a conceptual continuum from the more concrete to the more abstract: from collocation, the most concrete applied notion, to semantic prosody, the most abstract.
+**Distrattori:**
+- On a conceptual continuum from the more concrete to the more abstract: from semantic prosody, the most concrete applied notion, to collocation, the most abstract.
+- Both in productive uses, speaking and writing, and in receptive ones, listening and reading; it is also crucial for any interaction, for instance in conversation and when chatting on messaging apps or social media.
+- To move beyond basic and fragmented use of vocabulary, to achieve fluency and naturalness of expression; this also supports confidence in understanding the language produced by others.
+
+**D:** ⚠️ How does each extended unit of meaning build on the previous one, according to lesson 16?
+**R:** "**Collocation** represents the **foundation** of the whole framework of extended units of meaning and is the **key notion** for the whole theoretical construct" (transcript [00:16:03]). "**Colligation** in turn **builds on collocation**, is based on collocation, but **provides the basis for semantic preference**, which **feeds into semantic prosody**" ([00:16:17], where the speech recognition writes "semantic prosody preference"). The handout: colligation is based directly on collocation and in turn provides the basis for semantic preference, which **contributes to** semantic prosody (p. 8).
+**Opzione:** Collocation is the foundation of the whole framework; colligation builds on collocation and provides the basis for semantic preference, which feeds into semantic prosody.
+**Distrattori:**
+- Colligation is the foundation of the whole framework; collocation builds on colligation and provides the basis for semantic preference, which feeds into semantic prosody.
+- The focus is on observing natural language data, actual facts of written and oral spoken language as really used by people, rather than speculating on abstract, hypothetical or fictitious examples.
+- As systems, in which forms, functions and meanings are constantly negotiated, reinforced and challenged by language users, including non-native speakers.
+
+**D:** ⚠️ In what sense are the extended units of meaning language-neutral concepts, according to lesson 16?
+**R:** "Although extended units of meaning were theorized and developed by Sinclair **in direct application to English**, ... in essence they are **language-neutral concepts**. This means that you can apply them **with equal value to any other human natural language**, Italian, Spanish, French, Chinese, Arabic, Greek, Polish, whatever you like. That's because, in this theory, extended units of meaning are **always at work in language**, regardless, for example, of the **specific communicative situation** and of **diamesic variation**" (transcript [00:16:57]–[00:17:23], where the speech recognition writes "diametric"; handout p. 8, which lists English, Italian, Spanish, French, Chinese, Arabic "and so on"). They apply "across all dimensions of variety and variation of languages" ([00:17:44]). ⚠️ "Only to English" is the trap of question 4 of the test.
+**Opzione:** Developed in direct application to English, they can be applied with equal value to any other human natural language, because they are always at work in language, regardless, for example, of the communicative situation and of diamesic variation.
+**Distrattori:**
+- Developed in direct application to English, they can be applied with equal value only to the other European languages, because they are always at work in language, regardless, for example, of the communicative situation and of diamesic variation.
+- Patterns and regularities, i.e. occurrences of language use with the same or similar form and/or function; this is why it helps to study and learn the lexis of English and how it interacts with grammar and syntax.
+- Disambiguation and clarification; efficient communication; naturalness, to be fluent and confident; the creation of new meanings.
+
+**D:** ⚠️ What do the extended units of meaning help us explore in the cognitive dimension of phraseology, according to lesson 16?
+**R:** Phraseology "has a very interesting and a very relevant **cognitive dimension**, which has to do with **how the mind works** in relation to processing, understanding and producing language, especially when you learn it" (transcript [00:18:01]). Extended units of meaning "help us explore **how speakers use and understand lexical sequences** by relating **mental processes, conceptual structures and cultural knowledge**" ([00:18:32]; handout p. 8). They are "conceptual tools to examine how lexical sequences should be considered and interpreted as **single units** that **go beyond the sum of individual constituent words**, also on the basis of their broader linguistic, cultural and mental models" ([00:18:55]–[00:19:14]; p. 8–9). The handout derives this attention from their direct relevance to semantics (p. 8).
+**Opzione:** How speakers use and understand lexical sequences, by relating mental processes, conceptual structures and cultural knowledge; lexical sequences should be considered and interpreted as single units that go beyond the sum of their individual constituent words.
+**Distrattori:**
+- How speakers use and understand lexical sequences, by relating mental processes, conceptual structures and cultural knowledge; lexical sequences should be considered and interpreted as the sum of their individual constituent words.
+- The systematic study of language based on large, digital, sampled collections of genuine, real texts, called corpora; corpora is the plural form, the singular is corpus, a word that derives from Latin.
+- They have been studied for decades, with similar attention to written and spoken language, even though, for technical and practical reasons, it is more convenient to analyse writing through corpora.
+
+**D:** ⚠️ Which interrelated aspects of the cognitive dimension of phraseology does lesson 16 present, and what does each refer to?
+**R:** The cognitive dimension "involves a number of key interrelated aspects, **some of which** you can see on this slide" (transcript [00:19:31]; handout p. 9, «come le seguenti», such as the following): the list is open. **Storage and processing**: "how phraseological units are **remembered** by people and **recalled** when they're needed for usage" ([00:19:43]). **Meaning making**: "the **strategies** through which **complex meanings are generated, shared and understood** among language users" ([00:19:59]; the handout adds learners and students). **Cultural knowledge and conceptual modelling**: "the underlying **frameworks of deeply embedded socio-cultural values and concepts** that help us **make sense of the world** through language" ([00:20:10]–[00:20:15]; p. 9, «elaborazione concettuale»).
+**Opzione:** Storage and processing: how phraseological units are remembered and recalled when needed; meaning making: the strategies through which complex meanings are generated, shared and understood; cultural knowledge and conceptual modelling: frameworks of deeply embedded socio-cultural values and concepts that help us make sense of the world.
+**Distrattori:**
+- Storage and processing: the strategies through which complex meanings are generated, shared and understood; meaning making: how phraseological units are remembered and recalled when needed; cultural knowledge and conceptual modelling: frameworks of deeply embedded socio-cultural values and concepts that help us make sense of the world.
+- Collocation, colligation, semantic preference and semantic prosody, which is also known as discourse prosody.
+- Both quantitative approaches, for example frequency counts and keyword analysis, and qualitative ones, for instance context and discourse analysis, to uncover and analyse the features of natural language behaviour.
+
+**D:** ⚠️ How does a comparative and contrastive perspective based on extended units of meaning compare with focusing on single words, according to lesson 16?
+**R:** Extended units of meaning are "**cross-linguistic phenomena**" (transcript [00:20:36]), covered "in a **comparative and contrastive perspective** to be able to better appreciate the **similarities** as well as **probably most importantly the differences** in vocabulary use between languages, particularly English and Italian" ([00:20:55]). "This is a **more effective and accurate approach** than focusing **only on the definitions and uses of single words** across languages, which provide an **incomplete picture**, **even if you use extensively and consciously dictionaries**, for example. That's because extended units of meaning **foreground the importance of word combinations** in relation to meanings and functions in language" ([00:21:14]–[00:21:32]). The handout: focusing exclusively on single words is limited and limiting, and must be overcome at master's level (p. 9); dictionaries are only in the lecture. ⚠️ Memorising dictionary definitions is a distractor of question 4 of the test.
+**Opzione:** Focusing only on the definitions and uses of single words gives an incomplete picture, even with extensive and conscious use of dictionaries, while extended units of meaning foreground word combinations in relation to meanings and functions.
+**Distrattori:**
+- Focusing only on the definitions and uses of single words gives a complete picture, provided that dictionaries are used extensively and consciously, while extended units of meaning foreground word combinations in relation to meanings and functions.
+- For a very long time, in linguistics and with reference to a variety of languages; its current understanding started to stabilise in the early 20th century.
+- Regular, repeated, expected language behaviour; corpus linguistics concepts are also very useful to analyse deviations from the norm, innovations, surprising and creative uses, but these are not considered in detail.
+
+**D:** ⚠️ What does lesson 16 say about the study of phraseology in corpus linguistics for written and spoken language?
+**R:** "Phraseology and extended units of meaning have been studied in corpus linguistics **for decades**, with **similar attention** devoted to written and oral spoken language, **even though it is more convenient to analyze writing through corpora**. There are some **technical, practical reasons** for this" (transcript [00:23:21]–[00:23:36]; handout p. 10). **Many** phraseological phenomena "are in common between writing and speaking", "even though some ... will be more typical, more frequently used in one over the other" ([00:22:42]–[00:23:08]; the handout: not all, but many).
+**Opzione:** They have been studied for decades, with similar attention to written and spoken language, even though, for technical and practical reasons, it is more convenient to analyse writing through corpora.
+**Distrattori:**
+- They have been studied for decades, with similar attention to written and spoken language, even though, for technical and practical reasons, it is more convenient to analyse speech through corpora.
+- For many years a professor of modern English language at the University of Birmingham; he contributed especially to corpus linguistics, lexicography, language teaching and discourse analysis, and is recognised as a pioneer of corpus linguistics.
+- A semantically oriented view, focused on meaning as it is expressed, conveyed, encoded and decoded through language; lexical semantics focuses on the analysis of word meanings and the relations between them.
+
+**D:** ⚠️ Which uses of English do extended units of meaning raise awareness about, according to lesson 16?
+**R:** "By focusing on the relationship between **lexical associations and meaning**, or meanings in the plural, extended units of meaning raise awareness about **both** the more **conventional standard uses** and those that tend to be **more peculiar, more rare** in relation to the **frequency of use** and the **communicative context** in which language is used" (transcript [00:24:01]). ⚠️ The handout's examples: everyday common language for the conventional uses, specialised and sectoral fields for the more particular ones (p. 10). They help "familiarize oneself with the **real usage of English**, both in writing and in oral spoken language" ([00:23:48]).
+**Opzione:** Both the more conventional standard uses and those that tend to be more peculiar and rare, in relation to the frequency of use and the communicative context.
+**Distrattori:**
+- Only the more conventional standard uses, not those that tend to be more peculiar and rare, in relation to the frequency of use and the communicative context.
+- The first two, collocation and colligation, are quite similar terms but involve significant differences in meaning; the third and fourth share the first part, semantic: semantic preference and semantic prosody.
+- On a conceptual continuum from the more concrete to the more abstract: from collocation, the most concrete applied notion, to semantic prosody, the most abstract.
+
+**D:** ⚠️ What do phraseological phenomena show about language and culture, according to lesson 16?
+**R:** "Insofar as **language and culture are intimately related** and connected, phraseological phenomena give us an insight, an understanding of how language reflects especially **dominant socio-cultural values**. And this is particularly interesting in relation to **English given its global international use** and importance" (transcript [00:24:27]–[00:24:45]; handout p. 10).
+**Opzione:** Since language and culture are intimately related, they give an insight into how language reflects especially dominant socio-cultural values, which is particularly interesting for English, given its global use.
+**Distrattori:**
+- Since language and culture are intimately related, they give an insight into how language reflects especially minority socio-cultural values, which is particularly interesting for English, given its global use.
+- Collocation is the foundation of the whole framework; colligation builds on collocation and provides the basis for semantic preference, which feeds into semantic prosody.
+- Around the mid-1990s, after theorising and developing his key concepts over some decades.
+
+**D:** ⚠️ For which four processes are phraseology and extended units of meaning particularly important, in order, according to lesson 16?
+**R:** The lecturer: "**disambiguation and clarification**", "**efficient communication**", "**naturalness**, to be fluent and confident in English", and "the **creation of new meanings**" (transcript [00:25:25]–[00:26:13]). The handout, in the same order: disambiguation and **clarity**, efficient communication, naturalness and **fluency**, creation of new meanings (p. 10). ⚠️ In the lecture they are "the particularly important elements" of analysing English ([00:25:25]); in the handout, the processes for which the importance of phraseology is particularly evident.
+**Opzione:** Disambiguation and clarification; efficient communication; naturalness, to be fluent and confident; the creation of new meanings.
+**Distrattori:**
+- Disambiguation and clarification; efficient communication; naturalness, to be fluent and confident; the preservation of existing meanings.
+- Both the more conventional standard uses and those that tend to be more peculiar and rare, in relation to the frequency of use and the communicative context.
+- For a very long time, in linguistics and with reference to a variety of languages; its current understanding started to stabilise in the early 20th century.
+
+**D:** ⚠️ How do extended units of meaning help disambiguation and efficient communication, according to lesson 16?
+**R:** "**Disambiguation and clarification** because extended units of meaning, a proper understanding of them, help you to **resolve ambiguities that individual words can generate** when you look at them in context, also considering the **adjacent consecutive words** used around them" (transcript [00:25:25]; handout p. 10: the ambiguity or potential misunderstandings that words, and language more generally, can generate). "It also helps **efficient communication** because **shared phraseology** allows language users to express meanings **more effectively, more clearly**, ensuring **mutual understanding**" ([00:25:46]; p. 10, more efficiently).
+**Opzione:** Disambiguation: they help resolve the ambiguities that individual words can generate, considering the adjacent words around them; efficient communication: shared phraseology lets users express meanings more effectively and clearly, ensuring mutual understanding.
+**Distrattori:**
+- Disambiguation: they help resolve the ambiguities that individual words can generate, considering each word in isolation from those around it; efficient communication: shared phraseology lets users express meanings more effectively and clearly, ensuring mutual understanding.
+- Language learning, cross-linguistic comparison, for example between Italian and English, and translation, as well as a range of other purposes.
+- Different but complementary, compatible levels of analysis: each has its own autonomy, but taken together they form a powerful model of lexical and phraseological analysis.
+
+**D:** ⚠️ What makes phraseology essential for naturalness, and what creates the conditions for new meanings, according to lesson 16?
+**R:** "Essential for **naturalness**, to be fluent and confident in English, because phraseology reflects **typical, frequent, standard lexical combinations that follow the norms of the language**" (transcript [00:25:57]; handout p. 10: shared norms of use). The creation of new meanings: "once **shared and agreed phraseological patterns are clear** among the members of the language community, that **creates the conditions for lexico-phraseological and conceptual innovation**. So language evolves, language advances to reflect advancements and progress in reality, for example in science" ([00:26:30]–[00:26:42], where the speech recognition writes "lexicophrasiological"; p. 10).
+**Opzione:** Naturalness: phraseology reflects typical, frequent, standard lexical combinations that follow the norms of the language; new meanings: once shared phraseological patterns are clear in the community, they create the conditions for lexico-phraseological and conceptual innovation.
+**Distrattori:**
+- Naturalness: phraseology reflects rare, creative lexical combinations that break the norms of the language; new meanings: once shared phraseological patterns are clear in the community, they create the conditions for lexico-phraseological and conceptual innovation.
+- Developed in direct application to English, they can be applied with equal value to any other human natural language, because they are always at work in language, regardless, for example, of the communicative situation and of diamesic variation.
+- Sentence: a statement between two full stops in writing, or its spoken equivalent, sometimes called utterance; phrase: a sequence of consecutive adjacent words, not necessarily grammatically and syntactically complete, expressing a specific meaning.
+
+**D:** ⚠️ What does understanding phraseology allow learners of English to achieve, according to lesson 16?
+**R:** "Understanding how phraseology and extended units of meaning work is crucial for learners and students of English to **move beyond basic and fragmented use of vocabulary** to achieve **fluency and naturalness of expression** in speaking, in writing, in interacting with other people. The **flip side** of this is that this naturally supports **confidence in understanding the language produced by others**" (transcript [00:26:59]–[00:27:18]). The handout: beyond the elementary, uncertain and fragmented use of English lexis, to the fluency and naturalness required at master's level (p. 11).
+**Opzione:** To move beyond basic and fragmented use of vocabulary, to achieve fluency and naturalness of expression; this also supports confidence in understanding the language produced by others.
+**Distrattori:**
+- To move beyond basic and fragmented use of vocabulary, to achieve fluency and naturalness of expression; this, however, does not help in understanding the language produced by others.
+- The area of applied linguistics that studies the combinations of words and how the lexical items of languages interact with each other to create and express meanings.
+- Sentence: a statement between two full stops in writing, or its spoken equivalent, sometimes called utterance; phrase: a sequence of consecutive adjacent words, not necessarily grammatically and syntactically complete, expressing a specific meaning.
+
+**D:** ⚠️ How do languages and their vocabulary work, according to the conclusion of lesson 16?
+**R:** "Phraseology and extended units of meaning help students understand that **languages**, and in particular **vocabulary** within languages, **work as systems**, in which **forms, functions and meanings** are constantly **negotiated, reinforced and challenged** by language users, **including non-native speakers** of English" (transcript [00:27:32]–[00:27:42]). The handout: forms, functions and meanings are related to each other, and the users include those who study and learn the language (p. 11).
+**Opzione:** As systems, in which forms, functions and meanings are constantly negotiated, reinforced and challenged by language users, including non-native speakers.
+**Distrattori:**
+- As systems, in which forms, functions and meanings are constantly negotiated, reinforced and challenged by native speakers only, not by learners.
+- The area of applied linguistics that studies the combinations of words and how the lexical items of languages interact with each other to create and express meanings.
+- The words and phrases used within a discipline, field of study or profession to communicate knowledge.
+
+**D:** ⚠️ According to the self-assessment test of lesson 16 (question 1), what is phraseology, as understood in applied English linguistics, concerned with?
+**R:** **"Lexical combinations and their potential to create and convey meanings"**: "phraseology is the area of applied linguistics that studies the combinations of words and how the lexical items of languages interact with each other to create and express meanings" (transcript [00:00:25]; handout p. 4). Distractors of the test: the origin of words, etymology, is the concern of philology (lesson 12); turning statements into questions and negation are matters of grammar, not of word combinations.
+**Opzione:** lexical combinations and their potential to create and convey meanings
+**Distrattori:**
+- archaic words and expressions and their etymology
+- how to transform complex statements into questions
+- the study of negation in English and a few other European languages
+
+**D:** ⚠️ According to the self-assessment test of lesson 16 (question 2), which phenomenon is of direct interest to phraseology?
+**R:** **"Sequences and combinations of words"**: phraseology studies the combinations of words ([00:00:25]), and central to it is the notion of phrase, "a sequence of consecutive adjacent words that are not necessarily grammatically and syntactically complete, that expresses a specific meaning" (transcript [00:02:34]; handout p. 4). Distractors of the test: pronunciation, accent, spelling and punctuation concern single words or the written form, not the way words combine.
+**Opzione:** sequences and combinations of words
+**Distrattori:**
+- the correct pronunciation of long and unusual words
+- the accent of learners who begin to study English at school
+- the use of correct spelling and punctuation in formal writing
+
+**D:** ⚠️ According to the self-assessment test of lesson 16 (question 3), which pair is **not** part of John Sinclair's extended units of meaning?
+**R:** **"Calling and answering"**: the question asks for what is **not** part of the model. Sinclair "theorized the following four types of extended units of meaning: collocation, colligation, semantic preference, and semantic prosody, which is also known as discourse prosody" (transcript [00:12:20]–[00:12:28]; handout p. 7). The three wrong options each pair two of the four units, so they **are** part of the model; the key is the only pair from outside it.
+**Opzione:** calling and answering
+**Distrattori:**
+- collocation and colligation
+- collocation and semantic preference
+- colligation and semantic prosody
+
+**D:** ⚠️ According to the self-assessment test of lesson 16 (question 4), what is the idea at the heart of John Sinclair's extended units of meaning?
+**R:** **"Words possess and can properly express meaning when they are combined"**: "the main idea of these extended units of meaning as proposed by John Sinclair is that words acquire meanings only in combination with each other"; taken alone, individually isolated, words "do not have any meaning at all" (transcript [00:13:28]–[00:13:45]); the handout: they are semantically empty (p. 7). ⚠️ Distractor C is the restriction with "only": developed "in direct application to English", the units are "in essence ... language-neutral concepts" ([00:16:57]; p. 8). D is the reverse of the lesson: the definitions of single words give "an incomplete picture, even if you use extensively and consciously dictionaries" ([00:21:14]; p. 9). Pronunciation (B) plays no part in the model.
+**Opzione:** words possess and can properly express meaning when they are combined
+**Distrattori:**
+- longer words are more difficult to pronounce for native speakers
+- they apply only to English, but not to other languages, due to its morpho-syntactic structure
+- learners can properly acquire vocabulary and become fluent by memorizing dictionary definitions
+
+**D:** ⚠️ According to the self-assessment test of lesson 16 (question 5), what makes extended units of meaning important?
+**R:** **"They apply similarly both to written and to oral/spoken language"**: "they are relevant both to written and oral spoken English. All four extended units of meaning are equally relevant to both" (transcript [00:22:36]–[00:22:42]; handout p. 10); they are always at work "regardless ... of the specific communicative situation and of diamesic variation" ([00:17:23]; p. 8). ⚠️ Distractors A and B are **mirror options** with "only" and cancel each other out. C, the first sounds of babies, has nothing to do with combinations of words.
+**Opzione:** they apply similarly both to written and to oral/spoken language
+**Distrattori:**
+- they apply only to formal written language, but not to oral/spoken language
+- they apply only to informal oral/spoken language, but not to written language
+- they are used to study the first sounds articulated by very young babies when they learn to say basic words
