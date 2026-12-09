@@ -231,6 +231,24 @@
 - Tutte le regole da adottare durante il coordinamento delle attività.
 - L'insieme di tutte le divisioni aziendali che descrivono l'organizzazione.
 
+### Flashcard dal paniere esterno — lezione 01
+
+**D:** Quale tra le seguenti è una caratteristica essenziale del vantaggio competitivo sostenibile?
+**R:** **Durata nel tempo.** Per la slide 3 della lezione 01 la strategia di business «Persegue un vantaggio competitivo duraturo e sostenibile»; il test della lezione 01 (domanda 1) lo dice «sostenibile nel tempo».
+**Opzione:** Durata nel tempo
+**Distrattori:**
+- Innovazione costante
+- Estensione di mercato
+- Riduzione dei costi
+
+**D:** Quale scelta strategica è tipicamente associata alla leadership di costo?
+**R:** **Ottimizzazione della produzione.** Per il docente della lezione 01 la leadership di costo richiede «un'organizzazione in generale, non legata solo alla produzione ma al suo processo di generazione di valore», che renda l'impresa «leader nella capacità di ridurre i costi per unità di prodotto realizzato» ([00:18:42]–[00:20:57]). Il prezzo lo decide il leader di costo: «potrà essere più basso in ragione di costi più bassi o uguale a quello della concorrenza ma con margini più alti» ([00:20:41]).
+**Opzione:** Ottimizzazione della produzione
+**Distrattori:**
+- Aumento dei prezzi
+- Espansione dei prodotti
+- Aumento delle promozioni
+
 ## Lezione 02 — Teorie Corporate Strategy 1
 
 **D:** ⚠️ Secondo il docente, di che cosa si occupa la pianificazione di business e di che cosa quella corporate?
@@ -485,6 +503,24 @@
 - Tasso di crescita del fatturato e redditività del settore.
 - Fatturato annuale e numero dei dipendenti.
 - Fatturato mensile e numero di dipendenti.
+
+### Flashcard dal paniere esterno — lezione 02
+
+**D:** Quale tra i seguenti fattori non è considerato nella matrice BCG?
+**R:** **Morale aziendale.** Le due variabili della matrice BCG sono la quota di mercato relativa, sull'asse x, e la crescita del mercato, sull'asse y (slide 6 della lezione 02; test della lezione 02, domanda 6).
+**Opzione:** Morale aziendale
+**Distrattori:**
+- Quota di mercato
+- Crescita del mercato
+- Posizionamento competitivo
+
+**D:** Nell'analisi SWOT, qual è la funzione delle minacce?
+**R:** **Identificare potenziali ostacoli.** La slide 2 della lezione 02 non definisce le singole voci: la SWOT individua «variabili esogene ed endogene rilevanti per la definizione della strategia» e incrocia, dei singoli Business, forza, debolezza, opportunità e minacce. Nella SWOT con il logo Nike (slide 3) le minacce sono ostacoli: Increasing Competition, Impact of Pandemic, Government Regulation.
+**Opzione:** Identificare potenziali ostacoli
+**Distrattori:**
+- Individuare nuove opportunità
+- Estendere il raggio d'azione
+- Rafforzare le competenze aziendali
 
 ## Lezione 03 — Teorie Corporate Strategy 2
 
@@ -1356,6 +1392,24 @@
 - Si orienta verso scelte di internazionalizzazione.
 - Opera scelte di disinvestimento.
 
+### Flashcard dal paniere esterno — lezione 05
+
+**D:** Qual è uno dei vantaggi principali delle economie di scala?
+**R:** **Riduzione dei costi per unità.** La slide 2 della lezione 05 definisce le economie di scala come «riduzione del costo medio unitario del prodotto o servizio derivante da un aumento della dimensione dell'impianto». ⚠️ Per il docente penetrare il mercato con un volume maggiore è una conseguenza delle economie di scala, non la loro definizione.
+**Opzione:** Riduzione dei costi per unità
+**Distrattori:**
+- Aumento del capitale umano
+- Espansione delle vendite
+- Accesso a nuovi mercati
+
+**D:** Perché l'analisi competitiva è fondamentale nella strategia d'impresa?
+**R:** **Valutare la posizione nel mercato.** Il test della lezione 05 (domanda 3) dà alla strategia di business due obiettivi fondamentali: «la posizione dell'azienda rispetto all'ambiente competitivo e l'allineamento interno delle attività». Le slide delle lezioni 01–05 non ne parlano.
+**Opzione:** Valutare la posizione nel mercato
+**Distrattori:**
+- Definire gli obiettivi finanziari
+- Incrementare l'innovazione
+- Ottimizzare la produzione
+
 ## Lezione 06 — La scelta di crescere 3
 
 **D:** ⚠️ Come definisce le economie di varietà o raggio di azione la slide 2 della lezione 06?
@@ -1613,6 +1667,32 @@
 - Beni tangibili e competenze organizzative.
 - Beni tangibili ed intangibili.
 - Beni intangibili.
+
+### Flashcard dal paniere esterno — lezione 06
+
+**D:** In un mercato competitivo, quale è un obiettivo primario della diversificazione non correlata?
+**R:** **Riduzione del rischio di impresa.** Fra le potenzialità interne della crescita per diversificazione la slide 6 della lezione 06 elenca il «Frazionamento del rischio»: «La gestione di un portafoglio attività diversificato consente di mantenere il livello dei flussi di cassa omogeneo nonostante la ciclicità settoriale». La slide 2 mette «L'ottimizzazione del rischio di impresa» fra le voci delle economie di varietà. ⚠️ «Non correlata» non è un termine delle slide, che distinguono diversificazione conglomerata e correlata (slide 5). Nel test della lezione 10 (domanda 5) la chiave sulla diversificazione «non vincolata» è un costo: «genera diseconomie nel lungo periodo».
+**Opzione:** Riduzione del rischio di impresa
+**Distrattori:**
+- Espansione della quota di mercato
+- Aumento della produzione
+- Riduzione dei costi operativi
+
+**D:** Qual è la principale utilità del modello delle 5 forze di Porter?
+**R:** **Valutazione del potere concorrenziale.** Per il test della lezione 06 (domanda 3) Porter sostiene che «l'analisi del settore è finalizzata a comprendere l'impatto del settore sulle performance dell'impresa». La domanda 4 elenca le cinque forze: minaccia di nuovi entranti, potere di mercato degli acquirenti, potere dei fornitori, intensità della concorrenza interna, minaccia dei prodotti/servizi sostitutivi. Le slide delle lezioni 01–06 non trattano Porter.
+**Opzione:** Valutazione del potere concorrenziale
+**Distrattori:**
+- Analisi interna delle risorse
+- Ottimizzazione dei flussi finanziari
+- Gestione delle operazioni
+
+**D:** Qual è il focus primario di una strategia di penetrazione di mercato?
+**R:** **Espansione della quota di mercato.** Nella matrice di Ansoff della slide 8 della lezione 06 il quadrante dei prodotti attuali nei mercati attuali si chiama «Espansione». Il docente: «L'espansione è quella nella quale io mi muovo nello stesso mercato realizzando gli stessi prodotti facendo crescere il mio volume di produzione e la mia capacità di penetrare il mercato» ([00:25:01]). La diversificazione è il quadrante opposto, prodotti nuovi in mercati nuovi.
+**Opzione:** Espansione della quota di mercato
+**Distrattori:**
+- Diversificazione del prodotto
+- Riduzione delle spese generali
+- Innovazione tecnologica
 
 ## Lezione 07 — La scelta di crescere 4
 
@@ -2173,6 +2253,16 @@
 - Si verificano quando il costo medio diminuisce in seguito all'aumento del volume di produzione.
 - Si verificano quando produrre e distribuire più prodotti contemporaneamente riduce i costi.
 
+### Flashcard dal paniere esterno — lezione 08
+
+**D:** Qual è l'elemento chiave delle esternalità di rete?
+**R:** **Aumento del valore del prodotto.** Per il test della lezione 08 (domanda 5) le esternalità di rete «si verificano quando la valutazione di un prodotto da parte di un consumatore cresce in seguito all'aumento del numero dei consumatori che acquistano o consumato tale bene». ⚠️ La riduzione del costo medio al crescere del volume di produzione è delle economie di scala.
+**Opzione:** Aumento del valore del prodotto
+**Distrattori:**
+- Riduzione dei costi
+- Diversificazione
+- Espansione geografica
+
 ## Lezione 09 — La scelta di crescere 6
 
 **D:** ⚠️ Quali sono, nell'ordine, i cinque costi della diversificazione della lezione 09?
@@ -2711,6 +2801,16 @@
 **Distrattori:**
 - Consente di coordinare tutte le attività aziendali.
 - Genera rendite marginali crescenti all'aumentare della distanza dal core business.
+
+### Flashcard dal paniere esterno — lezione 10
+
+**D:** Qual è lo scopo primario dell'analisi del ciclo di vita del prodotto?
+**R:** **Gestire le fasi del prodotto.** Fra i vantaggi dello sviluppo interno la slide 6 della lezione 10 mette gli «Stadi iniziali del CVP». Il docente scioglie la sigla in ciclo di vita del prodotto ([00:23:03]): lo sviluppo interno permette di pianificare la crescita del singolo business lungo un ciclo di vita «che sosterremo, che finanzieremo noi».
+**Opzione:** Gestire le fasi del prodotto
+**Distrattori:**
+- Ottimizzare i costi
+- Espandere la base clienti
+- Incrementare la produzione
 
 ## Lezione 11 — Fusione
 
@@ -6120,6 +6220,16 @@
 - Aumenta la liquidità dell'impresa.
 - Favorisce l'emissione di azioni ordinarie.
 
+### Flashcard dal paniere esterno — lezione 24
+
+**D:** Perché è importante per le aziende mantenere un buon equilibrio tra debito e capitale proprio?
+**R:** **Ridurre il rischio finanziario.** Per la Proposizione II di Modigliani e Miller (slide 2 della lezione 24) il rendimento atteso del capitale azionario è correlato positivamente alla leva finanziaria «poiché il rischio per gli azionisti aumenta con l'indebitamento». ⚠️ In un mondo privo di imposte, però, la Proposizione I dice che il valore dell'impresa non è influenzato dal rapporto debito-equity (test della lezione 24, domanda 3).
+**Opzione:** Ridurre il rischio finanziario
+**Distrattori:**
+- Aumentare i margini di profitto
+- Rafforzare la posizione sul mercato
+- Diversificare gli investimenti
+
 ## Lezione 25 — La teoria dell'ordine di scelta, La teoria del market timing, La determinazione della struttura finanziaria
 
 **D:** ⚠️ Su quali regole si basa la teoria dell'ordine di scelta (Pecking Order Theory) secondo la lezione 25?
@@ -6625,6 +6735,24 @@
 - Ignora alcuni fattori, come accade per il CAPM.
 - Non prevede che si possano aggiungere fattori finché il rischio non sistemico sia privo di correlazione con il rischio non sistemico di ciascun titolo.
 - Sostiene che il rendimento atteso di un titolo è positivamente e linearmente correlato con il beta del titolo.
+
+### Flashcard dal paniere esterno — lezione 26
+
+**D:** Nella gestione del rischio, cosa rappresenta il beta di un portafoglio?
+**R:** **Sensibilità alle variazioni del mercato.** Per il test della lezione 26 (domanda 2) il beta «misura la sensibilità di un'azione alle variazioni che intervengono nel portafoglio di mercato»: è la formula della slide 6, Cov(R_i, R_M) / Var(R_M). ⚠️ La slide parla del beta del titolo, non di quello di un portafoglio.
+**Opzione:** Sensibilità alle variazioni del mercato
+**Distrattori:**
+- Tendenza dei prezzi di mercato
+- Variazione del valore delle azioni
+- Stabilità del titolo
+
+**D:** Qual è uno dei principali vantaggi della strategia di diversificazione?
+**R:** **Riduzione del rischio specifico.** Per il test della lezione 26 (domanda 4) il rischio non sistematico «influenza specificatamente una singola attività o un piccolo gruppo di attività». Il docente spiega che mettendo in portafoglio titoli con rendimenti correlati negativamente i rendimenti «si stabilizzano fra loro» ([00:06:16]–[00:07:47]). ⚠️ Il docente chiama invece «rischio unico» la componente non diversificabile, che identifica con il fallimento dell'azienda ([00:04:56]–[00:05:30]).
+**Opzione:** Riduzione del rischio specifico
+**Distrattori:**
+- Aumento dei profitti
+- Espansione internazionale
+- Ottimizzazione dei processi
 
 ## Lezione 27 — Il debito aziendale a lungo termine, le azioni privilegiate
 
@@ -7705,3 +7833,13 @@
 - Si finanzia da risorse di lungo periodo.
 - Si finanzia da risorse correnti.
 - Favorisce le acquisizioni verticali.
+
+### Flashcard dal paniere esterno — lezione 30
+
+**D:** Qual è lo scopo principale della corporate social responsibility (CSR)?
+**R:** **Migliorare la sostenibilità aziendale.** Non è la formula del corso: la slide 2 della lezione 30 definisce la CSR come «La tensione di un'impresa a soddisfare le legittime attese, sociali, ambientali, economiche degli stakeholders». ⚠️ I costi la CSR li aumenta: fra i suoi costi la slide 10 elenca l'«Incremento costi di funzionamento».
+**Opzione:** Migliorare la sostenibilità aziendale
+**Distrattori:**
+- Ridurre i costi operativi
+- Espandere il mercato
+- Incorporare nuove tecnologie

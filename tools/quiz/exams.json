@@ -37,6 +37,12 @@
       "nome": "Tecnologia Blockchain e diritto del Fintech",
       "anno": 1,
       "cfu": 12
+    },
+    {
+      "slug": "financial-english",
+      "nome": "Financial English",
+      "anno": 1,
+      "cfu": 6
     }
   ]
 }

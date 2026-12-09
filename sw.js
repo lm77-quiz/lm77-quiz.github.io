@@ -17,7 +17,7 @@
 // se il service worker del repo privato finisse registrato per sbaglio, si
 // disinstalla da solo invece di servire un guscio che non gli appartiene.
 
-const VERSIONE = '479e84863feb';
+const VERSIONE = '0e035eb9c5ca';
 const GUSCIO = [
   "./",
   "./index.html",
@@ -83,7 +83,9 @@ const DATI = [
   "./exams/analisi-dei-mercati-finanziari/flashcards.md",
   "./exams/analisi-dei-mercati-finanziari/domande-esame.md",
   "./exams/tecnologia-blockchain-e-diritto-del-fintech/flashcards.md",
-  "./exams/tecnologia-blockchain-e-diritto-del-fintech/domande-esame.md"
+  "./exams/tecnologia-blockchain-e-diritto-del-fintech/domande-esame.md",
+  "./exams/financial-english/flashcards.md",
+  "./exams/financial-english/domande-esame.md"
 ];
 // Dove sta l'app vera: è il ripiego di ogni navigazione che non si trova.
 const APP = './tools/quiz/index.html';

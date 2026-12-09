@@ -4,11 +4,12 @@ Flashcard di studio per la laurea magistrale **LM-77 «Management e consulenza a
 curriculum *Banking and Finance*, giocabili nel browser: <https://lm77-quiz.github.io/>
 
 - **I bilanci degli operatori del mercato bancario e finanziario** — 2045 flashcard
-- **Management e finance** — 1007 flashcard
+- **Management e finance** — 1022 flashcard
 - **Organizzazione degli intermediari finanziari** — 1232 flashcard
 - **Econometria Finanziaria e Finanza empirica** — 1164 flashcard
 - **Analisi dei Mercati Finanziari** — 1310 flashcard
 - **Tecnologia Blockchain e diritto del Fintech** — 1086 flashcard
+- **Financial English** — 341 flashcard
 
 ## Come si usa
 
