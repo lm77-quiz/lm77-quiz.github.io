@@ -3644,3 +3644,317 @@
 - the fact that short words are easy to pronounce in English
 - the literal, most common interpretation of a rare and difficult word
 - the difficulty of learners in acquiring complex vocabulary
+
+## Lezione 13 — Specialised terminology
+
+**D:** ⚠️ How does lesson 13 define specialised terminology?
+**R:** "Specialized terminology indicates the **set of words and phrases** that are used **within a specific discipline, a field of study or research, or a profession** to **communicate knowledge and technical concepts**" (transcript [00:00:31]; handout p. 3, «l'insieme delle parole e sequenze fraseologiche»). It is the key of question 1 of the test, almost word for word. ⚠️ The barrier that terminology creates for outsiders is a consequence, "for the same reason" ([00:01:06]), not its purpose: its purpose is to communicate.
+**Opzione:** The set of words and phrases used within a specific discipline, a field of study or research, or a profession to communicate knowledge and technical concepts.
+**Distrattori:**
+- The set of words and phrases used within a specific discipline, a field of study or research, or a profession to keep knowledge and technical concepts away from outsiders.
+- A class of communicative events whose members share some set of communicative purposes, recognised by the expert members of the parent discourse community; exemplars also show patterns of similarity in structure, style, content and intended audience.
+- Data sets so large and complex that traditional software cannot deal with them efficiently; it has the big characteristics of three of the five Vs of data, volume, variety and velocity, the other two being veracity and value.
+
+**D:** ⚠️ What does specialised terminology guarantee for the experts of a field, and why can it also act as a barrier, according to lesson 13?
+**R:** "Specialised terminology is the **discipline-specific vocabulary**, also known as **jargon**, that guarantees **clarity and precision** of communication **in writing as well as in oral spoken language** for the experts within a certain field" (transcript [00:00:48]). "**For the same reason**, specialized terminology can also act as a **barrier**, as a blocking factor to understanding from people who are **from outside** that particular discipline or field of expertise" ([00:01:06]). The handout: a barrier to understanding for those who do not belong to the field, **or are not sufficiently competent** in its codes of communication among experts (p. 3). ⚠️ "Difficult words used **only** in spoken language" is the trap of question 1 of the test.
+**Opzione:** Clarity and precision of communication, in writing as well as in oral spoken language, for the experts of a field; for the same reason, it can act as a barrier to understanding for people from outside that field.
+**Distrattori:**
+- Clarity and precision of communication, in writing but not in oral spoken language, for the experts of a field; for the same reason, it can act as a barrier to understanding for people from outside that field.
+- The English terminology used in everyday Italian is in most cases recorded in official dictionaries, while many new, highly technical terms borrowed from English are not yet included.
+- To convince readers or listeners to agree to a point of view or to take specific actions, by presenting an argument or claim and trying to support it with evidence, facts, reasoning and examples; e.g. essays, articles, editorials and speeches.
+
+**D:** Which resources can be used to manage terminology and find out about terms, according to lesson 13?
+**R:** "To manage terminology and find out about terms, you can use **glossaries**, whether they are **monolingual, bilingual or multilingual**, or **dedicated specialized dictionaries**, for example of economics, of natural science, of biology, of chemistry, etc., or medicine. Or you can also create your **personal or disciplinary terminology charts**, which are records of the terminology that is needed, for example, in your field of study, for your disciplines, for your subjects, for your courses at university" (transcript [00:01:22]–[00:01:46], where the speech recognition writes "are dedicated" for *or dedicated*). The handout: glossaries (mono-, bi- or multilingual), dedicated specialised dictionaries, and personal or disciplinary terminology cards and charts («schede e grafici», p. 3).
+**Opzione:** Glossaries, whether monolingual, bilingual or multilingual, or dedicated specialised dictionaries; you can also create your own personal or disciplinary terminology charts.
+**Distrattori:**
+- Glossaries, but only monolingual ones, or dedicated specialised dictionaries; you can also create your own personal or disciplinary terminology charts.
+- The increasing use of job titles in English in job advertisements in non-English-speaking countries, including Italy.
+- They typically tell a story, genuine (non-fiction) or invented (fiction); typical features include real or fantasy characters, a setting and a plot with a series of connected events; e.g. novels and short stories.
+
+**D:** ⚠️ What does the monolingual glossary of medical prefixes and suffixes in lesson 13 show, and what does the lecturer note about Italian?
+**R:** "A table which provides some examples of a **monolingual glossary of English** showing the **most frequent prefixes and suffixes used in English medical terminology**" (transcript [00:02:12]); "these are **only just some examples that start with A**" ([00:02:43]; handout p. 3: only some of the affixes beginning with the letter 'a'). Next to each affix is "the explanation of what it means" ([00:02:59]), "the corresponding meaning in everyday, normal, standard English" ([00:03:23]). "No matter how much or how little you know about medical terminology in Italian, **many of these prefixes and suffixes** that are used in medical, technical, specialized English are **quite similar to the language that is used in Italian** to talk about medicine" ([00:03:56]–[00:04:04]; only in the lecture).
+**Opzione:** Some of the most frequent prefixes and suffixes of English medical terminology, only some of those starting with the letter a, with their meanings; many of them are quite similar to those used in Italian.
+**Distrattori:**
+- Some of the most frequent prefixes and suffixes of English medical terminology, only some of those starting with the letter a, with their meanings; most of them are very different from those used in Italian.
+- Without its key terms, the topic of the abstract is impossible to understand; with only those few terms and all other words removed, it is clearly about mental health and psychology.
+- They have adopted English as their corporate language, regardless of where their head offices are, creating their own internal corporate terminology.
+
+**D:** ⚠️ What do the medical prefixes a-/an- and ab-, and the suffixes -able and -ac/-ic mean, according to the glossary of lesson 13?
+**R:** From the handout's table (p. 3): **a-, an-**: without, lack of; **ab-**: from, away; **-able**: capable of; **-ac, -ic**: pertaining to. The lecturer reads them (transcript [00:02:47]–[00:02:54]) and gives the example of **asymptomatic**: "if you take the adjective symptomatic, and you add the **negative prefix** a-, you get asymptomatic, which means a patient who does **not present any symptoms**, which is quite similar to Italian" ([00:03:03]). The first column goes on with acr-(o), ad-, aden-(o), adren-(o), aer-(o), -al, alba-, alges-(i, a), -algia, ambi- (p. 3).
+**Opzione:** a-, an-: without, lack of (as in asymptomatic); ab-: from, away; -able: capable of; -ac, -ic: pertaining to.
+**Distrattori:**
+- a-, an-: from, away (as in asymptomatic); ab-: without, lack of; -able: capable of; -ac, -ic: pertaining to.
+- Additives, calorie, carbohydrates, diet, digestion, micronutrients, proteins, vitamins.
+- Two different spellings, one British and one American English, with the same pronunciation.
+
+**D:** ⚠️ What do the medical prefixes angi-(o), ankyl-, ante-(ro), anti- and append-(i, o) mean, according to the glossary of lesson 13?
+**R:** From the handout's table (p. 3): **angi-(o)**: vessel; **ankyl-**: crooked, looped, immovable, fixed; **ante-(ro)**: before, in front of, ahead; **anti-**: against; **append-(i, o)**: appendix. The lecturer reads them as the third column (transcript [00:03:23], where the speech recognition writes "anchil" for ankyl-). "The prefix angi, like **angioplasty**, in medical English" refers to "your **vessels**, to your veins, to your arteries, for the circulation of your blood" ([00:03:43], "angioplastic" in the transcript). ⚠️ **ante-** (before) and **anti-** (against) are easy to swap.
+**Opzione:** angi-(o): vessel; ankyl-: crooked, looped, immovable, fixed; ante-(ro): before, in front of, ahead; anti-: against; append-(i, o): appendix.
+**Distrattori:**
+- angi-(o): vessel; ankyl-: crooked, looped, immovable, fixed; ante-(ro): against; anti-: before, in front of, ahead; append-(i, o): appendix.
+- Assets, cash flow, equity, liabilities, profit, return on investment (ROI or RoI), revenue, supply chain.
+- Every discipline has its own unique terminology, which sometimes overlaps with neighbouring fields.
+
+**D:** ⚠️ Which terms does the monolingual glossary of data management in lesson 13 contain, and why does the lecturer call the field important?
+**R:** "A **monolingual English-only glossary** of technical specialized terminology in the field of **data management**": "**analytics, assurance, audit, big data, c-suite, compliance**", bolded, each followed by its explanation (transcript [00:04:41]–[00:05:36]; handout p. 4). The field is "very important for all of us, also considering the latest **legislation** that has been introduced in Italy, other European member states and at the EU wide level to **protect privacy**" of citizens in relation to the management of their personal data ([00:04:47]; only in the lecture). The lecturer explains the first four and stops ([00:06:16]); the handout also defines **c-suite**, "a member of the leadership team", whose title traditionally starts with "Chief", such as Chief Data Officer, and **compliance**, "adherence to requirements such as regulatory, governance or other requirements" (p. 4). ⚠️ Supply chain is in the glossary of **business and management** (p. 6).
+**Opzione:** Analytics, assurance, audit, big data, c-suite and compliance, in a field that matters also because of the latest legislation to protect privacy in relation to personal data.
+**Distrattori:**
+- Analytics, assurance, audit, big data, c-suite and supply chain, in a field that matters also because of the latest legislation to protect privacy in relation to personal data.
+- Additives, calorie, carbohydrates, diet, digestion, micronutrients, proteins, vitamins.
+- For example, theories and models, methodologies and techniques, concepts and notions, practices and content.
+
+**D:** ⚠️ How does the data management glossary of lesson 13 define analytics, assurance and audit?
+**R:** "**Analytics** in relation to the field of data management means the **discovery, communication, and interpretation of meaningful patterns** in the data. **Assurance** is a technical term that is also used quite frequently in everyday language though and it refers to the **activities to measure the confidence** in a given process, framework or data set" (transcript [00:05:42]–[00:05:52]). "**Audit** means an **exercise**, an activity **to determine compliance**, so the respect of governance documents and policies" ([00:06:06]). Handout p. 4: "An exercise to determine compliance against governance documents and policies"; that assurance is also frequent in everyday language is only in the lecture.
+**Opzione:** Analytics: the discovery, communication and interpretation of meaningful patterns in the data; assurance: activities to measure confidence in a given process, framework or data set; audit: an exercise to determine compliance against governance documents and policies.
+**Distrattori:**
+- Analytics: activities to measure confidence in a given process, framework or data set; assurance: the discovery, communication and interpretation of meaningful patterns in the data; audit: an exercise to determine compliance against governance documents and policies.
+- Assets: the resources that a business has available and controls, expected to generate cash flow; equity: a company's net value, i.e. assets minus liabilities; liabilities: debts that a business has with others.
+- Cash flow: the amount of money that a business moves; profit: the difference between what a business earns and spends; revenue: the income generated by a business.
+
+**D:** ⚠️ How does lesson 13 define big data, and what are the five Vs of data?
+**R:** "**Big data**, which is clearly an important technical key term in this particular field, refers to data sets that are **so large and complex that traditional software cannot deal with them efficiently**. It has big characteristics of **three of the five Vs** of data, **volume, variety and velocity**, the other two being **veracity and value**" (transcript [00:06:16]–[00:06:32]; handout p. 4, in the image of the glossary). "Even from the explanations of these specialised terms, the descriptions involve a fair amount of technical knowledge" ([00:06:43]).
+**Opzione:** Data sets so large and complex that traditional software cannot deal with them efficiently; it has the big characteristics of three of the five Vs of data, volume, variety and velocity, the other two being veracity and value.
+**Distrattori:**
+- Data sets so large and complex that traditional software cannot deal with them efficiently; it has the big characteristics of three of the five Vs of data, volume, veracity and value, the other two being variety and velocity.
+- Cash flow: the amount of money that a business moves; profit: the difference between what a business earns and spends; revenue: the income generated by a business.
+- Depression: in geology, a deeper section of the land; in psychology, a mental state. The meaning of certain terms can change quite dramatically with the field.
+
+**D:** ⚠️ In the bilingual Italian-English glossary of lesson 13, what are the English equivalents of *abbuono, ribasso*, *accantonamento*, *aliquota*, *ammanco*, *ammortamento* and *arrotondamento*?
+**R:** From the handout's table of business and accounting terminology (p. 4), whose English column the lecturer reads (transcript [00:07:43]–[00:08:13]): abbuono, ribasso → **rebate**; accantonamento → **allowance**; aliquota → **rate**; ammanco → **shortage**; ammortamento → **depreciation, amortization**; ammortizzare → **to amortize**; arrotondamento → **rounding**. ⚠️ Allowance (accantonamento) and depreciation, amortization (ammortamento) are both accounting terms and easy to swap.
+**Opzione:** Abbuono, ribasso: rebate; accantonamento: allowance; aliquota: rate; ammanco: shortage; ammortamento: depreciation, amortization; arrotondamento: rounding.
+**Distrattori:**
+- Abbuono, ribasso: rebate; accantonamento: depreciation, amortization; aliquota: rate; ammanco: shortage; ammortamento: allowance; arrotondamento: rounding.
+- a-, an-: without, lack of (as in asymptomatic); ab-: from, away; -able: capable of; -ac, -ic: pertaining to.
+- angi-(o): vessel; ankyl-: crooked, looped, immovable, fixed; ante-(ro): before, in front of, ahead; anti-: against; append-(i, o): appendix.
+
+**D:** In the bilingual Italian-English glossary of lesson 13, what are the English equivalents of *accensione di un mutuo*, *accettazione*, *acquisto*, *allegati*, *amministratore*, *anticipo, acconto* and *apertura conto corrente*?
+**R:** From the handout's table (p. 4; transcript [00:07:59]–[00:08:13]): accensione di un mutuo → **raising, arranging a loan**; accettazione → **acceptance**; acquisto → **purchase**; allegati → **attachments, enclosures**; amministratore → **manager**; anticipo, acconto → **advance amount, advance payment**; apertura conto corrente → **opening of a current account**. The table closes with assegno → check, cheque and assegno bancario → bank cheque.
+**Opzione:** Accensione di un mutuo: raising, arranging a loan; accettazione: acceptance; acquisto: purchase; allegati: attachments, enclosures; amministratore: manager; anticipo, acconto: advance amount, advance payment; apertura conto corrente: opening of a current account.
+**Distrattori:**
+- Accensione di un mutuo: raising, arranging a loan; accettazione: acceptance; acquisto: purchase; allegati: attachments, enclosures; amministratore: manager; anticipo, acconto: rebate; apertura conto corrente: opening of a current account.
+- angi-(o): vessel; ankyl-: crooked, looped, immovable, fixed; ante-(ro): before, in front of, ahead; anti-: against; append-(i, o): appendix.
+- Assets: the resources that a business has available and controls, expected to generate cash flow; equity: a company's net value, i.e. assets minus liabilities; liabilities: debts that a business has with others.
+
+**D:** ⚠️ What does the lecturer of lesson 13 note about the two English equivalents of *assegno* in the bilingual glossary?
+**R:** "You see in the penultimate line on the right for English you have **two different spellings**. The first one is the **British English** spelling and the other is the typically **American English** spelling. The **pronunciation is always the same** and it's check. There's no difference. And finally bank check" (transcript [00:08:22]–[00:08:37]). ⚠️ The handout's table reads "**check, cheque**", with *check* first, and then "**bank cheque**" (p. 4): taken literally, the lecturer's "the first one is the British English spelling" would make *check* the British one.
+**Opzione:** Two different spellings, one British and one American English, with the same pronunciation.
+**Distrattori:**
+- Two different spellings, one British and one American English, with different pronunciations.
+- Every discipline has its own unique terminology, which sometimes overlaps with neighbouring fields.
+- The field of Information and Communication Technology (ICT).
+
+**D:** ⚠️ Which main features of specialised terminology does lesson 13 list after its glossaries, in order?
+**R:** "We can list a few of them": terminology is **discipline-specific**, "because each field, such as food and nutrition science or business study or management, law, medicine, education, etc., has its own specialized terminology" (transcript [00:09:25]); it is **context dependent**, "because the specific meaning of a specialized term depends on its context of use within the particular field" ([00:09:45]); **efficient communication**, "because terminology is essential for accurate and successful communication among experts" ([00:09:58]); and, "in contrast", it can act as a **potential barrier**, posing challenges "to those who are not familiar with the field because they are **outsiders**, they are non-experts" ([00:10:12]). Same order in the handout (p. 5), which calls the third **effective** communication («comunicazione efficace»: competent, accurate and effective, written or oral), says that the meaning depends on the context "**to some extent**" («in una certa misura»), and adds that outsiders remain external and excluded. ⚠️ The key aspects of the second part of the lesson are a different list: specialised vocabulary, contextual meaning, efficiency and essential expertise ([00:15:37]–[00:16:41]; p. 8).
+**Opzione:** It is discipline-specific; it is context dependent; it is essential for efficient communication among experts; it can act as a potential barrier for outsiders, non-experts.
+**Distrattori:**
+- It is discipline-specific; it is context dependent; it is essential for efficient communication among experts; it is equally accessible to outsiders and non-experts.
+- Especially in science, technology and digital culture, where progress creates terms for new concepts; words like software, smartphone and gigabyte have entered everyday languages.
+- Representations and accounts of people, places, events, objects, etc.; they typically rely on sensory details and descriptive language; e.g. travel or tourist guides and promotional texts.
+
+**D:** Which terms does the monolingual glossary of nutrition science in lesson 13 contain, in order?
+**R:** "Examples of terms from **nutrition science** by way of illustration": a monolingual English glossary with the key technical terms in bold, "each of them followed by the descriptions and explanations in **plain English**" (transcript [00:10:33]–[00:10:50]): "**additives, calorie, carbohydrates, diet, digestion, micronutrients, proteins, vitamins**" ([00:11:10]–[00:11:20]; handout p. 5–6). The descriptions "may not be particularly comprehensive or particularly detailed. This is just for illustration purposes" ([00:11:29]). Among the handout's definitions: calorie, "the key unit of heat or energy"; carbohydrates, "the primary source of energy for the body"; micronutrients, "vitamins and minerals needed in relatively small amounts, but essential for important bodily functions"; proteins, "essential elements to build and repair body tissues". ⚠️ Minerals appear only inside the definition of micronutrients, not as a term of the glossary.
+**Opzione:** Additives, calorie, carbohydrates, diet, digestion, micronutrients, proteins, vitamins.
+**Distrattori:**
+- Additives, calorie, carbohydrates, diet, digestion, micronutrients, proteins, minerals.
+- Assets, cash flow, equity, liabilities, profit, return on investment (ROI or RoI), revenue, supply chain.
+- Mental health, disorders, disorder, treatment, stigma, diagnosed mental health disorders and, again, treatment.
+
+**D:** ⚠️ Which terms does the monolingual glossary of business and management in lesson 13 contain, in order?
+**R:** "Another example of a similar glossary monolingual in English concerns examples of terms taken from the area of **business and management**", each "followed by a description or a definition in everyday English" (transcript [00:12:08]–[00:12:23]): "**assets, cash flow, equity, liabilities, profit, return on investment** abbreviated into **ROI or RoI**, which is the short form based on the beginning letters of the phrase return on investment, **revenue, supply chain**" ([00:12:52]–[00:12:54], where the speech recognition writes "ROI or ROI"; handout p. 6, management and business consulting). The handout defines return on investment as "the benefits received from an investment, indicating its success", and supply chain as "the series of organisations and activities involved in creating and delivering products or services". ⚠️ Audit and compliance belong to the **data management** glossary (p. 4).
+**Opzione:** Assets, cash flow, equity, liabilities, profit, return on investment (ROI or RoI), revenue, supply chain.
+**Distrattori:**
+- Assets, cash flow, equity, liabilities, profit, return on investment (ROI or RoI), revenue, audit.
+- Mental health, disorders, disorder, treatment, stigma, diagnosed mental health disorders and, again, treatment.
+- a-, an-: without, lack of (as in asymptomatic); ab-: from, away; -able: capable of; -ac, -ic: pertaining to.
+
+**D:** ⚠️ How does the business and management glossary of lesson 13 define assets, equity and liabilities?
+**R:** Handout p. 6 (the lecturer reads only the terms and leaves the definitions to the students, transcript [00:12:35]): "**Assets**: the resources that a business has available and controls that are expected to generate cash flow. **Equity**: a company's net value, i.e. **assets minus liabilities**. **Liabilities**: debts that a business has with others." ⚠️ Equity is assets minus liabilities, not the other way round.
+**Opzione:** Assets: the resources that a business has available and controls, expected to generate cash flow; equity: a company's net value, i.e. assets minus liabilities; liabilities: debts that a business has with others.
+**Distrattori:**
+- Assets: the resources that a business has available and controls, expected to generate cash flow; equity: a company's net value, i.e. liabilities minus assets; liabilities: debts that a business has with others.
+- Data sets so large and complex that traditional software cannot deal with them efficiently; it has the big characteristics of three of the five Vs of data, volume, variety and velocity, the other two being veracity and value.
+- A major donor, contributing language for new terminology worldwide: it paves the way for new terms entering other languages, including through slightly adapted loan words.
+
+**D:** ⚠️ How does the business and management glossary of lesson 13 define cash flow, profit and revenue?
+**R:** Handout p. 6: "**Cash Flow**: the amount of money that a business moves. **Profit**: **difference** between what a business **earns and spends**. **Revenue**: the **income** generated by a business." For the lecturer, profit is one of the terms "quite similar" to their Italian equivalent (transcript [00:13:36]). ⚠️ Profit is the difference between earnings and spending; revenue is the income.
+**Opzione:** Cash flow: the amount of money that a business moves; profit: the difference between what a business earns and spends; revenue: the income generated by a business.
+**Distrattori:**
+- Cash flow: the amount of money that a business moves; profit: the income generated by a business; revenue: the difference between what a business earns and spends.
+- The set of words and phrases used within a specific discipline, a field of study or research, or a profession to communicate knowledge and technical concepts.
+- Depression: in geology, a deeper section of the land; in psychology, a mental state. The meaning of certain terms can change quite dramatically with the field.
+
+**D:** ⚠️ What does the lecturer of lesson 13 note about the terms of the business and management glossary in relation to Italian?
+**R:** "Some of these terms, for example, **assets or cash flow** are also used **occasionally in Italian as loan words** borrowed from English into Italian. Some other words are **quite similar**, for example, **profit**. It's quite obvious which word that corresponds to in Italian and in **other cases** then you need to sort of **know the equivalent term** in the other language" (transcript [00:13:22]–[00:13:42]). Only in the lecture.
+**Opzione:** Some, like assets or cash flow, are occasionally used in Italian as loan words; others, like profit, are quite similar to Italian; in other cases you need to know the equivalent Italian term.
+**Distrattori:**
+- Some, like profit, are occasionally used in Italian as loan words; others, like assets or cash flow, are quite similar to Italian; in other cases you need to know the equivalent Italian term.
+- The increasing use of job titles in English in job advertisements in non-English-speaking countries, including Italy.
+- Without its key terms, the topic of the abstract is impossible to understand; with only those few terms and all other words removed, it is clearly about mental health and psychology.
+
+**D:** ⚠️ How does lesson 13 define terminology in relation to specialised vocabulary, and why is familiarity with it essential?
+**R:** "We can define terminology as the **specialized vocabulary of a specific field, discipline, area or profession**. Terminology indicates the set of technical and specialized words that are **used by experts** to communicate **ideas, practices and concepts** in a way that is at the same time **precise and efficient**" (transcript [00:14:36]–[00:14:45]; handout p. 8: competent, precise and efficient). "Familiarity with the terminology of a discipline is **essential for students** like yourselves **and future professionals** to accurately understand information and contribute meaningfully to their own field" ([00:15:14]); the handout adds **researchers**, and contributing to the progress of one's field (p. 8).
+**Opzione:** The specialised vocabulary of a specific field, discipline, area or profession: the technical words used by experts to communicate ideas, practices and concepts precisely and efficiently; familiarity with it is essential for students and future professionals.
+**Distrattori:**
+- The specialised vocabulary of a specific field, discipline, area or profession: the technical words used by experts to communicate ideas, practices and concepts precisely and efficiently; familiarity with it is essential for professionals, but not for students.
+- They apply to science in general, to a large extent regardless of the specific areas, from the hard sciences to the humanities and social sciences: e.g. abstract, analysis, case study.
+- A major donor, contributing language for new terminology worldwide: it paves the way for new terms entering other languages, including through slightly adapted loan words.
+
+**D:** ⚠️ Which key aspects of discipline-specific terminology does lesson 13 zoom in on in its second part, in order?
+**R:** "We can now zoom in on some of the key aspects of discipline-specific terminology" (transcript [00:15:30]): **specialized vocabulary**, "because every discipline has its own unique terminology, which sometimes overlaps with neighboring fields" ([00:15:37]); **contextual meaning**, because the meaning of certain terms "can change quite dramatically" with the field ([00:15:51]); **efficiency** ([00:16:25]); and "an element of **essential expertise**" ([00:16:41]). Same order in the handout (p. 8), which presents them as "some of the main" features. ⚠️ The features listed in the first part are discipline-specific, context dependent, efficient communication and **potential barrier** ([00:09:25]–[00:10:12]; p. 5).
+**Opzione:** Specialised vocabulary, contextual meaning, efficiency and essential expertise.
+**Distrattori:**
+- Specialised vocabulary, fixed meaning across fields, efficiency and essential expertise.
+- The field of Information and Communication Technology (ICT).
+- non-verbal factors, including tone of voice, facial expressions and body language
+
+**D:** ⚠️ What does lesson 13 say about the specialised vocabulary of each discipline, as a key aspect of terminology?
+**R:** "Specialized vocabulary is very important because **every discipline has its own unique terminology**, which **sometimes overlaps with neighboring fields**" (transcript [00:15:37]). The handout: each discipline has its own specific terminology, **developed over time and constantly subject to change and evolution**, which can partly overlap, being shared, with some **adjacent fields** of knowledge (p. 8); the constant change is only in the handout. ⚠️ "Sometimes" overlaps: neither never nor always.
+**Opzione:** Every discipline has its own unique terminology, which sometimes overlaps with neighbouring fields.
+**Distrattori:**
+- Every discipline has its own unique terminology, which never overlaps with neighbouring fields.
+- text types can be differentiated exclusively on the basis of the number of words that texts have
+- communicative purposes, similar structure, style, content and intended audience
+
+**D:** ⚠️ Which example of contextual meaning does lesson 13 give, and what does it show?
+**R:** "The meaning of certain terms within disciplines can **change quite dramatically** in relation to what field we're using the term in. For example, an obvious case is that of **depression**, as it is used in **geology** to show a sort of **deeper section of the land**, of the ground, as opposed to **psychology** to indicate a **mental state**, a particular situation of one's own mental health" (transcript [00:15:51]–[00:16:09]). The handout: in geology and the earth sciences, a hollow in the ground; in psychology, a mental state, potentially pathological; the meaning "can change very considerably" (p. 8).
+**Opzione:** Depression: in geology, a deeper section of the land; in psychology, a mental state. The meaning of certain terms can change quite dramatically with the field.
+**Distrattori:**
+- Depression: in geology, a deeper section of the land; in psychology, a mental state. The meaning of certain terms changes only slightly with the field.
+- It has a long tradition of borrowing words, especially in the past, while today most terminology in many disciplines is created in English first and then shared with other languages.
+- Two different spellings, one British and one American English, with the same pronunciation.
+
+**D:** ⚠️ What do efficiency and essential expertise mean as key aspects of terminology, according to lesson 13?
+**R:** "**Efficiency** is another key aspect because specialized terminology enables experts to communicate **complex concepts quickly and clearly to their peers**, to their colleagues within the same field" (transcript [00:16:25]; handout p. 8: clearly, accurately and rapidly). "There's also an element of **essential expertise**. Familiarity with disciplinary terminology **demonstrates expertise**, so **lends credibility** to a person, and is **necessary to engage with the subject matter and with the relevant community**" ([00:16:41]–[00:16:45]; handout p. 8, the scientific and professional community; credibility is only in the lecture). Knowing terminology is "another essential tool for studying but also for professional applications" ([00:17:04]).
+**Opzione:** Efficiency: experts communicate complex concepts quickly and clearly to their peers; essential expertise: familiarity with the terminology demonstrates expertise, lends credibility and is necessary to engage with the subject and its community.
+**Distrattori:**
+- Efficiency: experts communicate complex concepts quickly and clearly to the general public; essential expertise: familiarity with the terminology demonstrates expertise, lends credibility and is necessary to engage with the subject and its community.
+- The English terminology used in everyday Italian is in most cases recorded in official dictionaries, while many new, highly technical terms borrowed from English are not yet included.
+- It has a long tradition of borrowing words, especially in the past, while today most terminology in many disciplines is created in English first and then shared with other languages.
+
+**D:** ⚠️ What does the activity on the abstract with its key terms removed show, according to lesson 13?
+**R:** The lecturer deleted the key terminology from an abstract, marking it with strings of Xs, one per letter (transcript [00:17:29]–[00:17:56]): "it's **impossible to understand the area, the discipline or the topic** of the article that was related to this abstract in the absence of key specialised terms" ([00:18:09]); "we understand it's something to do with Japan, a comparison with the United States, but we have no idea what area it's from" ([00:19:14]). In the reverse version, with all the other words removed, "based on these just **seven or eight terms**, you understand that this is definitely an article about **mental health and psychology**" ([00:20:32]): this shows "the **crucial value** and meaning of key terminology and specialized terms **within any text**", and "the same would have happened with an **oral spoken text**" ([00:20:48]–[00:20:58], "a neural spoken text" in the transcript). The handout: impossible to understand "even in vague and approximate terms" (p. 9), and the same would hold if the terminology used were imprecise or confused (p. 10).
+**Opzione:** Without its key terms, the topic of the abstract is impossible to understand; with only those few terms and all other words removed, it is clearly about mental health and psychology.
+**Distrattori:**
+- Without its key terms, the topic of the abstract is still clear from the other words, which are the majority; the few terms alone, with all other words removed, do not reveal it.
+- They apply to science in general, to a large extent regardless of the specific areas, from the hard sciences to the humanities and social sciences: e.g. abstract, analysis, case study.
+- They have adopted English as their corporate language, regardless of where their head offices are, creating their own internal corporate terminology.
+
+**D:** Which key terms were removed from the abstract in the activity of lesson 13, and what article is it from?
+**R:** "**Mental health** on the first line, **disorders**, plural, **disorder**, singular, **treatment**, **stigma**, and then you have a four-word phrase, **diagnosed mental health disorders**, and finally you have **treatment** again" (transcript [00:19:49]); even such a short passage has repetitions, and mental health is "a sort of keyword at the opening of the abstract" ([00:20:06]–[00:20:19]). Only the handout names the article: "**Mental Health in Japan and the United States: A Look at Differences and Similarities**", by **Whitney Ford** (p. 10). ⚠️ Japan and the United States were not removed: they are what the redacted version still lets one understand ([00:19:14]).
+**Opzione:** Mental health, disorders, disorder, treatment, stigma, diagnosed mental health disorders and, again, treatment.
+**Distrattori:**
+- Mental health, disorders, disorder, treatment, stigma, Japan and the United States.
+- Specialised vocabulary, contextual meaning, efficiency and essential expertise.
+- a set of individuals who use language similarly in communicative events that are related
+
+**D:** ⚠️ Which areas do the specialised terms of each discipline typically cover, according to lesson 13?
+**R:** Each area and discipline, "like the focus subjects of the postgraduate program that you are studying", "has its own specialized terms, which typically cover a **restricted set of areas**. **For example**, **theories and models, methodologies and techniques, concepts and notions and practices and content**" (transcript [00:21:49]–[00:22:12]). The handout lists the same four and closes with «Ecc.» (p. 10–11): the list is open. Breaking the terms down by area helps to consult literature, talk with international academics and foreign experts, and in future careers ([00:22:19]).
+**Opzione:** For example, theories and models, methodologies and techniques, concepts and notions, practices and content.
+**Distrattori:**
+- Only theories and models: methodologies, techniques and practices are expressed in general, everyday vocabulary.
+- Specialised vocabulary, contextual meaning, efficiency and essential expertise.
+- communicative purposes, similar structure, style, content and intended audience
+
+**D:** ⚠️ What does lesson 13 say about the technical terms that apply to science in general?
+**R:** "There are also technical terms that **apply in general to science**, **to a large extent regardless of the specific areas** and subjects, from the hard sciences, the natural sciences, the life sciences, all the way to the **humanities and social sciences**" (transcript [00:22:53]). Examples: **abstract, analysis, case study**, "which apply to several disciplines across the whole academic spectrum" ([00:23:17]); "for the **experimental sciences** you have for example **control group, pilot study**", and in research "you would test a **research hypothesis**" ([00:23:40]). ⚠️ The handout says "**to some extent**" («in una certa misura») regardless of the specific areas (p. 11), the lecturer "to a large extent". Among the handout's definitions (p. 11–12): abstract, "a short summary of a research article, paper, dissertation, thesis or scientific project"; control group, whose members "do not receive the experimental treatment or intervention"; pilot study, "a small-scale preliminary study used to test the methodology of the study".
+**Opzione:** They apply to science in general, to a large extent regardless of the specific areas, from the hard sciences to the humanities and social sciences: e.g. abstract, analysis, case study.
+**Distrattori:**
+- They apply only to the hard, natural and life sciences, not to the humanities and social sciences: e.g. abstract, analysis, case study.
+- To explain, inform and/or educate about one or more topics, typically using facts, definitions, statistics and explanations of situations or processes; e.g. textbooks, news reports, encyclopedia entries.
+- Abbuono, ribasso: rebate; accantonamento: allowance; aliquota: rate; ammanco: shortage; ammortamento: depreciation, amortization; arrotondamento: rounding.
+
+**D:** ⚠️ What role does English play today for new terminology worldwide, according to lesson 13?
+**R:** "Due to its **global use in virtually all fields**, today English serves as a **major donor, contributing language for new terminology worldwide**. This means that English **paves the way for new terms entering other languages**, including through **slightly adapted loan words**" (transcript [00:24:50]–[00:25:00]; handout p. 13: loans possibly modified or adapted). ⚠️ "Is never adapted or translated into other languages" is a wrong option of question 5 of the test.
+**Opzione:** A major donor, contributing language for new terminology worldwide: it paves the way for new terms entering other languages, including through slightly adapted loan words.
+**Distrattori:**
+- A major receiver language for new terminology worldwide: it takes new terms from other languages, including through slightly adapted loan words.
+- It is discipline-specific; it is context dependent; it is essential for efficient communication among experts; it can act as a potential barrier for outsiders, non-experts.
+- they tend more towards formality and typically have higher lexical density
+
+**D:** ⚠️ In which fields is it especially true that English creates new terms, and which examples have entered everyday languages, according to lesson 13?
+**R:** "This is **especially true in science, technology and digital culture**, where progress naturally creates new terms to express concepts and knowledge that did not exist before at all" (transcript [00:25:09]; handout p. 13: the exact sciences, technologies and digital culture, for concepts that did not exist **or had not been sufficiently focused on** before). "Often, new terms in English penetrate other general everyday languages with words like **software, smartphone, gigabytes**, etc., becoming terms that are used internationally in many languages" ([00:25:22]). "Beyond everyday language, this phenomenon is especially prevalent in **science**, much of which is carried out in and through English worldwide" ([00:25:41]). ⚠️ "**Only** in the humanities and social sciences" is the trap of question 5 of the test.
+**Opzione:** Especially in science, technology and digital culture, where progress creates terms for new concepts; words like software, smartphone and gigabyte have entered everyday languages.
+**Distrattori:**
+- Especially in the humanities and social sciences, where tradition preserves established terms; words like software, smartphone and gigabyte have entered everyday languages.
+- For example, theories and models, methodologies and techniques, concepts and notions, practices and content.
+- Some of the most frequent prefixes and suffixes of English medical terminology, only some of those starting with the letter a, with their meanings; many of them are quite similar to those used in Italian.
+
+**D:** ⚠️ How has the role of English in borrowing and creating terminology changed over time, according to lesson 13?
+**R:** "English itself has a **long tradition of borrowing words** from other languages, **especially in the past**, while **today most terminology in many disciplines is created in English first** and then shared with other languages and cultures around the world" (transcript [00:25:53]). ⚠️ The handout says «**molta** della terminologia scientifica», **much** of the scientific terminology, against the lecturer's "most" (p. 13). "This trend determines **great dynamism of English lexis**, which is constantly updated and refreshed with new terminology from a very wide range of disciplines and sectors" ([00:26:11]): this is the key of question 5 of the test.
+**Opzione:** It has a long tradition of borrowing words, especially in the past, while today most terminology in many disciplines is created in English first and then shared with other languages.
+**Distrattori:**
+- It created most terminology first, especially in the past, while today it mostly borrows words from other languages and adapts them.
+- Some of the most frequent prefixes and suffixes of English medical terminology, only some of those starting with the letter a, with their meanings; many of them are quite similar to those used in Italian.
+- Glossaries, whether monolingual, bilingual or multilingual, or dedicated specialised dictionaries; you can also create your own personal or disciplinary terminology charts.
+
+**D:** ⚠️ According to Virginia Pulcini (2023), quoted in lesson 13, which field is today the most productive of English-induced lexical borrowing in Italian?
+**R:** The source is "a book published by **Virginia Pulcini** in **2023**. Pulcini is a professor of English language and linguistics at the **University of Turin**", *The Influence of English on Italian: Lexical and Cultural Features* (transcript [00:26:33]–[00:26:50]). "I quote, the field of **Information and Communication Technology** represents today **the most productive field** of English-induced lexical borrowing in Italian vocabulary" ([00:26:57]; handout p. 14, Pulcini 2023: 180, with the publisher, de Gruyter, in the footnote). Turin is only in the lecture. ⚠️ The economy and sports are among the other fields whose loanwords Pulcini analyses, not the most productive one ([00:27:55]; p. 14–15).
+**Opzione:** The field of Information and Communication Technology (ICT).
+**Distrattori:**
+- The field of the economy.
+- they tend more towards formality and typically have higher lexical density
+- non-verbal factors, including tone of voice, facial expressions and body language
+
+**D:** ⚠️ Which other phenomenon, linked to internationalisation and the pervasive use of English, does Pulcini note, according to lesson 13?
+**R:** "Another phenomenon that is closely connected to **internationalization** and the pervasive use of English globally, namely the **increasing use of job titles in English in job advertisements**, advertising professional positions, in **non-English speaking countries including Italy**" (transcript [00:27:11]–[00:27:20]; handout p. 14, Pulcini ibid.: 186, titles and professional roles).
+**Opzione:** The increasing use of job titles in English in job advertisements in non-English-speaking countries, including Italy.
+**Distrattori:**
+- The decreasing use of job titles in English in job advertisements in non-English-speaking countries, including Italy.
+- Glossaries, whether monolingual, bilingual or multilingual, or dedicated specialised dictionaries; you can also create your own personal or disciplinary terminology charts.
+- text types can be differentiated exclusively on the basis of the number of words that texts have
+
+**D:** ⚠️ What have many multinational companies done with English, according to lesson 13?
+**R:** "Many multinational companies have **adopted English as a company corporate language**, **regardless of where its head offices are**, therefore **creating their own internal corporate terminology**" (transcript [00:27:36]; handout p. 14: many (large) multinational groups, wherever their (central) offices are).
+**Opzione:** They have adopted English as their corporate language, regardless of where their head offices are, creating their own internal corporate terminology.
+**Distrattori:**
+- They have adopted English as their corporate language only when their head offices are in English-speaking countries, creating their own internal corporate terminology.
+- Analytics, assurance, audit, big data, c-suite and compliance, in a field that matters also because of the latest legislation to protect privacy in relation to personal data.
+- a set of individuals who use language similarly in communicative events that are related
+
+**D:** ⚠️ What does lesson 13 say about the English terms used in Italian and the dictionaries of Italian?
+**R:** Pulcini "analyzes common English loanwords which have been **fully incorporated into everyday Italian** in the terminologies of various fields, including **ICT, economy, sports**, and many others" (transcript [00:27:55]; handout p. 14–15, chapter 6). "Beyond the English terminology used in everyday Italian and **in most cases** which is **recorded in official dictionaries** of the language, many more **new and highly technical terms** are borrowed from English but are **not yet included in dictionaries**. Only time will tell if they eventually will make their way into dictionaries of Italian or not" ([00:28:18]–[00:28:35]). The handout adds that these new terms appear, for example, in the specialised glossaries used by the insiders of a sector (p. 15); "only time will tell" is only in the lecture.
+**Opzione:** The English terminology used in everyday Italian is in most cases recorded in official dictionaries, while many new, highly technical terms borrowed from English are not yet included.
+**Distrattori:**
+- The English terminology used in everyday Italian is in most cases recorded in official dictionaries, and so are all the new, highly technical terms borrowed from English.
+- It is discipline-specific; it is context dependent; it is essential for efficient communication among experts; it can act as a potential barrier for outsiders, non-experts.
+- Analytics, assurance, audit, big data, c-suite and compliance, in a field that matters also because of the latest legislation to protect privacy in relation to personal data.
+
+**D:** ⚠️ According to the self-assessment test of lesson 13 (question 1), how can specialised terminology be defined?
+**R:** **"The words and phrases used within a discipline, field of study or profession to communicate knowledge"**: "specialized terminology indicates the set of words and phrases that are used within a specific discipline, a field of study or research, or a profession to communicate knowledge and technical concepts" (transcript [00:00:31]; handout p. 3). Distractors of the test: "difficult words used **only** in spoken language" is the restriction, because terminology guarantees clarity and precision of communication "in writing as well as in oral spoken language" for the experts ([00:00:48]; p. 3); terminology belongs to a discipline or a profession, not to what one learns at school; it is a set of words, not a way of pronouncing them.
+**Opzione:** the words and phrases used within a discipline, field of study or profession to communicate knowledge
+**Distrattori:**
+- difficult words used only in spoken language
+- the words that one learns while at school
+- the correct pronunciation used in public by experts of a discipline
+
+**D:** ⚠️ According to the self-assessment test of lesson 13 (question 2), what is a bilingual glossary of technical terms?
+**R:** **"A collection of corresponding specialised terminology in two languages"**: glossaries can be "monolingual, bilingual or multilingual" (transcript [00:01:29]; handout p. 3). The lesson's bilingual example is an Italian-English glossary of business terminology, with "the English equivalent terms" in the right-hand column ([00:07:25]–[00:07:43]); for the handout, a glossary of business and accounting terminology "with the correspondences between the terms used in the two languages" (p. 4). Distractors of the test: a glossary of technical terms collects **specialised** terms, not everyday vocabulary; it pairs terms and does not hold all the knowledge of a field; it is about terminology, not grammar rules.
+**Opzione:** a collection of corresponding specialised terminology in two languages
+**Distrattori:**
+- a dictionary with images illustrating everyday vocabulary
+- an encyclopaedia with all the knowledge about a particular field
+- a textbook that explains difficult grammar rules of English in another language to students
+
+**D:** ⚠️ According to the self-assessment test of lesson 13 (question 3), what does terminology include, as commonly understood?
+**R:** **"The abbreviations, acronyms and metaphors with specific meanings in a field"**: "in addition to technical words and jargon, terminology also includes abbreviations, acronyms and metaphors that carry and convey specific meanings within the relevant field" (transcript [00:15:00]; handout p. 8). ⚠️ Distractor C pairs something plausible with something false: loan words can be terms, since English lends new terminology to other languages "including through slightly adapted loan words" ([00:25:00]), but grammatical or function words such as articles and prepositions carry no specialised meaning. Punctuation marks and numbers, etymology and slang are not part of terminology.
+**Opzione:** the abbreviations, acronyms and metaphors with specific meanings in a field
+**Distrattori:**
+- punctuation marks and numbers
+- loan-words and grammatical or function words like articles and prepositions
+- etymology and slang
+
+**D:** ⚠️ According to the self-assessment test of lesson 13 (question 4), in which area does terminology play a major role?
+**R:** **"Enabling efficient and effective communication among experts of a discipline"**: "terminology is essential for accurate and successful communication among experts" (transcript [00:09:58]; handout p. 5, «comunicazione efficace», effective communication), and "specialized terminology enables experts to communicate complex concepts quickly and clearly to their peers" ([00:16:25]; p. 8, efficiency). Distractors of the test: terminology is the specialised vocabulary of a field, not everyday general vocabulary; it serves communication in writing as well as in speech, not the teaching of spoken English; it has nothing to do with poetry or pronunciation.
+**Opzione:** enabling efficient and effective communication among experts of a discipline
+**Distrattori:**
+- helping learners to memorise everyday general vocabulary
+- improving the teaching and learning of spoken English
+- providing guidance on how to pronounce new poetic words
+
+**D:** ⚠️ According to the self-assessment test of lesson 13 (question 5), what is true of new terminology in English?
+**R:** **"It is a constant source of enrichment for the lexis of the language"**: "this trend determines great dynamism of English lexis, which is constantly updated and refreshed with new terminology from a very wide range of disciplines and sectors" (transcript [00:26:11]; handout p. 13: English lexis is continuously enriched with new terms). Distractors of the test: new terms arise "especially" in "science, technology and digital culture" ([00:25:09]) and from "a very wide range of disciplines" ([00:26:11]), not **only** in the humanities and social sciences; nothing in the lesson ties new terminology to Oxford and Cambridge, and much of science "is carried out in and through English worldwide" ([00:25:41]); English "paves the way for new terms entering other languages, including through slightly adapted loan words" ([00:25:00]), so "never adapted or translated" is false.
+**Opzione:** is a constant source of enrichment for the lexis of the language
+**Distrattori:**
+- is produced only in the humanities and social sciences, but not in engineering and life sciences
+- is created only in major research centres and laboratories at the Universities of Oxford and Cambridge
+- is never adapted or translated into other languages
