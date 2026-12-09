@@ -4879,3 +4879,309 @@
 - they apply only to formal written language, but not to oral/spoken language
 - they apply only to informal oral/spoken language, but not to written language
 - they are used to study the first sounds articulated by very young babies when they learn to say basic words
+
+## Lezione 17 — Collocation
+
+**D:** ⚠️ What position does collocation occupy within John Sinclair's extended units of meaning, according to lesson 17?
+**R:** "Collocations can be regarded as the **basic foundational level** of the extended units of meaning proposed by the British linguist John Sinclair" (transcript [00:00:25]; handout p. 4). "Collocation is the **key concept** as the **basis of the whole framework** of extended units of meaning" ([00:01:58]; p. 4). "Compared with the other phraseological phenomena that are grouped under extended units of meaning, collocations are the **most concrete and applied** notions" ([00:02:21]; p. 4). ⚠️ The most abstract end of the continuum is semantic prosody (lesson 16).
+**Opzione:** The basic, foundational level: the key concept at the basis of the whole framework and, compared with the other phraseological phenomena, the most concrete and applied notion.
+**Distrattori:**
+- The basic, foundational level: the key concept at the basis of the whole framework and, compared with the other phraseological phenomena, the most abstract and general notion.
+- The dynamic and complex nature of language, particularly English, given its worldwide global diffusion, because they rest on a descriptive and empirically based approach to naturally occurring language behaviour.
+- The set of words that typically and most frequently accompany a particular node word; some node words have very narrow, specific collocational ranges, others very flexible, large, diverse and inclusive ones.
+
+**D:** ⚠️ Which two famous definitions of collocation does lesson 17 quote, with their authors and years?
+**R:** "The first definition was given back in **1957** by **John Rupert Firth**, a very influential post-war British linguist": "You shall know a word **by the company it keeps**" (transcript [00:00:51]–[00:01:02], where the speech recognition has lost *it*; handout p. 4). "The second definition and explanation was given in a book published in **1992** by **Mona Baker**, one of John Sinclair's students who went on to become a very prominent **translation scholar**": collocation is "**the tendency of certain words to co-occur regularly in a given language**" ([00:01:31]–[00:01:46]; p. 4). The handout's bibliography gives the book: *In Other Words: A Coursebook on Translation* (p. 14). ⚠️ Firth 1957, Baker 1992: do not swap the years.
+**Opzione:** John Rupert Firth (1957): You shall know a word by the company it keeps; Mona Baker (1992), a student of Sinclair and later a translation scholar: the tendency of certain words to co-occur regularly in a given language.
+**Distrattori:**
+- John Rupert Firth (1992): You shall know a word by the company it keeps; Mona Baker (1957), a student of Sinclair and later a translation scholar: the tendency of certain words to co-occur regularly in a given language.
+- Strong collocations are the most frequent and typical lexical combinations in a language; weak collocations are unusual, rare, surprising word associations.
+- Unmarked: drink water, bad weather, end of the day; marked: healthy book, sandy smile, raw pen.
+
+**D:** ⚠️ What does Firth's definition, "You shall know a word by the company it keeps", mean, according to lesson 17?
+**R:** "This means that you don't actually know a word in **any language**. It could be your **native language**, Italian for us, or English, or any other language that you're studying, **unless you're familiar with its behavior in a lexical environment**. The type of other words that that word is used with" (transcript [00:01:11]–[00:01:27]). The handout: to really know a word, knowing how to use it correctly and effectively, it is essential to know its lexical behaviour and environment, its "company" (p. 4). ⚠️ It applies to the native language too, not only to a foreign one.
+**Opzione:** That you don't actually know a word in any language, your native one included, unless you're familiar with its behaviour in a lexical environment, the type of other words it is used with.
+**Distrattori:**
+- That in a foreign language, unlike in your native one, you don't actually know a word unless you're familiar with its behaviour in a lexical environment, the type of other words it is used with.
+- Tendencies of phraseological phenomena, not universal laws or obligatory rules; they describe patterns of frequent and typical usage, but also account for exceptions, unusual uses and deviations from the norm.
+- They are so unusual and challenging for understanding that they may become completely incomprehensible, losing all shared meaning between the speakers of a language.
+
+**D:** ⚠️ Why does collocation have a partly subjective nature, and where is this especially true, according to lesson 17?
+**R:** "Collocations **to some extent** have a **subjective nature**. That's because defining and recognizing collocations in real occurrences, which means when they're used in actual written or spoken text, is, to some extent, a **subjective personal individual matter**. And this is **especially true in the second language or L2**, English in our specific case, because appreciating collocations involves a certain **knowledge of the language and sensitivity**, a feeling, especially for the **nuances of vocabulary**" (transcript [00:02:44]–[00:03:07]; handout p. 4, «natura parzialmente soggettiva», a partially subjective nature). ⚠️ Question 3 of the test turns this into its opposite: "prescriptive objectivity".
+**Opzione:** Defining and recognising collocations in real occurrences is to some extent a subjective, personal, individual matter, especially in an L2, because it involves knowledge of the language and sensitivity to the nuances of vocabulary.
+**Distrattori:**
+- Defining and recognising collocations in real occurrences is to some extent a subjective, personal, individual matter, especially in one's L1, because it involves knowledge of the language and sensitivity to the nuances of vocabulary.
+- In corpus linguistics, the specific word, of whatever grammatical class, for which we investigate typical co-occurring words; it is the focus of the lexical and phraseological analysis.
+- They vary from one language to another and only occasionally can be said to coincide: when a combination recurs analogously in two languages, it is mostly an exception.
+
+**D:** ⚠️ Why were collocations investigated in depth within corpus linguistics, according to lesson 17?
+**R:** "This is one of the reasons why collocations started to be investigated in depth within **corpus linguistics**, through the systematic analysis of large representative samples of digital language data. And the reason is that collocational phenomena are **not necessarily open to introspection**, to the **self-reflection** of somebody who knows and speaks the language. And this **includes one's own native dominant language** or language of habitual use, or **L1**" (transcript [00:03:31]–[00:03:56]; handout p. 4–5: not always and necessarily open to introspection). Collocation then helps "to **formalize**, to give a sort of clear structure and understanding to phraseological phenomena which otherwise are quite intuitive" ([00:04:07]); the handout: a conceptual and analytical construct to formalise them, at least to some extent (p. 5). ⚠️ Not even the L1 is a reliable guide.
+**Opzione:** Because collocational phenomena are not necessarily open to introspection, the self-reflection of somebody who knows and speaks the language, and this includes one's own native, dominant language, or L1.
+**Distrattori:**
+- Because collocational phenomena are not necessarily open to introspection in a second language, or L2, while they are always open to it in one's own native, dominant language, or L1.
+- At beginner level they are quite peculiar to the learner's own language background, the L1; at upper-intermediate and advanced level they tend to become gradually similar to those of a competent native speaker.
+- Verb–adverb: speak loudly, run quickly, drive carefully; noun–preposition–noun: cup of tea, piece of news, bar of chocolate, round of applause; noun–verb: the lion roars, the dog barks, the snow falls, the bomb went off.
+
+**D:** ⚠️ Within which paradigm of linguistics does lesson 17 study collocations, and what does that paradigm focus on?
+**R:** "Here we're within an **explicitly descriptive paradigm** of linguistics, **not prescriptive**. This means that we focus **exclusively on naturally occurring language phenomena**, observing them in their **real habitat**, if you like, and we do not want to prescribe or speculate about hypotheses or fictitious, unreal uses of language" (transcript [00:05:00]–[00:05:20]; handout p. 5). The occurrences observed are those "used in actual **written or spoken** text" ([00:02:52]). Lesson 16 defines the two approaches.
+**Opzione:** An explicitly descriptive paradigm, not prescriptive: it focuses exclusively on naturally occurring language phenomena, observed in their real habitat, without prescribing or speculating about fictitious, unreal uses.
+**Distrattori:**
+- An explicitly descriptive paradigm, not prescriptive: it focuses exclusively on naturally occurring written language, leaving spoken language aside, without prescribing or speculating about fictitious, unreal uses.
+- The set of words that typically and most frequently accompany a particular node word; some node words have very narrow, specific collocational ranges, others very flexible, large, diverse and inclusive ones.
+- The basic, foundational level: the key concept at the basis of the whole framework and, compared with the other phraseological phenomena, the most concrete and applied notion.
+
+**D:** ⚠️ What pedagogic applications of collocation does lesson 17 mention?
+**R:** "Collocation also has, crucially, many **pedagogic applications** related to teaching and learning ... Collocations are **at the heart of language learning exercises and testing activities**. For example, **fill-in-the-gap tests** and **cloze tests**, as commonly used in language education, for example, at school" (transcript [00:05:31]–[00:05:49], where the speech recognition writes "closed tests"; handout p. 5). The handout explains them: fill in the gaps, filling in missing words in a text or sentence; cloze test, possibly guided by the missing words to put back. "When students have to fill the gaps ... implicitly they're expected to use their **collocational abilities**" ([00:06:15]).
+**Opzione:** Collocations are at the heart of language learning exercises and testing activities, for example fill-in-the-gap tests and cloze tests, as commonly used in language education, for example at school.
+**Distrattori:**
+- Collocations are at the heart of language learning exercises but not of testing activities, so fill-in-the-gap tests and cloze tests, as commonly used in language education, do not draw on them.
+- To focus on the denotative and primary literal meaning of the verbs and associate them with equally denotative nouns that sound very natural in everyday language: il sole sorge, versare l'acqua, nutrire il bambino.
+- They are so unusual and challenging for understanding that they may become completely incomprehensible, losing all shared meaning between the speakers of a language.
+
+**D:** ⚠️ Which words are missing, in order, from the six fill-in-the-gap examples of lesson 17: Many different ___ are spoken every day in large cosmopolitan cities; Nicole Kidman is my favourite Hollywood ___; My friend Paul ___ in a shop; Kevin doesn't ___ swimming; This restaurant is so much ___ than the one we went to last week; Pizza is by far my cousin's ___ food?
+**R:** **Languages, actress, works, like, better, favourite** (handout p. 5–6). ⚠️ The lecturer reads only the first two ([00:06:39]–[00:07:15]): for the second, "it has to be in the **female form**" (the speech recognition has lost the word *actress*). The handout explains: the first gap requires a **plural** noun, because of *Many different*, for something that can be spoken; the second a **singular** noun in the **feminine** form, because it refers to Nicole Kidman, a woman: agreement in gender and number, which is colligation (p. 6). It adds that in some cases more than one word may fit (p. 6).
+**Opzione:** Languages, actress, works, like, better, favourite.
+**Distrattori:**
+- Languages, actor, works, like, better, favourite.
+- Unmarked: drink water, bad weather, end of the day; marked: healthy book, sandy smile, raw pen.
+- calling and answering
+
+**D:** ⚠️ How are collocation and colligation related, according to lesson 17?
+**R:** "Collocational phenomena are **very closely linked to colligational aspects**. And these two, collocation and colligation, are the **first two levels** of John Sinclair's extended units of meaning, which are **intimately related**" (transcript [00:08:00]–[00:08:14], where the speech recognition writes "collegation"). "While collocation in and of itself is strictly speaking a **purely phraseological and lexical** phenomenon, the **grammatical layer**, so when grammar comes into play, singular, plural, present tense, past tense, future tense, the use of certain types of verbs as opposed to others, these aspects are covered by **colligation**" ([00:08:51]; handout p. 6). ⚠️ The handout illustrates the grammatical layer with the first two fill-in-the-gap examples: a **plural** noun after *Many different* (*languages*), a **singular feminine** noun for Nicole Kidman (*actress*), agreement in number and gender (p. 6); and it warns not to confuse the similar terms collocation and colligation.
+**Opzione:** They are very closely linked, the first two levels of the extended units of meaning: collocation is a purely phraseological and lexical phenomenon, while the grammatical layer (singular, plural, tenses, types of verbs) is covered by colligation.
+**Distrattori:**
+- They are very closely linked, the first two levels of the extended units of meaning: colligation is a purely phraseological and lexical phenomenon, while the grammatical layer (singular, plural, tenses, types of verbs) is covered by collocation.
+- Strong collocations are the most frequent and typical lexical combinations in a language; weak collocations are unusual, rare, surprising word associations.
+- Diachronically, over time; in general everyday language versus language for specialised purposes; across areas of language for specialised purposes, in different fields; in individuals' L2, in relation to their level of knowledge.
+
+**D:** ⚠️ Why are sensitivity to and familiarity with collocations important, according to lesson 17?
+**R:** "Sensitivity to and familiarity with collocations is a **key element of mastering a language**, **both** to be able to **express oneself clearly and confidently** and **also to understand correctly the messages conveyed by others**, whether it's while speaking, as you listen to them, or reading a text that somebody else has written" (transcript [00:08:26]; handout p. 6).
+**Opzione:** They are a key element of mastering a language, both to express oneself clearly and confidently and to understand correctly the messages conveyed by others.
+**Distrattori:**
+- They are a key element of mastering a language, but only to express oneself clearly and confidently, not to understand the messages conveyed by others.
+- Words that typically accompany a particular node word: for hair, among others, blonde, dark, curly, wavy, short, long, beautiful, shiny, and the verb cut.
+- Tendencies of phraseological phenomena, not universal laws or obligatory rules; they describe patterns of frequent and typical usage, but also account for exceptions, unusual uses and deviations from the norm.
+
+**D:** ⚠️ What nature of language do extended units of meaning, and collocation in particular, reflect, and why, according to lesson 17?
+**R:** "Because of the **descriptive rather than prescriptive** and of the **empirically based** approach to observing naturally occurring real language behavior, extended units of meaning and collocation in particular **reflect the dynamic and complex nature of language**, particularly English, **due to its worldwide global diffusion**" (transcript [00:09:27]–[00:09:46]; handout p. 7). ⚠️ The global diffusion is only in the lecture; the handout adds that the approach is empirical "rather than rationalistic". Collocations are "**not stable or fixed**" ([00:15:26]).
+**Opzione:** The dynamic and complex nature of language, particularly English, given its worldwide global diffusion, because they rest on a descriptive and empirically based approach to naturally occurring language behaviour.
+**Distrattori:**
+- The stable and simple nature of language, particularly English, given its worldwide global diffusion, because they rest on a descriptive and empirically based approach to naturally occurring language behaviour.
+- The basic, foundational level: the key concept at the basis of the whole framework and, compared with the other phraseological phenomena, the most concrete and applied notion.
+- In corpus linguistics, the specific word, of whatever grammatical class, for which we investigate typical co-occurring words; it is the focus of the lexical and phraseological analysis.
+
+**D:** ⚠️ Do extended units of meaning, and collocations in particular, describe laws or tendencies, according to lesson 17?
+**R:** "Extended units of meaning describe **tendencies** of phraseological phenomena, but **not universal laws or obligatory rules**, which unfortunately are very, very difficult to find in real language" (transcript [00:09:56]; handout p. 7: tendencies that may also be unstable and vary in the details). "Collocations and the other extended units of meaning capture and describe **patterns, frequent and typical usage**, but this is not to say that they do not **also account for exceptions, unusual uses**, and language behavior that, for whatever reason, **deviates from the expected norm** of a particular language community" ([00:10:15]; p. 7). These concepts "offer a **flexible view of tendencies** in languages" ([00:09:18]).
+**Opzione:** Tendencies of phraseological phenomena, not universal laws or obligatory rules; they describe patterns of frequent and typical usage, but also account for exceptions, unusual uses and deviations from the norm.
+**Distrattori:**
+- Tendencies of phraseological phenomena, not universal laws or obligatory rules; they describe only patterns of frequent and typical usage, and cannot account for exceptions, unusual uses or deviations from the norm.
+- Translating Italian expressions word for word directly into English, which typically results in a lack of fluency, unnatural English, and confusing and obscure language for listeners and readers.
+- Durante la lezione mi è sorto un dubbio; non sappiamo in quali condizioni versa il paziente; suo figlio nutre la speranza, l'ambizione di diventare un cantante.
+
+**D:** ⚠️ Which dichotomies should students move beyond, and which distinction replaces them, according to lesson 17?
+**R:** "We should **move beyond** the sort of very strict **right versus wrong** and **correct versus incorrect** dichotomies", "a strict **school-like attitude**" that "reflects a **prescriptive** rather than descriptive approach" (transcript [00:10:38]–[00:11:18]). "In the understanding of language inspired by corpus linguistics, as pioneered in particular by John Sinclair, among others, the differences are typically between **frequent, typical, standard** phenomena on the one hand, as opposed to **rare, deviant, unusual** phenomena on the other" ([00:11:31]–[00:11:51]; handout p. 7). "We do not go into value judgment of what is good, what is bad, what is right, what is wrong" ([00:12:21]). ⚠️ Only the handout grants the right/wrong categorisations a teaching value up to the intermediate levels, understandable at school, which must give way to more graduated and accurate evaluations at advanced level (p. 7).
+**Opzione:** The strict right versus wrong and correct versus incorrect dichotomies, a prescriptive, school-like attitude; the differences are between frequent, typical, standard phenomena and rare, deviant, unusual ones.
+**Distrattori:**
+- The strict frequent versus rare and typical versus deviant dichotomies, a prescriptive, school-like attitude; the differences are between right, correct phenomena and wrong, incorrect ones.
+- Shake hands (with somebody); translating the single words literally makes the phrase nonsensical, inappropriate to the context and confusing, and loses its social implications of greeting.
+- At beginner level they are quite peculiar to the learner's own language background, the L1; at upper-intermediate and advanced level they tend to become gradually similar to those of a competent native speaker.
+
+**D:** ⚠️ What does it mean that collocations are language-specific, according to lesson 17?
+**R:** "First of all, collocations are **language specific**. This means that they **vary from one language to another** and **only occasionally can be said to coincide**" (transcript [00:13:33]–[00:13:37]). The handout: when a combination of words recurs analogously in two languages to express the same concept, without changes due for example to the cultural substrate or the social norms of the communities, it is **mostly an exception** (p. 8). ⚠️ Question 1 of the test, D, makes collocation "exclusive to English and Italian".
+**Opzione:** They vary from one language to another and only occasionally can be said to coincide: when a combination recurs analogously in two languages, it is mostly an exception.
+**Distrattori:**
+- They mostly coincide from one language to another and only occasionally can be said to vary: when a combination changes between two languages, it is mostly an exception.
+- Words that typically accompany a particular node word: for hair, among others, blonde, dark, curly, wavy, short, long, beautiful, shiny, and the verb cut.
+- Any phenomenon that is unusual, unexpected or deviant from the norm; descriptive linguistics does not call it wrong or incorrect, prescriptive categories that it does not use.
+
+**D:** ⚠️ What is the English collocation for the Italian «dare» or «stringere la mano», and what happens if the single words are translated literally, according to lesson 17?
+**R:** "Think of the collocation in Italian **«dare» or «stringere la mano»**, which refers to when people are introduced to each other or exchange social greeting ... The corresponding collocation in English ... is **to shake hands**" (transcript [00:14:01]–[00:14:21]). "Translating literally these single words here would make the phrase **completely nonsensical, inappropriate to the context and confusing** because the result would be something like **«sbattere e scuotere la mano»**, which **loses all its social implications** of greeting somebody" ([00:14:31]–[00:14:42]). ⚠️ The sources take opposite directions: the lecturer translates *shake hands* literally into Italian; the handout says that the English collocation is not, as one might guess translating the Italian words, ***give/squeeze (the) hand***, but ***shake hands (with somebody)***, and that the problem arises in both directions (p. 8).
+**Opzione:** Shake hands (with somebody); translating the single words literally makes the phrase nonsensical, inappropriate to the context and confusing, and loses its social implications of greeting.
+**Distrattori:**
+- Give or squeeze the hand; translating the single words literally makes the phrase nonsensical, inappropriate to the context and confusing, and loses its social implications of greeting.
+- The strict right versus wrong and correct versus incorrect dichotomies, a prescriptive, school-like attitude; the differences are between frequent, typical, standard phenomena and rare, deviant, unusual ones.
+- the use of affixes of Latin and Greek origin
+
+**D:** ⚠️ Why are collocations semantically arbitrary, according to lesson 17?
+**R:** "Collocations tend to be **semantically arbitrary** phenomena. The **principle of semantic compositionality does not apply** to collocations. This means that **very often** one **cannot guess the correct meaning** of a collocation-based phrase by **simply adding up** the supposed individual components taken separately one at a time" (transcript [00:14:55]–[00:15:06]; handout p. 8). The handout recalls it for *mi è sorto un dubbio* and the other Italian examples (p. 10). Lesson 12 defines the principle, which idioms typically do not follow. "Semantically arbitrary" is a true option of question 3 of the test.
+**Opzione:** The principle of semantic compositionality does not apply to them: very often one cannot guess the correct meaning of a collocation-based phrase by simply adding up its individual components taken separately.
+**Distrattori:**
+- The principle of semantic compositionality applies to them: one can usually guess the correct meaning of a collocation-based phrase by simply adding up its individual components taken separately.
+- They are a key element of mastering a language, both to express oneself clearly and confidently and to understand correctly the messages conveyed by others.
+- Any phenomenon that is unusual, unexpected or deviant from the norm; descriptive linguistics does not call it wrong or incorrect, prescriptive categories that it does not use.
+
+**D:** ⚠️ Along which main dimensions do collocations change within individual languages, in order, according to lesson 17?
+**R:** "Collocations are **not stable or fixed**. In contrast, collocations **change within individual languages** according to some main dimensions as follows" (transcript [00:15:26]–[00:15:32]): **diachronically**, "they evolve, they change over time" ([00:15:45]); "in **general everyday language versus language for specialized purposes**, when it's used in a particular specific domain by experts" ([00:15:54]); "**across areas of language for specialized purposes**, in different disciplines, in different fields" ([00:16:05]); and "the collocations used by **individuals in an L2** ... **in relation to their level of knowledge** of the language in question" ([00:16:19]). Same order in the handout, which says these are **some of the main** dimensions and that there are others (p. 8–9): the list is open. ⚠️ Question 3 of the test, C and D, quotes the first two.
+**Opzione:** Diachronically, over time; in general everyday language versus language for specialised purposes; across areas of language for specialised purposes, in different fields; in individuals' L2, in relation to their level of knowledge.
+**Distrattori:**
+- Diachronically, over time; in general everyday language versus language for specialised purposes; across areas of language for specialised purposes, in different fields; in individuals' L2, regardless of their level of knowledge.
+- To focus on the denotative and primary literal meaning of the verbs and associate them with equally denotative nouns that sound very natural in everyday language: il sole sorge, versare l'acqua, nutrire il bambino.
+- Durante la lezione mi è sorto un dubbio; non sappiamo in quali condizioni versa il paziente; suo figlio nutre la speranza, l'ambizione di diventare un cantante.
+
+**D:** ⚠️ How do the collocations of a learner of English as an L2 change from beginner to advanced level, according to lesson 17?
+**R:** "Of course, when you're a **beginner** or you're just starting out to learn English, the collocations will be quite **peculiar to your own language background, to your own L1**. As you progress and move to **upper-intermediate and advanced** ..., then obviously your phraseological uses of collocations will tend to become **similar gradually over time to that of a competent native speaker**" (transcript [00:16:28]–[00:16:46]; only in the lecture). The handout says only that the collocations of individuals in an L2 vary in relation to their level of knowledge of the language (p. 9).
+**Opzione:** At beginner level they are quite peculiar to the learner's own language background, the L1; at upper-intermediate and advanced level they tend to become gradually similar to those of a competent native speaker.
+**Distrattori:**
+- At beginner level they are already similar to those of a competent native speaker; at upper-intermediate and advanced level they tend to become gradually peculiar to the learner's own language background, the L1.
+- They are very closely linked, the first two levels of the extended units of meaning: collocation is a purely phraseological and lexical phenomenon, while the grammatical layer (singular, plural, tenses, types of verbs) is covered by colligation.
+- That you don't actually know a word in any language, your native one included, unless you're familiar with its behaviour in a lexical environment, the type of other words it is used with.
+
+**D:** ⚠️ What typical mistake do students of English make, and what does it typically result in, according to lesson 17?
+**R:** Collocations "can also be a very useful **comparative and contrastive tool**, because they can be used when learning and studying English in relation to the student's own native or dominant language ..., which is Italian in our case. A **typical mistake** that students can make is to **translate Italian expressions word for word directly into English**. This is not a good idea because usually it doesn't work, it fails" (transcript [00:16:58]–[00:17:28]). "This typically results in **lack of fluency** in English. The English is **not natural**. There's something that doesn't sound right, stylistically at least. And such approach can also result in **confusing and obscure language use** for the people who are trying to listen to you or reading what you write" ([00:17:46]–[00:17:56]; handout p. 9, which adds that collocations bring out lexical, phraseological and semantic similarities and differences between languages).
+**Opzione:** Translating Italian expressions word for word directly into English, which typically results in a lack of fluency, unnatural English, and confusing and obscure language for listeners and readers.
+**Distrattori:**
+- Translating Italian expressions as whole phrases rather than word for word, which typically results in a lack of fluency, unnatural English, and confusing and obscure language for listeners and readers.
+- Collocations are at the heart of language learning exercises and testing activities, for example fill-in-the-gap tests and cloze tests, as commonly used in language education, for example at school.
+- John Rupert Firth (1957): You shall know a word by the company it keeps; Mona Baker (1992), a student of Sinclair and later a translation scholar: the tendency of certain words to co-occur regularly in a given language.
+
+**D:** ⚠️ Why does word-for-word translation fail, according to lesson 17?
+**R:** "Because the **basic units of meaning in real language are collocations**, sequences of adjacent words and **not individual words taken in isolation**. And therefore the **semantic structure of collocations often changes between languages**" (transcript [00:18:06]–[00:18:17]). Some peculiarities "are specific to each language and **cannot be transposed**, cannot be mapped from one language to another" ([00:18:24]). ⚠️ The handout: the minimal fundamental units of meaning are collocations, "and not (**necessarily**) the single words" (p. 9).
+**Opzione:** Because the basic units of meaning in real language are collocations, sequences of adjacent words, not individual words taken in isolation, so the semantic structure of collocations often changes between languages.
+**Distrattori:**
+- Because the basic units of meaning in real language are individual words taken in isolation, not collocations, so the semantic structure of single words often changes between languages.
+- Because collocational phenomena are not necessarily open to introspection, the self-reflection of somebody who knows and speaks the language, and this includes one's own native, dominant language, or L1.
+- They are very closely linked, the first two levels of the extended units of meaning: collocation is a purely phraseological and lexical phenomenon, while the grammatical layer (singular, plural, tenses, types of verbs) is covered by colligation.
+
+**D:** ⚠️ What is the instinctive approach of most people when asked for examples of the Italian verbs sorgere, versare and nutrire, according to lesson 17?
+**R:** "The instinctive approach for most people is to focus on the **denotative and primary literal meaning** of these verbs and to associate them with **equally denotative nouns** that sound very natural in everyday language. So, *il sole sorge*. *Versare l'acqua*, *nutrire il bambino*" (transcript [00:22:01]–[00:22:23]; handout p. 10). The primary meanings: *sorgere*, the movement of a star or planet rising and appearing on the horizon; *versare*, pouring, transferring liquid from one container to another or somewhere else; *nutrire*, feeding somebody or something, preparing and giving food ([00:20:11]–[00:21:34]; p. 9–10). They are the node words of the exercise ([00:26:16]).
+**Opzione:** To focus on the denotative and primary literal meaning of the verbs and associate them with equally denotative nouns that sound very natural in everyday language: il sole sorge, versare l'acqua, nutrire il bambino.
+**Distrattori:**
+- To focus on the figurative and connotative meaning of the verbs and associate them with equally figurative nouns that sound very natural in everyday language: mi è sorto un dubbio, versa in condizioni, nutre la speranza.
+- The strict right versus wrong and correct versus incorrect dichotomies, a prescriptive, school-like attitude; the differences are between frequent, typical, standard phenomena and rare, deviant, unusual ones.
+- An explicitly descriptive paradigm, not prescriptive: it focuses exclusively on naturally occurring language phenomena, observed in their real habitat, without prescribing or speculating about fictitious, unreal uses.
+
+**D:** ⚠️ Which Italian combinations with sorgere, versare and nutrire sound natural even though the verbs do not keep their primary meaning, according to lesson 17?
+**R:** "The following **noun-verb combinations**, which are collocational phenomena, **also sound very natural** in Italian": *Durante la lezione mi è sorto un dubbio*; *Non sappiamo in quali condizioni versa il paziente*; *Suo figlio nutre la speranza, nutre l'ambizione di diventare un cantante* (transcript [00:22:38]–[00:23:01]; handout p. 10). The three verbs "**do not have anything to do with the meanings**" discussed before, "due to the phraseological nature of this combinatorial phenomenon" ([00:23:07]–[00:23:27]). ⚠️ *Mi è tramontato un dubbio* is the combination that "just doesn't make sense" ([00:24:22]).
+**Opzione:** Durante la lezione mi è sorto un dubbio; non sappiamo in quali condizioni versa il paziente; suo figlio nutre la speranza, l'ambizione di diventare un cantante.
+**Distrattori:**
+- Durante la lezione mi è sorto un dubbio; non sappiamo in quali condizioni versa il paziente; dopo la spiegazione mi è tramontato un dubbio.
+- Verb–adverb: speak loudly, run quickly, drive carefully; noun–preposition–noun: cup of tea, piece of news, bar of chocolate, round of applause; noun–verb: the lion roars, the dog barks, the snow falls, the bomb went off.
+- Languages, actress, works, like, better, favourite.
+
+**D:** ⚠️ Can one say «un dubbio tramonta» in Italian, according to lesson 17?
+**R:** "While in Italian one can say **«un dubbio sorge»**, to mean that it surfaces, it comes to light, it materializes, as the sun does at sunrise, one **cannot really say «un dubbio tramonta»**", even though *tramontare* "is the opposite of *sorgere*" and applies to the sun (transcript [00:23:53]–[00:24:17]). "So in reality, **nothing prevents you** from using these lexical combinations, but then **you may not be understood**. You're forcing, you're bending the conventions, the norms" ([00:24:34]–[00:24:41]). ⚠️ The handout: nothing and nobody prevents Italian speakers from using it, **nobody has the authority** to do so, but the cost is a serious risk of misunderstanding (p. 10–11).
+**Opzione:** Not really: tramontare is the opposite of sorgere and applies to the sun, but not to a doubt; nothing prevents speakers from using it, but they may not be understood.
+**Distrattori:**
+- Not really: tramontare is the opposite of sorgere and applies to the sun, but not to a doubt; the rules of Italian forbid speakers from using it, because it is incorrect.
+- Defining and recognising collocations in real occurrences is to some extent a subjective, personal, individual matter, especially in an L2, because it involves knowledge of the language and sensitivity to the nuances of vocabulary.
+- it is vital to support communication among experts internationally
+
+**D:** ⚠️ Into which grammatical categories does lesson 17 first break down its examples of English collocations, with which examples?
+**R:** "Here on this slide, moving on now to English, I have some examples of typical collocations in English. I've also broken them down into the **grammatical categories** of the constituent words. So you have **verb-noun, adjective-noun, adverb-adjective and noun-noun**" (transcript [00:24:52]–[00:25:06]). The lecturer reads only the first two lines: *make a decision, take a shower, do the homework, give a speech*; *heavy rain, excruciating pain, strong coffee* ([00:25:17]–[00:25:22]). The other two are in the handout: *completely satisfied, desperately jealous, painfully aware*; *coffee shop, weather forecast, traffic jam* (p. 11). ⚠️ The handout calls them only an arbitrary selection for illustrative purposes: there are other cases.
+**Opzione:** Verb–noun: make a decision, take a shower, do the homework, give a speech; adjective–noun: heavy rain, excruciating pain, strong coffee; adverb–adjective: completely satisfied, desperately jealous, painfully aware; noun–noun: coffee shop, weather forecast, traffic jam.
+**Distrattori:**
+- Verb–noun: make a decision, take a shower, do the homework, give a speech; adjective–noun: completely satisfied, desperately jealous, painfully aware; adverb–adjective: heavy rain, excruciating pain, strong coffee; noun–noun: coffee shop, weather forecast, traffic jam.
+- Diachronically, over time; in general everyday language versus language for specialised purposes; across areas of language for specialised purposes, in different fields; in individuals' L2, in relation to their level of knowledge.
+- John Rupert Firth (1957): You shall know a word by the company it keeps; Mona Baker (1992), a student of Sinclair and later a translation scholar: the tendency of certain words to co-occur regularly in a given language.
+
+**D:** ⚠️ What is the node word, or target word, according to lesson 17?
+**R:** "In **corpus linguistics**, the **node word or target word** is the specific word **of whatever grammatical class**. It can be a noun, an adjective, an adverb, a verb, whatever, for which we **investigate typical co-occurring words**, as in the examples that we did earlier with the Italian verbs *sorgere, versare, nutrire*. These were our node words or target words" (transcript [00:26:05]–[00:26:25]; handout p. 12). "The node word is the **focus of the lexical and phraseological analysis**, providing the basis for identifying relationships with other connected, combined surrounding words" ([00:26:29]–[00:26:37]). ⚠️ *Node word* is one of the three true options of question 4 of the test.
+**Opzione:** In corpus linguistics, the specific word, of whatever grammatical class, for which we investigate typical co-occurring words; it is the focus of the lexical and phraseological analysis.
+**Distrattori:**
+- In corpus linguistics, the specific word, always a noun, for which we investigate typical co-occurring words; it is the focus of the lexical and phraseological analysis.
+- The dynamic and complex nature of language, particularly English, given its worldwide global diffusion, because they rest on a descriptive and empirically based approach to naturally occurring language behaviour.
+- Defining and recognising collocations in real occurrences is to some extent a subjective, personal, individual matter, especially in an L2, because it involves knowledge of the language and sensitivity to the nuances of vocabulary.
+
+**D:** ⚠️ What are collocates, and which collocates of the node word hair does lesson 17 give?
+**R:** "**Collocates** are words that **typically accompany another particular node word**" (transcript [00:27:38]; handout p. 12: the words that most often accompany it). For the node word *hair*, "typically co-occurring words, adjectives, are **among others** *blonde, dark, curly, wavy, short, long, beautiful, shiny, cut*. The latter is a **verb**, of course" ([00:27:06]–[00:27:18]); "*dark, curly, shiny* and all the others are some of the **most frequent collocates** of the node word *hair* in English" ([00:27:46]). ⚠️ The lecturer adds *dirty* ([00:27:22]), which the handout does not have (p. 12). The list is open.
+**Opzione:** Words that typically accompany a particular node word: for hair, among others, blonde, dark, curly, wavy, short, long, beautiful, shiny, and the verb cut.
+**Distrattori:**
+- Words that rarely accompany a particular node word: for hair, among others, blonde, dark, curly, wavy, short, long, beautiful, shiny, and the verb cut.
+- Collocations are at the heart of language learning exercises and testing activities, for example fill-in-the-gap tests and cloze tests, as commonly used in language education, for example at school.
+- They vary from one language to another and only occasionally can be said to coincide: when a combination recurs analogously in two languages, it is mostly an exception.
+
+**D:** ⚠️ What is the collocational range, according to lesson 17?
+**R:** "The **collocational range** is the **set of words** that typically and most frequently accompany a particular node word. What is interesting here is that **some** node words have **very narrow, specific** collocational ranges, while **others** have **very flexible, large, diverse and inclusive** collocational ranges" (transcript [00:27:57]–[00:28:06]; handout p. 12: very narrow and specific, or very flexible, broad and varied). ⚠️ A collocate is **one** of the words; the range is **the set** of them. *Collocational range* is one of the three true options of question 4 of the test.
+**Opzione:** The set of words that typically and most frequently accompany a particular node word; some node words have very narrow, specific collocational ranges, others very flexible, large, diverse and inclusive ones.
+**Distrattori:**
+- The set of words that typically and most frequently accompany a particular node word; all node words have similarly narrow, specific collocational ranges, with little difference between them.
+- Translating Italian expressions word for word directly into English, which typically results in a lack of fluency, unnatural English, and confusing and obscure language for listeners and readers.
+- They are a key element of mastering a language, both to express oneself clearly and confidently and to understand correctly the messages conveyed by others.
+
+**D:** ⚠️ What are strong and weak collocations, according to lesson 17?
+**R:** "**Strong collocations** are the **most frequent and typical** lexical combinations in a language. In contrast, **weak collocations** are **unusual, rare, surprising** word associations and words are said to **collocate strongly or weakly**, respectively" (transcript [00:28:19]–[00:28:26]; handout p. 12). ⚠️ Do not confuse the pair with markedness, which the lecturer describes with similar adjectives: unmarked collocations are standard, typical, frequent, customary; marked ones unpredictable, unexpected, rare ([00:30:08]–[00:30:21]).
+**Opzione:** Strong collocations are the most frequent and typical lexical combinations in a language; weak collocations are unusual, rare, surprising word associations.
+**Distrattori:**
+- Strong collocations are unusual, rare, surprising word associations; weak collocations are the most frequent and typical lexical combinations in a language.
+- That you don't actually know a word in any language, your native one included, unless you're familiar with its behaviour in a lexical environment, the type of other words it is used with.
+- Not really: tramontare is the opposite of sorgere and applies to the sun, but not to a doubt; nothing prevents speakers from using it, but they may not be understood.
+
+**D:** ⚠️ Are collocations restricted to pairs of words, according to lesson 17?
+**R:** "Collocational patterns are **very, very productive** ... collocations also exist in **much longer phrases**. So collocations are **not restricted to just sequences of two words**, pairs of words. They can also involve **three, four, five, potentially many more words**" (transcript [00:28:37]–[00:28:56]; handout p. 12). "You can also refer to longer phrases as collocations, potentially sometimes much, much longer sequences" ([00:29:28]).
+**Opzione:** No: collocational patterns are very productive, and collocations can also involve three, four, five, potentially many more words.
+**Distrattori:**
+- Yes: collocational patterns are very productive, but collocations are restricted to sequences of two consecutive words, pairs of words.
+- An explicitly descriptive paradigm, not prescriptive: it focuses exclusively on naturally occurring language phenomena, observed in their real habitat, without prescribing or speculating about fictitious, unreal uses.
+- The principle of semantic compositionality does not apply to them: very often one cannot guess the correct meaning of a collocation-based phrase by simply adding up its individual components taken separately.
+
+**D:** ⚠️ Which further grammatical categories of collocations does lesson 17 add, with which examples?
+**R:** Collocations also exist between words that belong to **other grammatical categories**, such as (handout p. 12–13): **verb–adverb**, *speak loudly, run quickly, drive carefully*; **noun–preposition–noun**, *cup of tea, piece of news, bar of chocolate, round of applause*; **noun–verb**, *the lion roars, the dog barks, the snow falls, the bomb went off*. ⚠️ The lecturer reads only the last two lines ("cup of tea, piece of news, bar of chocolate, round of applause, the lion roars, the dog barks, the snow falls, the bomb went off", transcript [00:29:01]); verb–adverb is only in the handout.
+**Opzione:** Verb–adverb: speak loudly, run quickly, drive carefully; noun–preposition–noun: cup of tea, piece of news, bar of chocolate, round of applause; noun–verb: the lion roars, the dog barks, the snow falls, the bomb went off.
+**Distrattori:**
+- Verb–adverb: cup of tea, piece of news, bar of chocolate, round of applause; noun–preposition–noun: speak loudly, run quickly, drive carefully; noun–verb: the lion roars, the dog barks, the snow falls, the bomb went off.
+- Shake hands (with somebody); translating the single words literally makes the phrase nonsensical, inappropriate to the context and confusing, and loses its social implications of greeting.
+- The principle of semantic compositionality does not apply to them: very often one cannot guess the correct meaning of a collocation-based phrase by simply adding up its individual components taken separately.
+
+**D:** ⚠️ What is a marked phenomenon in linguistics, according to lesson 17?
+**R:** "In linguistics, **any phenomenon that is unusual, unexpected or deviant from the norm** is referred to as **marked**. This means that it represents an unusual occurrence" (transcript [00:29:42]–[00:29:53]; handout p. 13, at any level, from pronunciation to syntax to pragmatics). ⚠️ The handout stresses that descriptive linguistics **does not use** polarised prescriptive categories such as "wrong" and "incorrect", which are not seen as useful to discuss linguistic phenomena technically (p. 13). Question 5 of the test, C and D, builds two distractors on them.
+**Opzione:** Any phenomenon that is unusual, unexpected or deviant from the norm; descriptive linguistics does not call it wrong or incorrect, prescriptive categories that it does not use.
+**Distrattori:**
+- Any phenomenon that is wrong or incorrect according to the norm; descriptive linguistics uses these categories to discuss linguistic phenomena technically.
+- Because the basic units of meaning in real language are collocations, sequences of adjacent words, not individual words taken in isolation, so the semantic structure of collocations often changes between languages.
+- the ongoing process of scientific discovery and progress
+
+**D:** ⚠️ Which of the examples of lesson 17 are unmarked collocations, and which are marked?
+**R:** "**Standard, typical, frequent, customary** collocations in English, like ***to drink water, bad weather, end of the day***, are **unmarked** because they are typical, they are standard. In contrast, **unpredictable, unexpected, rare** combinations of words are **marked** collocations. So if I use the combinations ***healthy book, sandy smile, raw pen***, ... very few people, if anybody, would really understand what I mean" (transcript [00:30:08]–[00:30:36]; handout p. 13, which says «canoniche», canonical, for customary). ⚠️ Question 5 of the test: unmarked is "frequent, typical, expected".
+**Opzione:** Unmarked: drink water, bad weather, end of the day; marked: healthy book, sandy smile, raw pen.
+**Distrattori:**
+- Unmarked: healthy book, sandy smile, raw pen; marked: drink water, bad weather, end of the day.
+- Languages, actress, works, like, better, favourite.
+- innovation and standardisation
+
+**D:** ⚠️ What can happen to highly marked collocations, according to lesson 17?
+**R:** "When we define collocations as **highly marked**, they are so unusual and challenging for understanding that they **may become completely incomprehensible**, which means they would **lose all meaning, all shared meaning** between speakers of a particular language" (transcript [00:30:52]; handout p. 13: no longer recognised by other speakers, or readers, of the community as lexical sequences with a shared semantic content). The same risk applies to *un dubbio tramonta*: nothing prevents its use, but one may not be understood ([00:24:34]).
+**Opzione:** They are so unusual and challenging for understanding that they may become completely incomprehensible, losing all shared meaning between the speakers of a language.
+**Distrattori:**
+- They are so unusual and striking that they become more expressive, and they are immediately understood by all the speakers of a language.
+- Because collocational phenomena are not necessarily open to introspection, the self-reflection of somebody who knows and speaks the language, and this includes one's own native, dominant language, or L1.
+- Because the basic units of meaning in real language are collocations, sequences of adjacent words, not individual words taken in isolation, so the semantic structure of collocations often changes between languages.
+
+**D:** ⚠️ According to the self-assessment test of lesson 17 (question 1), which is an acceptable definition of collocation?
+**R:** **"The tendency of certain words to be used together regularly in a particular language"**: it paraphrases Mona Baker's definition (1992), "the tendency of certain words to co-occur regularly in a given language" (transcript [00:01:46]; handout p. 4). ⚠️ Distractor D contradicts the fact that collocations are **language-specific** ([00:13:33]; p. 8): they are not exclusive to English and Italian, and they concern combinations of words, not pronunciation. A, words becoming obsolete, recalls the end of the life cycle of terms (lesson 14); B, the alphabetical position of loan-words, has nothing to do with words occurring together.
+**Opzione:** the tendency of certain words to be used together regularly in a particular language
+**Distrattori:**
+- the tendency of certain long words to become obsolete very quickly
+- the alphabetical position of loan-words in a dictionary of English
+- the phenomenon that is exclusive to English and Italian whereby some rare words are very difficult to pronounce
+
+**D:** ⚠️ According to the self-assessment test of lesson 17 (question 2), what does the concept of collocation provide?
+**R:** **"The basis to analyse and describe lexical combinations in relation to their meanings"**: "collocation lays the foundation to analyze the relationships between word combinations and the associated meanings" (transcript [00:02:32]; handout p. 4). The handout adds that collocation provides a conceptual and analytical construct to formalise, at least to some extent, the understanding of phraseological phenomena (p. 5). Distractors of the test: pronunciation (A) and spelling (C) concern single words, not combinations; inclusion in dictionaries (D) completes lexicalisation (lesson 11).
+**Opzione:** the basis to analyse and describe lexical combinations in relation to their meanings
+**Distrattori:**
+- the key to guessing the correct pronunciation of new English words
+- guidance on the correct spelling of very long and complex words
+- the basic criterion to include new words of English into dictionaries
+
+**D:** ⚠️ According to the self-assessment test of lesson 17 (question 3), which is **not** a typical feature of collocations?
+**R:** **"Prescriptive objectivity"**: the question asks for what is **not** a feature. Collocations "to some extent have a **subjective** nature" (transcript [00:02:44]; handout p. 4), and the lesson works "within an explicitly **descriptive** paradigm of linguistics, not prescriptive" ([00:05:00]; p. 5, 7): the option is wrong on both words. The three wrong options are true features: collocations are **semantically arbitrary** ([00:14:55]; p. 8) and **dynamic**, changing **over time** and **between general and specialised language** ([00:15:45]–[00:15:54]; p. 8).
+**Opzione:** prescriptive objectivity
+**Distrattori:**
+- semantically arbitrary
+- variation between general common language and specialised language uses
+- evolution over time
+
+**D:** ⚠️ According to the self-assessment test of lesson 17 (question 4), which is **not** a concept or feature related to collocations?
+**R:** **"Syntactic relativity"**: the question asks for what is **not** related. The terms of the last section are "**node word, collocate, markedness, and collocational range**" (transcript [00:25:53]–[00:26:00]; handout p. 12–13): markedness, collocational range and node word are three of them. Syntactic relativity does not appear in the materials.
+**Opzione:** syntactic relativity
+**Distrattori:**
+- markedness
+- collocational range
+- node word
+
+**D:** ⚠️ According to the self-assessment test of lesson 17 (question 5), what is an unmarked (i.e. not marked) collocation?
+**R:** **"Frequent, typical, expected"**: "phenomena that are typical, frequent, standard are described as unmarked", and "standard, typical, frequent, customary collocations in English, like to drink water, bad weather, end of the day, are unmarked" (transcript [00:29:58]–[00:30:08]; handout p. 13). ⚠️ B, "surprising, unusual, interesting", is the trap: it describes **marked** collocations, "unpredictable, unexpected, rare combinations" such as *healthy book, sandy smile, raw pen* ([00:30:21]–[00:30:28]). C and D use "wrong" and "incorrect", categories that descriptive linguistics does not use (p. 13; [00:12:21]).
+**Opzione:** frequent, typical, expected
+**Distrattori:**
+- surprising, unusual, interesting
+- difficult, impossible, wrong
+- elegant, meaningless, incorrect
