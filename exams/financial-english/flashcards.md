@@ -5507,3 +5507,293 @@
 - repetitions of prepositions within complex sentences
 - rhetorical effects that are used in spoken language
 - the importance of punctuation to clearly separate sentences in writing
+
+## Lezione 19 — Semantic preference
+
+**D:** ⚠️ Who defined semantic preference, in which year, and how, according to lesson 19?
+**R:** "As defined by the linguist **Michael Stubbs** in **2001**, semantic preference is **the relation between a lemma and a set of semantically related words**. These semantically related words **belong to a semantic field**" (transcript [00:00:24]–[00:00:36]; handout p. 4, which gives the page: Stubbs 2001: 65). The handout explains *semantically related*: words that share part of their meaning, being logically and/or conceptually related to each other (p. 4). ⚠️ The framework of extended units of meaning is John Sinclair's ([00:01:03]); Stubbs (2001) is also the author of the definition of colligation quoted in lesson 18. Questions 1 and 3 of the test ask for this definition in other words.
+**Opzione:** Michael Stubbs, in 2001: the relation between a lemma and a set of semantically related words, which belong to a semantic field.
+**Distrattori:**
+- John Sinclair, in 2001: the relation between a lemma and a set of semantically related words, which belong to a semantic field.
+- the tendency of certain words to be used together regularly in a particular language
+- Something that looks like the equivalent of something else in a particular language, whether a single word or a phrase; for commit, the Italian verb commettere.
+
+**D:** ⚠️ What does semantic preference foreground more than collocation and colligation, and how does it build on them, according to lesson 19?
+**R:** "In a sense, **more than collocation and colligation**, semantic preference **foregrounds the semantic dimension** of phraseological combinations" (transcript [00:00:39]; handout p. 4: the semantic dimension, that is related to meaning). "Semantic preference **builds on the basic notions of collocation and colligation** to introduce **wider networks of connections among sets of related words**, within the overall framework of extended units of meaning as proposed by **John Sinclair**" ([00:01:03]; p. 4). ⚠️ The grammatical dimension is the concern of colligation (lesson 18).
+**Opzione:** The semantic dimension of phraseological combinations; it builds on the basic notions of collocation and colligation to introduce wider networks of connections among sets of related words.
+**Distrattori:**
+- The grammatical dimension of phraseological combinations; it builds on the basic notions of collocation and colligation to introduce wider networks of connections among sets of related words.
+- Errore, reato, crimine, omicidio, suicidio, peccato, svista, infrazione, and fallo in sports, among others.
+- His apologies felt empty because he didn't seem sincere; He was tired of living an empty existence all by himself; After the passing of his partner, days felt empty to him: they can be translated rather directly into Italian.
+
+**D:** ⚠️ How does semantic preference compare with collocation and colligation in terms of abstraction, and why, according to lesson 19?
+**R:** "Compared with collocation and colligation, semantic preference is **more abstract, less concrete**, because we are at the **third level** of extended units of meaning" (transcript [00:02:08]). The handout says only that it is more abstract, less concrete (p. 4): the **third level** is only in the lecture. ⚠️ On the continuum of lesson 16, collocation, the first level, is the most concrete, and semantic prosody, the fourth, is the most abstract.
+**Opzione:** It is more abstract, less concrete, because it is at the third level of the extended units of meaning.
+**Distrattori:**
+- It is more abstract, less concrete, because it is at the fourth and last level of the extended units of meaning.
+- syntactic relativity
+- Errore, reato, crimine, omicidio, suicidio, peccato, svista, infrazione, and fallo in sports, among others.
+
+**D:** ⚠️ What are semantic fields, and how are their words organised, according to lesson 19?
+**R:** "Semantic preference is very important for the **connection between vocabulary and semantic fields**" (transcript [00:02:20]; handout p. 4). "Each language has **countless** semantic fields, which are **groupings of semantically and or conceptually related words**, arranged under **hypernyms**, which are the **umbrella, superordinate words** that subsume, that include, if you like, the others within a semantic field. The **subordinate** words under the general umbrella word are called **hyponyms**. They are **more specific and detailed**" ([00:02:28]–[00:02:58]; p. 4). ⚠️ At [00:02:28] the transcript says "arranged under **hyponyms**, which are the umbrella, superordinate words": it must be read as **hypernyms**, as the handout says (*iperonimi*, p. 4) and as lesson 11 defines them. "There is **no single definition** or description of semantic fields which are **fairly flexible** concepts" ([00:03:02]; p. 4: a very flexible concept, which can be applied with great elasticity).
+**Opzione:** Countless groupings of semantically and/or conceptually related words, arranged under hypernyms, the umbrella, superordinate words that include the others; the subordinate words, more specific and detailed, are hyponyms.
+**Distrattori:**
+- Countless groupings of semantically and/or conceptually related words, arranged under hyponyms, the umbrella, superordinate words that include the others; the subordinate words, more specific and detailed, are hypernyms.
+- Deep frequently expresses physical depth, of a sea, an ocean, a river; profound is often associated with intellectual or emotional depth, in a more figurative sense; profondo can indicate both physical and psychological depth.
+- Giornata piena (very busy) and vita piena (very active) are probably understood by everybody; promessa piena and sguardo pieno would sound rather strange: marked collocations, whose meaning can only be guessed with some uncertainty and approximation.
+
+**D:** ⚠️ Are semantic fields identical across languages, according to lesson 19?
+**R:** "Crucially, for the purpose of discussing semantic preference, semantic fields can be **fairly similar across languages** or **diverge to some extent**, also due to the **cultural dimension** of certain words and concepts" (transcript [00:03:09]; handout p. 4, which adds: in structure and contents, for example in English and Italian). ⚠️ Similar **or** divergent: neither identical nor always different.
+**Opzione:** No: they can be fairly similar across languages or diverge to some extent, also due to the cultural dimension of certain words and concepts.
+**Distrattori:**
+- Yes: they are identical across languages, since the cultural dimension of certain words and concepts does not affect them.
+- No: collocational patterns are very productive, and collocations can also involve three, four, five, potentially many more words.
+- Commit resources to a project: allocate, spend, devote resources to it; have committed significant efforts: have seriously tried, endeavoured to do something.
+
+**D:** ⚠️ What does semantic preference add to the analysis of collocations and colligations, and what is its key concept, according to lesson 19?
+**R:** "So far, considering extended units of meaning and collocations and colligations in particular, we have analyzed the lexical, phraseological, grammatical and semantic relations between **chains of multiple words**, but without yet considering **larger networks**" (transcript [00:03:29]). "Semantic preference does exactly this. It **widens the scope** of these lexical chains and semantic associations by considering the **larger classes and families** to which semantically related words belong" ([00:03:56]–[00:04:00]; handout p. 5). "The **key concept** here is that we analyze **one node lemma** in relation to **a set of other words that are usually combined with it** and they **belong to the same semantic field**. This is crucial to the understanding of semantic preference" ([00:04:13]–[00:04:27]; p. 5: this is the fundamental point). Question 2 of the test: semantic field is the key concept.
+**Opzione:** It widens the scope of lexical chains to the larger classes and families of related words: one node lemma is analysed in relation to a set of other words usually combined with it, which belong to the same semantic field.
+**Distrattori:**
+- It widens the scope of lexical chains to the larger classes and families of related words: one node lemma is analysed in relation to a set of other words usually combined with it, which belong to different, unrelated semantic fields.
+- Very similar: both tend to be used with direct objects indicating illegal actions and crimes; but in Italian semantic preference seems more flexible and loose, extending to religion and sports, while in English these cases exist but seem residual.
+- With nouns indicating containers or physical spaces, such as glass, bottle, fridge, tank, room, cinema, car, as with vuoto in Italian; any of these words can also be used with the antonym, full, and the same applies to pieno.
+
+**D:** ⚠️ What does semantic preference add to the knowledge of English vocabulary, and how should vocabulary items be learned, according to lesson 19?
+**R:** "By emphasizing the importance of wider phraseological and semantic connections, semantic preference **adds a broader dimension to the knowledge of vocabulary of English**" (transcript [00:04:31]; handout p. 5, which adds: and to its conscious and effective use). "Evidence suggests that vocabulary items **cannot be learned in isolation**, which **makes their acquisition slower**, but should be understood and memorized **within larger natural associations of words**" ([00:05:05]; p. 5: lexical items, especially of the L2, cannot be learned effectively in isolation, taken on their own; on the contrary, this slows down their acquisition). ⚠️ Learning words in isolation makes acquisition **slower**, not faster. Questions 1 (A) and 4 (A) of the test turn semantic preference into individual words.
+**Opzione:** It adds a broader dimension to it: vocabulary items cannot be learned in isolation, which would make their acquisition slower, but should be understood and memorised within larger natural associations of words.
+**Distrattori:**
+- It adds a broader dimension to it: vocabulary items should first be learned in isolation, which makes their acquisition faster, and only later memorised within larger natural associations of words.
+- Deep frequently expresses physical depth, of a sea, an ocean, a river; profound is often associated with intellectual or emotional depth, in a more figurative sense; profondo can indicate both physical and psychological depth.
+- His apologies felt empty because he didn't seem sincere; He was tired of living an empty existence all by himself; After the passing of his partner, days felt empty to him: they can be translated rather directly into Italian.
+
+**D:** ⚠️ What does semantic preference illustrate, which gives it a comparative and contrastive value, according to lesson 19?
+**R:** "Semantic preference also has a very important **comparative and contrastive value**. Because semantic preference illustrates the fact that, **despite superficial similarities across languages**, the **inner workings, the foundational mechanisms of languages**, and **vocabulary in particular**, can be **quite specific and different**" (transcript [00:05:21]–[00:05:47]; handout p. 5). It is the approach to adopt in learning English, "also in comparison with how vocabulary and phraseology work in Italian, adopting a **comparative and contrastive approach**" ([00:04:45]; p. 5).
+**Opzione:** That, despite superficial similarities across languages, the inner workings, the foundational mechanisms of languages, and vocabulary in particular, can be quite specific and different.
+**Distrattori:**
+- That, despite superficial differences across languages, the inner workings, the foundational mechanisms of languages, and vocabulary in particular, are essentially the same.
+- Murder, crime, suicide, felony, offence, robbery, atrocity, violation, among others: frequent, unmarked collocates that all belong to one single semantic field, that of crimes, of illegal activities, broadly defined.
+- For instance lack of sincerity, of intensity, or purpose, or a distant, detached attitude, as in the phrases empty look, empty promise, empty life.
+
+**D:** ⚠️ What should learners be aware of when comparing their L1 with English, and which mistakes should they avoid, according to lesson 19?
+**R:** "Students and learners should always be aware of the **similarities and differences** between their own native language or language of habitual use and the language that they are studying" (transcript [00:05:54], where the speech recognition writes "or habitual use"; handout p. 5: the L1, Italian, and the L2, English). "While it is wise and correct to **exploit the similarities** for efficient, effective learning, phraseology is a particularly important area in which one should be aware **also of the differences** and language-specific features to improve knowledge of the language **towards advanced levels**" ([00:06:11]; p. 5). "You should be aware of what is similar ... because that makes your learning process **faster, more efficient**. But **especially, particularly**, you should know **where English is different** ... to avoid the typical natural **mistakes of interference** when you sort of **carry across in English too many patterns, too many phenomena from Italian** that however work differently in English" ([00:06:33]–[00:06:54]). ⚠️ Interference is **only in the lecture**: "quite common" with vocabulary, technical specialised terminology and the way words are combined ([00:07:08]).
+**Opzione:** Of both similarities and differences: exploiting the similarities makes learning faster, but especially they should know where English is different, to avoid the typical mistakes of interference, carrying across into English patterns from Italian that work differently.
+**Distrattori:**
+- Of both similarities and differences: exploiting the similarities makes learning faster, but especially they should know where English is different, to avoid the typical mistakes of interference, carrying across into Italian patterns from English that work differently.
+- In a collocational and colligational perspective, the construction changes, modifying the implied meaning: there is an expectation to show loyalty and conviction.
+- The base form of a word: the dictionary entry or headword that you would look up in a dictionary for a word in an inflected form or a conjugated verb.
+
+**D:** ⚠️ What is cross-linguistic equivalence, and what is it typically a function of, according to lesson 19?
+**R:** "Semantic preference has been explored extensively in both **monolingual and bilingual or multilingual** contexts, paying attention to its comparative and contrastive value" (transcript [00:07:22]; handout p. 5). "Semantic preference is a **crucial concept** when it comes to investigating **cross-linguistic equivalence**, which refers to **the way in which similar or more or less different meanings are organized and expressed in various languages**. As a result of this, cross-linguistic equivalence is typically a **function of corresponding phraseological patterns of combined words across languages rather than single words, taken individually**, that are supposed to be equivalent but very often they are not, given the larger phraseological units in which they occur" ([00:07:34]–[00:07:50]; p. 6). Question 5 of the test, B, is a true statement: semantic preference has cross-linguistic value.
+**Opzione:** The way in which similar or more or less different meanings are organised and expressed in various languages; it is typically a function of corresponding phraseological patterns across languages rather than of single words taken individually.
+**Distrattori:**
+- The way in which similar or more or less different meanings are organised and expressed in various languages; it is typically a function of single words taken individually, which are equivalent across languages, rather than of phraseological patterns.
+- Not systematically: it works in some cases but not in others; full day and full life work, but full promise and full look are quite dubious in their intended meaning, even taken metaphorically.
+- It is more abstract, less concrete, because it is at the third level of the extended units of meaning.
+
+**D:** ⚠️ What is a lemma in linguistics, according to lesson 19?
+**R:** "Remember that **lemma** in linguistics means **the base form of a word**. So you can think of a lemma as the **dictionary entry or headword** that you would search for in a dictionary when you want to look up a particular word that is in an **inflective form or a conjugated verb**" (transcript [00:09:11]–[00:09:17]; handout p. 7: the general version of a word that is looked up in the dictionary, to which all its inflected or conjugated forms refer). Lesson 01 defines it as the base singular form, from which the plural is formed (*child/children*).
+**Opzione:** The base form of a word: the dictionary entry or headword that you would look up in a dictionary for a word in an inflected form or a conjugated verb.
+**Distrattori:**
+- Any inflected form of a word or conjugated form of a verb, as it occurs in a text, as opposed to the dictionary entry or headword.
+- Very similar: both tend to be used with direct objects indicating illegal actions and crimes; but in Italian semantic preference seems more flexible and loose, extending to religion and sports, while in English these cases exist but seem residual.
+- frequent, typical, expected
+
+**D:** ⚠️ Which collocates of the node lemma commit does lesson 19 give, and what do they have in common?
+**R:** "So collocates that frequently occur with the verb commit, we could also say the **collocational range** of the verb to commit, includes in English words like **murder, crime, suicide, felony, offence, robbery, atrocity, violation**, etc. These are just about a **few examples**" (transcript [00:09:34]–[00:09:57]; handout p. 7: the same eight in the same order, followed by «ecc.», among the words that collocate most strongly with *commit*). The list is **open**. "All these **frequent unmarked collocates** ... belong to the **same semantic field of illegal activities**, somehow broadly defined ... **one single clearly identified and delimited** semantic field, that of crimes, of illegal activities" ([00:10:03]–[00:10:25]; p. 7: crimes and illegal activities, defined in a wider sense). ⚠️ One single field for these collocates: the semantic preference of the Italian *commettere* also extends to religion and sports, while in English such cases exist but seem residual ([00:15:39]; p. 8).
+**Opzione:** Murder, crime, suicide, felony, offence, robbery, atrocity, violation, among others: frequent, unmarked collocates that all belong to one single semantic field, that of crimes, of illegal activities, broadly defined.
+**Distrattori:**
+- Murder, crime, suicide, felony, offence, robbery, atrocity, violation, among others: frequent, unmarked collocates that belong to several semantic fields, from crimes to religion and sports.
+- Several combined reasons, for example the historical development of the languages, their different morpho-grammatical and syntactic structures, and the specific cultural backgrounds and contexts of the language communities.
+- Independent development: languages possess or develop independently new, specific ways of expressing a concept; mutual influence: the semantic space of a word and its typical associations can be influenced by the makeup of the vocabulary.
+
+**D:** ⚠️ Which other uses of commit, with a distinct meaning, does lesson 19 give, and what do they mean?
+**R:** "There are also other phraseological and collocational uses of the verb commit in English which have a **distinct different meaning**. For example, a sentence like ***commit resources to a project*** means that you **allocate, you spend resources, you devote them** to a particular project. Or somebody, a company or some people ***have committed significant efforts***. That means that they have **seriously tried**, they have seriously endeavored to do something" (transcript [00:10:34]–[00:11:01]; handout p. 7: assigning and committing resources to a particular project; having invested or devoted considerable efforts). Only the handout calls them perfectly standard and correct uses, distinct from the previous ones because of the collocational patterns involved (p. 7). Only the lecturer adds that semantic preference does not "restrict, confine" the intended meaning of a word to one specific type, but also accounts for its various different meanings ([00:11:46]).
+**Opzione:** Commit resources to a project: allocate, spend, devote resources to it; have committed significant efforts: have seriously tried, endeavoured to do something.
+**Distrattori:**
+- Commit resources to a project: have seriously tried, endeavoured to carry it out; have committed significant efforts: allocate, spend, devote them to something.
+- The base form of a word: the dictionary entry or headword that you would look up in a dictionary for a word in an inflected form or a conjugated verb.
+- Independent development; the role of the L1; morpho-grammatical and syntactic differences; mutual influence; all compounded by the flexibility and variability of semantic fields across languages, with the role of culture.
+
+**D:** ⚠️ What do *be committed to an idea* and *students must commit to attending classes* show, according to lesson 19?
+**R:** "In addition, in a collocational and **colligational** perspective, the **construction can change, modifying the implied meaning**. For example, in English, if you use the passive form of the verb and say, ***be committed to an idea***, or ***students must commit to attending classes***, that means that there is an **expectation to show loyalty and conviction**" (transcript [00:11:07]–[00:11:25], where the speech recognition writes "collegational"). ⚠️ The handout: the whole morpho-syntactic construction can change, and *commit* indicates **loyalty and dedication** (*fedeltà e dedizione*) to an **ideal** in the first case, to a **regular commitment** in the second (p. 7). Only the lecturer calls the construction a "passive form".
+**Opzione:** In a collocational and colligational perspective, the construction changes, modifying the implied meaning: there is an expectation to show loyalty and conviction.
+**Distrattori:**
+- In a collocational and colligational perspective, the construction changes but the meaning does not: like commit a crime, they belong to the semantic field of illegal activities.
+- That, despite superficial similarities across languages, the inner workings, the foundational mechanisms of languages, and vocabulary in particular, can be quite specific and different.
+- The way in which similar or more or less different meanings are organised and expressed in various languages; it is typically a function of corresponding phraseological patterns across languages rather than of single words taken individually.
+
+**D:** ⚠️ What is a prima facie equivalent, and which is the prima facie equivalent of commit, according to lesson 19?
+**R:** "If we compare the typical collocates of the English verb to commit with those of its **supposed prima facie equivalent**, Italian verb ***commettere***, we can observe **some similarities as well as differences**. Prima facie equivalent, using this very nice **Latin phrase**, means **something that looks like is the equivalent of something else** in a particular language, **whether it's a single word or a phrase**" (transcript [00:12:21]–[00:12:37]). ⚠️ The explanation of the Latin phrase is only in the lecture. The handout speaks of the supposed equivalent at first sight (*presunto verbo equivalente a prima vista*), and of **many** similarities but also some differences, where the lecturer says **some** (p. 8).
+**Opzione:** Something that looks like the equivalent of something else in a particular language, whether a single word or a phrase; for commit, the Italian verb commettere.
+**Distrattori:**
+- Something that is the exact equivalent of something else in every context, whether a single word or a phrase; for commit, the Italian verb commettere.
+- It adds a broader dimension to it: vocabulary items cannot be learned in isolation, which would make their acquisition slower, but should be understood and memorised within larger natural associations of words.
+- Its flexible nature, in relation to the unclear and unstable boundaries between semantic fields.
+
+**D:** ⚠️ Which typical collocates of the Italian verb commettere does lesson 19 give?
+**R:** "Typical unmarked collocates in Italian of the verb commettere are, for instance, **errore, reato, crimine, omicidio, suicidio, peccato, svista, infrazione, fallo** in sports, *ha commesso un fallo di mano nell'area e l'arbitro ha dato rigore* ... And you can think of **many others** as well" (transcript [00:13:00]–[00:13:24]; handout p. 8: the same nine in the same order, «fallo (nello sport), ecc.»). The list is **open**; the example of the handball and the penalty is only in the lecture. ⚠️ *Peccato* belongs to religion and *fallo* to sports: both go beyond illegal actions ([00:15:03]; p. 8).
+**Opzione:** Errore, reato, crimine, omicidio, suicidio, peccato, svista, infrazione, and fallo in sports, among others.
+**Distrattori:**
+- Errore, reato, crimine, omicidio, suicidio, peccato, svista, infrazione, and fallo in religion, among others.
+- Michael Stubbs, in 2001: the relation between a lemma and a set of semantically related words, which belong to a semantic field.
+- It is more abstract, less concrete, because it is at the third level of the extended units of meaning.
+
+**D:** ⚠️ What is semantic preference intimately connected with, and what does that notion mean, according to lesson 19?
+**R:** "What this shows us is that semantic preference is **intimately connected with patterns of co-selection** in relation to the broader phraseological notion of **co-selectional implication**. Essentially, that **when you select a word**, when you use a word in a language, that **brings with it necessarily a whole chain of presupposition of typical frequent words**, established regular uses with some other items of vocabulary **to the exclusion of some others**. So this notion of co-selectional implication is really very important, is **key to all extended units of meaning**, including semantic preference" (transcript [00:13:31]–[00:14:05]; handout p. 8: closely linked to the dynamics of co-selection, in relation to the broader phraseological notion of *implicazione coselettiva*). ⚠️ The explanation and "key to all extended units of meaning" are only in the lecture. The lecturer says *co-selectional*, the test *coselectional*, lesson 18 *coselective* implication: the same notion, which lesson 18 introduces. Question 4 of the test.
+**Opzione:** With patterns of co-selection, in relation to co-selectional implication: when you select a word, it brings with it a whole chain of typical, frequent words, established regular uses with some items of vocabulary, to the exclusion of others.
+**Distrattori:**
+- With patterns of co-selection, in relation to co-selectional implication: when you select a word, any other item of vocabulary can follow it with the same probability, with no exclusions.
+- Giornata piena (very busy) and vita piena (very active) are probably understood by everybody; promessa piena and sguardo pieno would sound rather strange: marked collocations, whose meaning can only be guessed with some uncertainty and approximation.
+- With nouns indicating containers or physical spaces, such as glass, bottle, fridge, tank, room, cinema, car, as with vuoto in Italian; any of these words can also be used with the antonym, full, and the same applies to pieno.
+
+**D:** ⚠️ How do the semantic preferences of commit and commettere compare, according to lesson 19?
+**R:** "The verb commit in English ... in its various **direct object construction**, so when you commit something, and the verb commettere in Italian have a **very similar semantic preference cross-linguistically**. That is to say that both these verbs ... tend to be used with **nouns as direct objects that indicate illegal actions and crimes**" (transcript [00:14:16]–[00:14:39]; handout p. 8, which adds: or otherwise unacceptable). "However ... in **Italian** the semantic preference seems to be **more flexible and loose**, as the range of collocates extends beyond ... the semantic field of illegal actions and crimes, but also involves **religion or sports** when you don't follow the rules of a particular sport" ([00:14:53]–[00:15:03]; p. 8: *peccato*; *fallo*, *scorrettezza*). "Now note that in English these cases **also exist**, but seem to be less frequent, seem to be **residual**, they are less numerous and frequent" ([00:15:39]; p. 8). ⚠️ *Scorrettezza* is only in the handout. Only the lecturer adds that "we cannot be too categorical about these conclusions", although clear preferences of use emerge ([00:15:48]–[00:15:54]).
+**Opzione:** Very similar: both tend to be used with direct objects indicating illegal actions and crimes; but in Italian semantic preference seems more flexible and loose, extending to religion and sports, while in English these cases exist but seem residual.
+**Distrattori:**
+- Very similar: both tend to be used with direct objects indicating illegal actions and crimes; but in English semantic preference seems more flexible and loose, extending to religion and sports, while in Italian these cases exist but seem residual.
+- Countless groupings of semantically and/or conceptually related words, arranged under hypernyms, the umbrella, superordinate words that include the others; the subordinate words, more specific and detailed, are hyponyms.
+- It adds a broader dimension to it: vocabulary items cannot be learned in isolation, which would make their acquisition slower, but should be understood and memorised within larger natural associations of words.
+
+**D:** ⚠️ Do node lemmas that seem to correspond across languages have the same semantic preference, according to lesson 19?
+**R:** "Despite **occasional superficial similarities** between languages, semantic preference **tends to vary**, to be different across languages. These differences can concern **some details and nuances** or they can also involve **more substantial** ... lexical, phraseological or semantic features" (transcript [00:16:12]–[00:16:23]; handout p. 8). "Node lemmas in different languages, English, Italian, Spanish, German ..., **may seem sometimes to correspond broadly**, but **on closer inspection** their **collocational ranges may vary** in terms of the **semantic fields** that they primarily or mostly belong to" ([00:16:38]; p. 8, which names only English and Italian).
+**Opzione:** Not necessarily: they may seem to correspond broadly, but on closer inspection their collocational ranges may vary in terms of the semantic fields that they primarily or mostly belong to.
+**Distrattori:**
+- Yes: they may seem to differ broadly, but on closer inspection their collocational ranges always coincide in terms of the semantic fields that they primarily or mostly belong to.
+- No: collocational patterns are very productive, and collocations can also involve three, four, five, potentially many more words.
+- Murder, crime, suicide, felony, offence, robbery, atrocity, violation, among others: frequent, unmarked collocates that all belong to one single semantic field, that of crimes, of illegal activities, broadly defined.
+
+**D:** ⚠️ Which reasons for the differences in semantic preference across languages does lesson 19 give?
+**R:** "These differences have **several combined reasons** that may involve, **for example**, the **historical development** of the languages involved, **different morpho-grammatical and syntactic structures** that apply to the specific languages, and more broadly ... the **specific cultural backgrounds and contexts** of the respective language communities" (transcript [00:17:04]; handout p. 8, also with «ad esempio»: the list is **open**).
+**Opzione:** Several combined reasons, for example the historical development of the languages, their different morpho-grammatical and syntactic structures, and the specific cultural backgrounds and contexts of the language communities.
+**Distrattori:**
+- A single reason, the historical development of the languages, while their morpho-grammatical and syntactic structures and the cultural backgrounds and contexts of the language communities play no part.
+- the tendency of certain words to be used together regularly in a particular language
+- With patterns of co-selection, in relation to co-selectional implication: when you select a word, it brings with it a whole chain of typical, frequent words, established regular uses with some items of vocabulary, to the exclusion of others.
+
+**D:** ⚠️ How do deep, profound and the Italian profondo differ, according to lesson 19?
+**R:** "The English adjective ***deep*** **frequently** expresses **physical depth** of a sea, of an ocean, of a river, etc. While the adjective ***profound*** in English is **often** associated with **intellectual or emotional depth**, in a more figurative, sort of metaphorical sense ... in contrast, in Italian, the adjective ***profondo*** can indicate **both physical and psychological depth**" (transcript [00:17:28]–[00:18:10]; handout p. 8–9: the sea, the ocean, a riverbed; *profondo* expresses both meanings thanks to its wider, more varied semantic preference). Only the lecturer gives Italian examples: *un oceano, una fossa, una buca molto profonda*, in the physical, literal sense; *un testo, un sentimento, una convinzione molto profonda*, on the emotional, psychological, intellectual side ([00:18:25]).
+**Opzione:** Deep frequently expresses physical depth, of a sea, an ocean, a river; profound is often associated with intellectual or emotional depth, in a more figurative sense; profondo can indicate both physical and psychological depth.
+**Distrattori:**
+- Profound frequently expresses physical depth, of a sea, an ocean, a river; deep is often associated with intellectual or emotional depth, in a more figurative sense; profondo can indicate both physical and psychological depth.
+- With patterns of co-selection, in relation to co-selectional implication: when you select a word, it brings with it a whole chain of typical, frequent words, established regular uses with some items of vocabulary, to the exclusion of others.
+- Michael Stubbs, in 2001: the relation between a lemma and a set of semantically related words, which belong to a semantic field.
+
+**D:** ⚠️ Which factors, among others, can affect the patterns of semantic preference across languages, in order, according to lesson 19?
+**R:** "Semantic preference is a **fairly complex concept** with multiple processes underpinning it ... and several factors can affect its patterns across languages, such as the following, **among others**" (transcript [00:19:37]–[00:19:41]; handout p. 9, «tra gli altri»: the list is **open**). In the same order in the lecture and in the handout: 1. **independent development** ([00:19:52]); 2. **the role of the first or main language, L1** ([00:20:06]); 3. **morpho-grammatical and syntactic differences** ([00:20:21]); 4. **mutual influence** ([00:20:34]); 5. all this "is **compounded and made more complex** by the **flexibility and variability of the notion of semantic fields across languages**, also considering the role played by the broadly defined **culture**" ([00:20:53]–[00:21:02]; p. 9).
+**Opzione:** Independent development; the role of the L1; morpho-grammatical and syntactic differences; mutual influence; all compounded by the flexibility and variability of semantic fields across languages, with the role of culture.
+**Distrattori:**
+- Independent development; the role of the L1; morpho-grammatical and syntactic differences; mutual influence; all simplified by the stability and uniformity of semantic fields across languages, regardless of culture.
+- Commit resources to a project: allocate, spend, devote resources to it; have committed significant efforts: have seriously tried, endeavoured to do something.
+- Countless groupings of semantically and/or conceptually related words, arranged under hypernyms, the umbrella, superordinate words that include the others; the subordinate words, more specific and detailed, are hyponyms.
+
+**D:** ⚠️ How does lesson 19 explain independent development and mutual influence, two of the factors that affect semantic preference?
+**R:** "**Independent development**, as different languages possess or develop independently **new and specific ways of expressing a concept** through their vocabulary and phrases when words are combined" (transcript [00:19:52]; handout p. 9). "There's also a **mutual influence**. The **semantic space of a word** and even more so its **typical associations** with other words and networks of related words around it **can be influenced by the makeup**, the sort of way in which **the vocabulary is built**" ([00:20:34]–[00:20:37]; p. 9: the structure of the vocabulary available to the language).
+**Opzione:** Independent development: languages possess or develop independently new, specific ways of expressing a concept; mutual influence: the semantic space of a word and its typical associations can be influenced by the makeup of the vocabulary.
+**Distrattori:**
+- Independent development: the semantic space of a word and its typical associations can be influenced by the makeup of the vocabulary; mutual influence: languages possess or develop independently new, specific ways of expressing a concept.
+- For instance lack of sincerity, of intensity, or purpose, or a distant, detached attitude, as in the phrases empty look, empty promise, empty life.
+- It improves the clarity and precision of L2 vocabulary use, particularly English.
+
+**D:** ⚠️ How do the role of the L1 and morpho-grammatical differences affect semantic preference, according to lesson 19?
+**R:** "The **role of the first or main language L1** is very important because **a learner's native language background can influence their patterns of use** of semantic preference like other phraseological phenomena" (transcript [00:20:06]; handout p. 9: the mother tongue or language of habitual use). "**Morpho-grammatical and syntactic differences** also play a major role because **inherent linguistic features**, **grammatical gender** or **derivational morphology**, for instance, can affect semantic preference" ([00:20:21]; p. 9).
+**Opzione:** A learner's native language background can influence their patterns of use of semantic preference; inherent linguistic features, for instance grammatical gender or derivational morphology, can affect it.
+**Distrattori:**
+- A learner's native language background has no influence on their patterns of use of semantic preference; inherent linguistic features, for instance grammatical gender or derivational morphology, can affect it.
+- In a collocational and colligational perspective, the construction changes, modifying the implied meaning: there is an expectation to show loyalty and conviction.
+- It widens the scope of lexical chains to the larger classes and families of related words: one node lemma is analysed in relation to a set of other words usually combined with it, which belong to the same semantic field.
+
+**D:** ⚠️ What do adjective–noun combinations in English make obvious about semantic preference, according to lesson 19?
+**R:** "If we look at examples of some **adjective-noun combinations** in English, the **flexible nature** of semantic preference becomes obvious in relation to the **unclear and unstable boundaries between semantic fields**" (transcript [00:21:23]; handout p. 10: its very flexible and adaptable nature). It is a true option of question 5 of the test: "it exhibits flexibility in relation to the fuzzy boundaries of semantic fields". From the start, semantic preference is "a very flexible notion": "like all phraseological notions explored from a descriptive, observational and empirically motivated perspective, semantic preference also exhibits a **good degree** of flexibility" ([00:01:21]–[00:01:25]; p. 4, which says a **high level** of flexibility).
+**Opzione:** Its flexible nature, in relation to the unclear and unstable boundaries between semantic fields.
+**Distrattori:**
+- Its rigid nature, in relation to the clear and stable boundaries between semantic fields.
+- prescriptive objectivity
+- syntactic relativity
+
+**D:** ⚠️ With which nouns is empty typically found, and what about vuoto and the antonym full, according to lesson 19?
+**R:** "If we take the adjective ***empty*** in English, it is **typically** found to co-occur with **nouns indicating containers or physical spaces**" (transcript [00:21:49]). Only the handout gives examples: *glass, bottle, fridge, tank, room, cinema, car*, «ecc.» (p. 10); the lecture has a pause here. "This semantic preference appears to **correspond quite closely** to that of the adjective ***vuoto*** in Italian" ([00:22:08]; p. 10). "Any of these words from the **primary collocational range** in the semantic field of containers or spaces can also be used with the **antonym**. Antonym means **the word with the opposite meaning**. So, ***full***, the same would apply to the Italian ***pieno*** as the opposite, the antonym of *vuoto*" ([00:22:16]–[00:22:29]; p. 10).
+**Opzione:** With nouns indicating containers or physical spaces, such as glass, bottle, fridge, tank, room, cinema, car, as with vuoto in Italian; any of these words can also be used with the antonym, full, and the same applies to pieno.
+**Distrattori:**
+- With nouns indicating containers or physical spaces, such as glass, bottle, fridge, tank, room, cinema, car, as with vuoto in Italian; but none of these words can be used with the antonym, full, and the same applies to pieno.
+- A learner's native language background can influence their patterns of use of semantic preference; inherent linguistic features, for instance grammatical gender or derivational morphology, can affect it.
+- The semantic dimension of phraseological combinations; it builds on the basic notions of collocation and colligation to introduce wider networks of connections among sets of related words.
+
+**D:** ⚠️ What can empty mean when used metaphorically, and in which phrases, according to lesson 19?
+**R:** "In English the adjective empty can also be used **metaphorically** to mean, **for instance**, **lack of sincerity, of intensity, or purpose**, or a **distant, detached attitude**, as in the phrases ***empty look, empty promise***, or ***empty life***" (transcript [00:22:37]; handout p. 10, which says a distant, distracted and detached attitude). "The semantic fields of the collocates of the adjective empty in this specific metaphorical uses are **quite differentiated and diverse** from those of the **primary, literal and denotational meaning**" ([00:23:04]; p. 10).
+**Opzione:** For instance lack of sincerity, of intensity, or purpose, or a distant, detached attitude, as in the phrases empty look, empty promise, empty life.
+**Distrattori:**
+- For instance lack of sincerity, of intensity, or purpose, or a distant, detached attitude, as in the phrases empty glass, empty bottle, empty room.
+- Independent development; the role of the L1; morpho-grammatical and syntactic differences; mutual influence; all compounded by the flexibility and variability of semantic fields across languages, with the role of culture.
+- The way in which similar or more or less different meanings are organised and expressed in various languages; it is typically a function of corresponding phraseological patterns across languages rather than of single words taken individually.
+
+**D:** ⚠️ Which metaphorical sentences with empty does lesson 19 give, and can they be translated directly into Italian?
+**R:** "Other typical metaphorical phrases in English are for instance the following, which **can be translated rather directly into Italian**. *His apologies felt empty because he didn't seem sincere. He was tired of living an empty existence all by himself. After the passing of his **partner**, days felt empty to him*" (transcript [00:23:20]–[00:23:38]); one can find formulations with some forms of *vuoto* ([00:23:42]). ⚠️ The handout has "After the passing of his **wife**" (p. 10), and gives the Italian translations: *Le sue scuse sono sembrate vuote, perché non pareva sincero*; *Era stanco di vivere un'esistenza vuota in totale solitudine*; *Dopo la perdita di sua moglie, le giornate gli sembravano vuote*. It adds that they show rather corresponding semantic preferences in the two languages.
+**Opzione:** His apologies felt empty because he didn't seem sincere; He was tired of living an empty existence all by himself; After the passing of his partner, days felt empty to him: they can be translated rather directly into Italian.
+**Distrattori:**
+- His apologies felt empty because he didn't seem sincere; He was tired of living an empty existence all by himself; After the passing of his partner, days felt empty to him: they cannot be translated directly into Italian.
+- The semantic dimension of phraseological combinations; it builds on the basic notions of collocation and colligation to introduce wider networks of connections among sets of related words.
+- Its flexible nature, in relation to the unclear and unstable boundaries between semantic fields.
+
+**D:** ⚠️ Can full replace empty in all its phrases, according to lesson 19?
+**R:** "Semantic preference, with all its flexibility in relation to semantic fields ... especially in denotative, metaphorical and figurative uses of the words, is **subject to some constraints**" (transcript [00:23:57]; handout p. 11: limitations and constraints). "If we take the adjective ***full*** as the **supposed or presumed antonym** ... of the adjective in English empty, we **cannot use it systematically** to replace its opposite adjective in all the English phrases above and still have them produce meanings that are understood, clear and shared among speakers of English. This **works in some cases, but not in others**. For example, if you say ***full day*** and ***full life***, these **work**, but ***full promise*** or ***full look*** are **quite dubious** in their actual intended meaning, even if you know you have to take it metaphorically, figuratively" ([00:24:13]–[00:24:42]; p. 11).
+**Opzione:** Not systematically: it works in some cases but not in others; full day and full life work, but full promise and full look are quite dubious in their intended meaning, even taken metaphorically.
+**Distrattori:**
+- Not systematically: it works in some cases but not in others; full promise and full look work, but full day and full life are quite dubious in their intended meaning, even taken metaphorically.
+- Several combined reasons, for example the historical development of the languages, their different morpho-grammatical and syntactic structures, and the specific cultural backgrounds and contexts of the language communities.
+- Independent development: languages possess or develop independently new, specific ways of expressing a concept; mutual influence: the semantic space of a word and its typical associations can be influenced by the makeup of the vocabulary.
+
+**D:** ⚠️ Which Italian phrases with pieno are clearly understood, and which sound strange, according to lesson 19?
+**R:** "If we transfer this phraseological phenomenon of semantic preference to Italian, the picture becomes **even more complex**, because it is **not always possible** to reproduce the same patterns of meaning by combining and translating ... directly the **presumed equivalent words** in the other language" (transcript [00:24:59]; handout p. 11). "While **probably** everybody would understand the metaphorical meanings associated with Italian phrases like ***giorno, giornata piena***, to mean **very busy**, and ***vita piena***, to mean **very active** ..., in contrast the phrases ***promessa piena*** and ***sguardo pieno*** would **sound rather strange**. In linguistic technical terms, we would call them **marked collocations**, marked phrases. And their meanings can only be guessed with some degrees of **uncertainty and approximation**, with some effort" ([00:25:19]–[00:25:49]; p. 11). ⚠️ The glosses *very busy* and *very active* are only in the lecture; the handout calls *promessa piena* and *sguardo pieno* very forced, marked in linguistic terms, probably at the limit of comprehensibility and acceptability (p. 11). Markedness is defined in lesson 17.
+**Opzione:** Giornata piena (very busy) and vita piena (very active) are probably understood by everybody; promessa piena and sguardo pieno would sound rather strange: marked collocations, whose meaning can only be guessed with some uncertainty and approximation.
+**Distrattori:**
+- Promessa piena and sguardo pieno are probably understood by everybody; giornata piena (very busy) and vita piena (very active) would sound rather strange: marked collocations, whose meaning can only be guessed with some uncertainty and approximation.
+- It improves the clarity and precision of L2 vocabulary use, particularly English.
+- It widens the scope of lexical chains to the larger classes and families of related words: one node lemma is analysed in relation to a set of other words usually combined with it, which belong to the same semantic field.
+
+**D:** ⚠️ Why is semantic preference a key phraseological notion, according to the conclusion of lesson 19?
+**R:** "This is why semantic preference is a **key phraseological notion** in **improving the clarity and precision of L2 vocabulary use**, particularly English, in your cases" (transcript [00:26:03]; handout p. 12). Earlier the lecturer links it to "really acquiring in a solid way, in a long-lasting, proficient way, vocabulary in the L2" ([00:19:25]; p. 9).
+**Opzione:** It improves the clarity and precision of L2 vocabulary use, particularly English.
+**Distrattori:**
+- It improves the clarity and precision of L1 vocabulary use, particularly Italian.
+- prescriptive objectivity
+- frequent, typical, expected
+
+**D:** ⚠️ According to the self-assessment test of lesson 19 (question 1), which is a correct definition of semantic preference?
+**R:** **"The relation between a lemma and a group of words that belong to the same semantic field"**: it paraphrases Michael Stubbs's definition (2001), "the relation between a lemma and a set of semantically related words. These semantically related words belong to a semantic field" (transcript [00:00:24]–[00:00:36]; handout p. 4). ⚠️ A is the trap: it is about **individual words**, while semantic preference analyses a node lemma together with the words that accompany it, and vocabulary items "cannot be learned in isolation" ([00:05:05]; p. 5). C restricts it to technical words in speech, D brings in pronunciation: neither is in the lesson. Question 3 asks for the same definition in other words.
+**Opzione:** the relation between a lemma and a group of words that belong to the same semantic field
+**Distrattori:**
+- the complexity for learners of understanding the meaning of individual words used in written language
+- the difficult semantic interpretation of technical words used in oral or spoken English
+- the potential of sentences to be understood correctly if they are pronounced clearly
+
+**D:** ⚠️ According to the self-assessment test of lesson 19 (question 2), which is a key concept for semantic preference?
+**R:** **"Semantic field"**: "semantic preference is very important for the connection between vocabulary and semantic fields" (transcript [00:02:20]; handout p. 4), and "the key concept here is that we analyze one node lemma in relation to a set of other words that are usually combined with it and they belong to the same semantic field" ([00:04:13]; p. 5). The three distractors are invented labels, not terms of the lesson; grammar is the concern of colligation (lesson 18).
+**Opzione:** semantic field
+**Distrattori:**
+- syntactic territory
+- pragmatic area
+- grammatical surface
+
+**D:** ⚠️ According to the self-assessment test of lesson 19 (question 3), between what does semantic preference indicate the relation?
+**R:** **"A lemma and a set of semantically connected words"**: it is Stubbs's definition again, "the relation between a lemma and a set of semantically related words" (transcript [00:00:24]; handout p. 4). The lesson's example is the node lemma *commit*, whose collocates *murder, crime, suicide, felony, offence, robbery, atrocity, violation* all belong to the semantic field of illegal activities ([00:09:34]–[00:10:25]; p. 7). A brings in register and dialect variants, B punctuation, and D plays on the everyday sense of *preference*: none of them is about meaning relations.
+**Opzione:** a lemma and a set of semantically connected words
+**Distrattori:**
+- a specific word form and its variants across registers and dialects
+- a particular phrase and punctuation marks
+- an English dictionary and what a learner or student prefers to read
+
+**D:** ⚠️ According to the self-assessment test of lesson 19 (question 4), which statement is true in relation to semantic preference?
+**R:** **"It is closely linked to the concept of coselectional implication"**: "semantic preference is intimately connected with patterns of co-selection in relation to the broader phraseological notion of co-selectional implication" (transcript [00:13:31]; handout p. 8). Lesson 18 introduces the notion, there called *coselective implication*. ⚠️ A is the reversal of the lesson: semantic preference analyses a node lemma in relation to a set of other words that are usually combined with it ([00:04:13]; p. 5). B and C are **mirror options** that cancel each other out: semantic preference concerns meaning, not pronunciation or spelling.
+**Opzione:** it is closely linked to the concept of coselectional implication
+**Distrattori:**
+- it concerns individual words taken in isolation
+- it relates to the pronunciation of words, but not to their use in writing
+- it relates to the spelling of words, but not to their use in oral/spoken language
+
+**D:** ⚠️ According to the self-assessment test of lesson 19 (question 5), which statement is **not** true in relation to semantic preference?
+**R:** **"It is a set of clear universal laws and strict rules that indicate which words can be correctly used in specific written texts"**: the question asks for what is **not** true. "We can identify **tendencies** of words, trends in their combinations, but **not absolute laws or universal rules** that govern their spontaneous behavior" (transcript [00:01:53]; handout p. 4); the key also restricts semantic preference to written texts. The three wrong options are true: semantic preference is a crucial concept for investigating **cross-linguistic equivalence** ([00:07:34]; p. 6); its **flexible nature** becomes obvious in relation to the unclear and unstable **boundaries between semantic fields** ([00:21:23]; p. 10); and its flexibility shows especially in denotative, metaphorical and figurative uses of words ([00:23:57]; p. 11). The platform writes "examinining".
+**Opzione:** it is a set of clear universal laws and strict rules that indicate which words can be correctly used in specific written texts
+**Distrattori:**
+- it has cross-linguistic value in examinining the similarities and differences in phraseological combinations across languages
+- it exhibits flexibility in relation to the fuzzy boundaries of semantic fields
+- it helps to investigate the phraseological patterns associated with denotative, figurative and metaphorical uses of vocabulary
