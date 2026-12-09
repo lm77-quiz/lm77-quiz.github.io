@@ -4267,3 +4267,325 @@
 - they are too long to be comfortably written in dictionaries
 - they are found only in monolingual glossaries, but not in multilingual ones
 - they are used too often by Nobel Prize winners in their lectures
+
+## Lezione 15 — The evolution of specialised terminology
+
+**D:** ⚠️ On which article is the overview of the evolution of scientific language in lesson 15 based, according to the lecturer, and which of its parts did he skip?
+**R:** "A very brief, selective overview of the evolution of scientific language, and of specialized terminology in particular, over time, which is **based largely** on a very interesting article by **Rob Burgner**, from **2023** entitled ***The Evolution of Scientific Language: Tracing Translations Through Time***" (transcript [00:00:30]; the speech recognition writes "Rob Bruckner"). "For our purposes of this course, we're not particularly interested in **translations**, so I've **skipped those parts**" ([00:00:53]). ⚠️ The handout says the lesson is based **in part** on the article (p. 4). ⚠️ At the end the lecturer calls translation "also very important" for terminology ([00:26:14]).
+**Opzione:** Largely on Rob Burgner's 2023 article The Evolution of Scientific Language: Tracing Translations Through Time; he skipped its parts on translations.
+**Distrattori:**
+- Largely on Rob Burgner's 2023 article The Evolution of Scientific Language: Tracing Translations Through Time; he kept only its parts on translations.
+- Around 1930.
+- The system of services provided by staff on the ground, mostly in airports, to guarantee the safe, orderly and efficient movement of air traffic; flights cross borders, so it needs international coordination in English.
+
+**D:** ⚠️ How did the language of science, and the specialised terminology within it, change in relation to scientific progress, according to lesson 15?
+**R:** "The language of science and specialized terminology within it **changed significantly over time**, **reflecting but also indirectly contributing to** scientific progress and innovation of knowledge in a very wide range of disciplines. In fact, it is **impossible to imagine scientific progress** that is not supported, that is not facilitated by the **exchange of information and communication also through language** with an **essential role** played by specialized technical terminology" (transcript [00:01:18]–[00:01:36]; handout p. 4).
+**Opzione:** It changed significantly over time, reflecting but also indirectly contributing to scientific progress; scientific progress cannot be imagined without the exchange of information and communication through language, where specialised terminology plays an essential role.
+**Distrattori:**
+- It changed significantly over time, reflecting scientific progress but never contributing to it; scientific progress cannot be imagined without the exchange of information and communication through language, where specialised terminology plays an essential role.
+- Latin was still prevalent as the language of science, but other major European languages also started to be used, particularly French.
+- When difficult technical terms are used excessively or unnecessarily, just to show off knowledge and impress an audience of colleagues or clients, to give an image of expertise and professionalism.
+
+**D:** ⚠️ Which examples does the lecturer of lesson 15 give of the use of language to describe scientific progress in ancient times, and what has specialised terminology acted as since then?
+**R:** "Notable examples of this for Western civilization were the **Greek classic philosophers** such as **Aristotle and Pythagoras or Plato**, among many others, because they tried to understand and make sense and explain to others the world around them" (transcript [00:02:15]–[00:02:26]). "Since that time, going back to classical Greece, technical and specialized terminology has acted as the **vocabulary of scientific progress**" ([00:02:41]). ⚠️ The handout names only Aristotle and Pythagoras, and glosses vocabulary as an essential element of scientific progress (p. 4).
+**Opzione:** The Greek classic philosophers, such as Aristotle and Pythagoras or Plato, who tried to explain the world around them; since then, technical and specialised terminology has acted as the vocabulary of scientific progress.
+**Distrattori:**
+- The Greek classic philosophers, such as Aristotle and Pythagoras or Plato, who tried to explain the world around them; since then, technical and specialised terminology has acted as an obstacle to scientific progress.
+- The technological, political, economic, military leadership of the United States of America.
+- Progress in chemistry and botany led to standardised nomenclatures, a sort of list of recognised concepts with associated names or terms.
+
+**D:** ⚠️ Why did Latin become the main scientific language during the Middle Ages, and what did it leave, according to lesson 15?
+**R:** "With the passing of the centuries, due to the **power and the influence of the Roman Empire**, Latin became the **main scientific language during the Middle Ages**, shaping scientific vocabulary with **traces that can still be seen today**" (transcript [00:02:55]). The handout: for many centuries, in particular during the Middle Ages, Latin was the main language of science and formed the basis of the scientific lexicon, with traces still visible today (p. 4). ⚠️ In lesson 14 terminology is historically based on Latin **and Greek** roots.
+**Opzione:** Due to the power and the influence of the Roman Empire; it shaped scientific vocabulary, with traces that can still be seen today.
+**Distrattori:**
+- Due to the power and the influence of the Roman Empire; it shaped scientific vocabulary, but left no traces that can be seen today.
+- It blurred the traditional boundaries between disciplines, requiring scientists to be familiar with the terminologies of multiple interrelated fields.
+- Digital and online communication has facilitated real-time dissemination and collaboration across borders, and artificial intelligence and other cutting-edge technologies have sustained the need for new terms at a very rapid pace.
+
+**D:** ⚠️ Why was the Renaissance a turning point for scientific language, according to lesson 15?
+**R:** "The Renaissance was really a **major time of transition** in the evolution of scientific language and in the use of specialized technical terminology because some scholars started to **challenge, to undermine traditional well-established scientific beliefs**. For example, the **dogmatic truths** supported by the Catholic Church and other religious authorities. During this time, **empirical methodologies** started to become popular, with the consolidation of the **scientific method** to collect, process and analyze real evidence to test theories" (transcript [00:03:24]–[00:03:51]; handout p. 4, which says the Church and religious authorities).
+**Opzione:** Some scholars started to challenge traditional well-established scientific beliefs, such as the dogmatic truths supported by the Catholic Church and other religious authorities, and empirical methodologies started to become popular.
+**Distrattori:**
+- Some scholars started to defend traditional well-established scientific beliefs, such as the dogmatic truths supported by the Catholic Church and other religious authorities, and empirical methodologies started to become popular.
+- Specialised terminologies and knowledge bases for specific fields, especially multilingual terminology, in which English is very often involved alongside other languages.
+- Subject matter expertise and the correct use of specialised terminology; one should use it confidently, correctly and competently, but without exaggerating, especially with non-specialists.
+
+**D:** ⚠️ Which scientists does the lecturer of lesson 15 name for the Renaissance, and what do they exemplify?
+**R:** "Prominent scientists like the Italian **Galileo Galilei** and the cosmologist **Johannes Kepler** represent great examples of **how scientific progress could be communicated already centuries ago**. For example, in **lectures and publications** with the use of **appropriate language and terms created appropriately** to **encourage access** to new scientific discoveries, teach about them and let the others know about these latest additions to knowledge" (transcript [00:04:06]–[00:04:33]). ⚠️ Only the handout places them at the beginning of the 17th century, with lectures later transcribed, publications and treatises, and a rigorous and clear terminology created on purpose (p. 4).
+**Opzione:** Galileo Galilei and Johannes Kepler: how scientific progress could be communicated already centuries ago, in lectures and publications, with appropriate language and terms created to encourage access to new discoveries.
+**Distrattori:**
+- Galileo Galilei and Johannes Kepler: how scientific progress could be communicated already centuries ago, in lectures and publications, with appropriate language and terms created to restrict access to new discoveries.
+- The Greek classic philosophers, such as Aristotle and Pythagoras or Plato, who tried to explain the world around them; since then, technical and specialised terminology has acted as the vocabulary of scientific progress.
+- Modern terminology developed as a field of scientific study, also extending to the social sciences, with Eugen Wüster in the 1930s, influential for the standardisation of terminology.
+
+**D:** ⚠️ Which institutions does lesson 15 name as examples of those that played crucial roles in codifying accepted terminology during the Age of the Enlightenment?
+**R:** "The Age of the Enlightenment brought a **concern for standardization** in the language of science. Cultural and scientific institutions, like for example the **Royal Society in England** and the **Académie des Sciences in France**, played crucial roles in **codifying, so stabilizing, accepted terminology** in the respective languages" (transcript [00:04:58]–[00:05:05], where the speech recognition writes "in English"; handout p. 4).
+**Opzione:** The Royal Society in England and the Académie des Sciences in France, which codified, so stabilised, accepted terminology in the respective languages.
+**Distrattori:**
+- The Royal Society in France and the Académie des Sciences in England, which codified, so stabilised, accepted terminology in the respective languages.
+- The Royal Society in England and the Académie des Sciences in France, which codified, so stabilised, accepted terminology only in Latin.
+- The technological, political, economic, military leadership of the United States of America.
+
+**D:** ⚠️ Besides institutions, what helped to establish and consolidate standardised scientific terminology in the Age of the Enlightenment, according to lesson 15?
+**R:** "In addition, the creation of **official dictionaries to organize vocabulary** and **encyclopedias to systematize knowledge** more broadly helped to establish and consolidate recognized and consistent standardized scientific terminology" (transcript [00:05:21]; handout p. 5).
+**Opzione:** The creation of official dictionaries to organise vocabulary and of encyclopaedias to systematise knowledge more broadly.
+**Distrattori:**
+- The creation of official encyclopaedias to organise vocabulary and of dictionaries to systematise knowledge more broadly.
+- The creation of official dictionaries to organise vocabulary and of encyclopaedias to systematise knowledge, written only in Latin.
+- Automatic term analysis and term extraction, applications to machine translation, and broader systems of knowledge management.
+
+**D:** ⚠️ What was the position of Latin in science during the Age of the Enlightenment, and which other language was prominent, according to lesson 15?
+**R:** "At this time, even though **Latin was still prevalent** as the language of science in general, **other major European languages** also started to be used with regard to scientific communication. Particularly **French** was quite prominent during the Age of the Enlightenment" (transcript [00:05:39]–[00:05:53]; handout p. 5). ⚠️ It is in the **19th century** that the influence of Latin had almost disappeared and English started to acquire prominence ([00:07:17]).
+**Opzione:** Latin was still prevalent as the language of science, but other major European languages also started to be used, particularly French.
+**Distrattori:**
+- The influence of Latin in science had almost disappeared, and English started to acquire prominence.
+- Digital and online communication has facilitated real-time dissemination and collaboration across borders, and artificial intelligence and other cutting-edge technologies have sustained the need for new terms at a very rapid pace.
+- Air transport and computing (both software and hardware).
+
+**D:** ⚠️ What characterised the 19th century in the evolution of scientific language, according to lesson 15?
+**R:** "The 19th century and in particular the **Industrial Revolution** and the **emphasis placed on specialization**" (transcript [00:06:00]), with "an increase in scientific discoveries and progress accompanying the Industrial Revolution, which had a profound social and technological impact, **especially in England**" ([00:06:10]). "As scientific disciplines became **more sophisticated and specialized**, the language used within each field also evolved, becoming **more complex** and more influential with respect to the acquisition of new knowledge. By this time, the **influence of Latin** in science had **almost disappeared**, had significantly declined, and **English started to acquire prominence**" ([00:07:00]–[00:07:17]; handout p. 5). Only the lecturer adds that the Industrial Revolution started in the northwest of England, around Manchester, Liverpool and Sheffield ([00:06:30]).
+**Opzione:** The Industrial Revolution and the emphasis on specialisation: as disciplines became more specialised, the language of each field became more complex; the influence of Latin had almost disappeared, and English started to acquire prominence.
+**Distrattori:**
+- The Industrial Revolution and the emphasis on specialisation: as disciplines became more specialised, the language of each field became simpler; the influence of Latin had almost disappeared, and English started to acquire prominence.
+- The same word used in everyday vocabulary starts to acquire a different, new specific meaning as a specialised term in a particular domain.
+- The two World Wars and the Cold War.
+
+**D:** ⚠️ According to the lecturer of lesson 15, what propelled English into a very prominent position when scientific language started to be disseminated globally in the 20th century?
+**R:** "Scientific language started to be **disseminated globally** during this period, with English in a very prominent position propelled, sort of pushed, by the **technological, political, economic, military leadership of the United States of America** in particular" (transcript [00:08:44]). The handout says the dominant position of the USA (p. 5).
+**Opzione:** The technological, political, economic, military leadership of the United States of America.
+**Distrattori:**
+- The technological, political, economic, military leadership of the Eastern Bloc.
+- The science and activity of naming, classifying and defining specialised concepts.
+- Popular vote.
+
+**D:** ⚠️ What did interdisciplinary collaboration do in the 20th century, according to lesson 15?
+**R:** "Simultaneously, at the same time, **interdisciplinary collaboration blurred**, if you like, confused **the traditional boundaries between disciplines**, requiring scientists to be **familiar with the terminologies of multiple interrelated fields** at the same time" (transcript [00:09:04]; handout p. 5, which says inter- and multidisciplinary collaboration). ⚠️ Interdisciplinary activities return in the last part of the lesson as a reason for the complexity of terminology ([00:25:42]).
+**Opzione:** It blurred the traditional boundaries between disciplines, requiring scientists to be familiar with the terminologies of multiple interrelated fields.
+**Distrattori:**
+- It reinforced the traditional boundaries between disciplines, requiring scientists to be familiar only with the terminology of their own field.
+- It increased the need to organise knowledge and at the same time provided the ideal conditions for this, as scientists developed classifications and taxonomies.
+- When difficult technical terms are used excessively or unnecessarily, just to show off knowledge and impress an audience of colleagues or clients, to give an image of expertise and professionalism.
+
+**D:** ⚠️ What characterises scientific language at the beginning of the 21st century, according to lesson 15?
+**R:** "Today, at the beginning of the 21st century, scientific language continues its **rapid progress** … **Digital and online communication** through the internet, for example, have facilitated **real-time dissemination** of information and results, prompting **new ways of collaboration across borders**" (transcript [00:09:30]–[00:09:45]). "The advent of **artificial intelligence** and other **cutting-edge technologies** has sustained the need for the **creation and use of new terms at a very rapid pace**" ([00:10:10]). ⚠️ The handout says **generative** artificial intelligence, and adds TV, radio, publishing, blogs and podcasts as channels for popularising knowledge (p. 6).
+**Opzione:** Digital and online communication has facilitated real-time dissemination and collaboration across borders, and artificial intelligence and other cutting-edge technologies have sustained the need for new terms at a very rapid pace.
+**Distrattori:**
+- Digital and online communication has facilitated real-time dissemination and collaboration across borders, but artificial intelligence and other cutting-edge technologies have slowed down the creation of new terms.
+- The Royal Society in England and the Académie des Sciences in France, which codified, so stabilised, accepted terminology in the respective languages.
+- Subject matter expertise and the correct use of specialised terminology; one should use it confidently, correctly and competently, but without exaggerating, especially with non-specialists.
+
+**D:** ⚠️ In which period, according to lesson 15, did some scholars start to challenge traditional scientific beliefs, such as dogmatic truths, while empirical methodologies became popular?
+**R:** **The Renaissance**, "a major time of transition in the evolution of scientific language" (transcript [00:03:24]–[00:03:51]; handout p. 4). ⚠️ The Middle Ages are the period of Latin as the main scientific language; the Age of the Enlightenment brought standardisation; the 19th century the emphasis on specialisation.
+**Opzione:** The Renaissance.
+**Distrattori:**
+- The Middle Ages.
+- The Age of the Enlightenment.
+- The 19th century.
+
+**D:** ⚠️ In which period, according to lesson 15, had the influence of Latin in science almost disappeared, while English started to acquire prominence?
+**R:** **The 19th century**: "By this time, the influence of Latin in science had almost disappeared, had significantly declined, and English started to acquire prominence. So remember, we are in the 19th century, more or less at the same time as the height … of the Industrial Revolution" (transcript [00:07:17]–[00:07:27]; handout p. 5). ⚠️ In the Age of the Enlightenment Latin was **still prevalent**, and the prominent language besides it was French ([00:05:39]).
+**Opzione:** The 19th century.
+**Distrattori:**
+- The Age of the Enlightenment.
+- The 20th century.
+- The Middle Ages.
+
+**D:** ⚠️ How does lesson 15 define terminology, as a discipline?
+**R:** "Terminology refers to the **science and activity of naming, classifying and defining specialized concepts** and it has always been crucial to the progress of science and knowledge" (transcript [00:11:22]). The handout says "the science and the practice" (p. 7). ⚠️ In lesson 01 terminology is the specialised vocabulary of a field, used mostly by its experts.
+**Opzione:** The science and activity of naming, classifying and defining specialised concepts.
+**Distrattori:**
+- The science and activity of naming, classifying and translating specialised concepts.
+- The science and activity of naming, classifying and defining everyday concepts.
+- A sequence of two or more consecutive words.
+
+**D:** ⚠️ What had the invention of the printing press done for terminology, before the discipline began, according to lesson 15?
+**R:** "Before that, the invention of the printing press had **increased the need to organize knowledge** and at the same time **provided the ideal conditions** for this to happen. As scientists developed **classifications and taxonomies** for various phenomena" (transcript [00:11:56]–[00:12:08]). The examples, botany, plants, animals, medicine, veterinary science, are only in the lecture ([00:12:14]); the handout adds that printing made the circulation of information easier and cheaper (p. 7).
+**Opzione:** It increased the need to organise knowledge and at the same time provided the ideal conditions for this, as scientists developed classifications and taxonomies.
+**Distrattori:**
+- It reduced the need to organise knowledge and at the same time provided the ideal conditions for this, as scientists developed classifications and taxonomies.
+- Due to the power and the influence of the Roman Empire; it shaped scientific vocabulary, with traces that can still be seen today.
+- The meaning of a complex expression is the sum of the meanings of its components.
+
+**D:** ⚠️ What did the 18th and 19th centuries bring to terminology, and what is a nomenclature, according to lesson 15?
+**R:** "The 18th and 19th centuries in particular saw substantial progress in key scientific fields like **chemistry and botany** in particular, leading to the development of relevant **standardized nomenclature**. Nomenclature means a sort of **list of recognized concepts with associated names**, associated terms. Many of these derived from Latin and or Greek, but increasingly they had sort of labels in English attached to them as well" (transcript [00:12:25]–[00:12:54]). The handout says botany and chemistry, and does not define nomenclature (p. 7). ⚠️ Modern terminology as a **field of scientific study** came only in the early 20th century ([00:13:03]).
+**Opzione:** Progress in chemistry and botany led to standardised nomenclatures, a sort of list of recognised concepts with associated names or terms.
+**Distrattori:**
+- Progress in chemistry and botany led to modern terminology as a field of scientific study, also extending to the social sciences.
+- It blurred the traditional boundaries between disciplines, requiring scientists to be familiar with the terminologies of multiple interrelated fields.
+- CPU, RAM, ROM, URL: used in Italian with no translated or adapted native form; the English is directly borrowed.
+
+**D:** ⚠️ What happened to terminology in the early 20th century, and which scholar does lesson 15 name?
+**R:** "In the early 20th century, there was the development of **modern terminology as a field of scientific study**, so as we know and understand it today, also extending, for example, to the **social sciences** … particularly with the work of a scholar called **Eugen Wüster** in the **1930s**, which was particularly influential with regard to **standardization of terminology**, which is a key concept" (transcript [00:13:03]–[00:13:24]). The handout calls Wüster an Austrian linguist (p. 7).
+**Opzione:** Modern terminology developed as a field of scientific study, also extending to the social sciences, with Eugen Wüster in the 1930s, influential for the standardisation of terminology.
+**Distrattori:**
+- Modern terminology developed as a field of scientific study, also extending to the social sciences, with Eugen Wüster in the 1930s, influential for the automatic extraction of terms.
+- The Industrial Revolution and the emphasis on specialisation: as disciplines became more specialised, the language of each field became more complex; the influence of Latin had almost disappeared, and English started to acquire prominence.
+- Is most evident in idioms and multi-word fixed expressions.
+
+**D:** ⚠️ What happened to terminology at the end of the 20th century, according to lesson 15?
+**R:** "In the end of the 20th century, the focus on terminology grew with **coordinated efforts to develop common terminologies in various fields**, including **fairly small and niche ones**. So even very specialized, very small fields realized and held as very important the recognition, the development and the shared practice, the shared understanding of dedicated terminology" (transcript [00:13:41]–[00:13:59]; handout p. 7).
+**Opzione:** The focus on terminology grew, with coordinated efforts to develop common terminologies in various fields, including fairly small and niche ones.
+**Distrattori:**
+- The focus on terminology grew, with coordinated efforts to develop common terminologies only in large fields, excluding small and niche ones.
+- The focus on terminology declined, and coordinated efforts to develop common terminologies in various fields were abandoned.
+- The same word used in everyday vocabulary starts to acquire a different, new specific meaning as a specialised term in a particular domain.
+
+**D:** ⚠️ According to lesson 15, what has the development of computational tools led to in terminology, for instance, between the end of the 20th and the beginning of the 21st century?
+**R:** With the advent of computer science came "flexible and effective **digital platforms** supporting terminological work and consultation" (transcript [00:14:25]). "The development of computational tools has led, for instance, to **automatic term analysis and term extraction**, applications to **machine translation**, which is the use of computer programs to translate between languages, for example from English into Italian or vice versa, and **broader systems of knowledge management**" ([00:14:44]). The handout adds that terms are extracted from collections of texts and specialised materials (p. 7).
+**Opzione:** Automatic term analysis and term extraction, applications to machine translation, and broader systems of knowledge management.
+**Distrattori:**
+- Automatic term analysis and term extraction, applications to machine translation, and standardised nomenclatures in chemistry and botany.
+- Latin was still prevalent as the language of science, but other major European languages also started to be used, particularly French.
+- Operating system (sistema operativo), motherboard (scheda madre), peripheral (periferica).
+
+**D:** ⚠️ What have recent efforts in terminology focused on, and what role does English play in them, according to lesson 15?
+**R:** "Recent efforts in particular have focused on developing **specialized terminologies and knowledge bases** for specific fields, especially in **multilingual terminology**, so terminology that applies to a number of languages" (transcript [00:15:07]). "Very often, in many countries and in virtually all areas and disciplines of human knowledge, **English will be involved to some extent** alongside a range of other various languages" ([00:15:30]). The handout: English is in any case normally present as a fundamental language; knowledge bases are databases that collect "technological" information («informazioni tecnologiche», perhaps a slip for *terminologiche*), enriched with contextual details on the use of terms in particular disciplines (p. 8).
+**Opzione:** Specialised terminologies and knowledge bases for specific fields, especially multilingual terminology, in which English is very often involved alongside other languages.
+**Distrattori:**
+- Specialised terminologies and knowledge bases for specific fields, especially multilingual terminology, from which English is very often excluded in favour of other languages.
+- Some scholars started to challenge traditional well-established scientific beliefs, such as the dogmatic truths supported by the Catholic Church and other religious authorities, and empirical methodologies started to become popular.
+- The two World Wars and the Cold War.
+
+**D:** ⚠️ What is air traffic control, according to lesson 15, and why has English become its language?
+**R:** "Air traffic control, or ATC for short, is the **system of services provided by staff on the ground**, mostly based in airports, to guarantee the **safe, orderly and efficient movement of air traffic**, including airline passenger and charter flights all over the world" (transcript [00:15:59]–[00:16:02]). Controllers are "typically organized in **national teams**", but flights, especially long-haul and intercontinental ones, cross borders and require international coordination ([00:16:40]). So English "has become the **language of choice for international air traffic control** used by **pilots, cabin crew members, airline and airport staff, military and civil transport authorities**, etc." ([00:17:24]), "**regardless of the native languages** of the operators involved" ([00:18:03]). The handout adds civil and military airports, air cargo, and border and customs officials (p. 8).
+**Opzione:** The system of services provided by staff on the ground, mostly in airports, to guarantee the safe, orderly and efficient movement of air traffic; flights cross borders, so it needs international coordination in English.
+**Distrattori:**
+- The system of services provided by the crew on board, mostly pilots, to guarantee the safe, orderly and efficient movement of air traffic; flights cross borders, so it needs international coordination in English.
+- Largely on Rob Burgner's 2023 article The Evolution of Scientific Language: Tracing Translations Through Time; he skipped its parts on translations.
+- The meaning of words, and in languages more generally.
+
+**D:** ⚠️ Which seven terms of air traffic control does lesson 15 list, in order, and what does each mean?
+**R:** The lecturer reads only the terms, "Standby. Wilco … Roger. Cleared for takeoff, say again, expedite, touch and go" (transcript [00:19:07]–[00:19:16]): the meanings are in the handout, translated (p. 8–9). **Standby**: waiting for further instructions. **Wilco**: I will follow the instructions given, from a combination of *will comply*; for the lecturer "an interesting case of **blending**, of will comply" ([00:19:09]). **Roger**: message received and understood. **Cleared for take-off**: authorised to take off. **Say again**: please repeat the last message. **Expedite**: proceed quickly to carry out the instruction. **Touch-and-go**: landing followed by an immediate take-off, without stopping. Some of these terms "have penetrated into general language usage" ([00:19:22]).
+**Opzione:** Standby: waiting for further instructions; Wilco: I will follow the instructions given; Roger: message received and understood; cleared for take-off: authorised to take off; say again: please repeat the last message; expedite: proceed quickly to carry out the instruction; touch-and-go: landing followed by immediate take-off, without stopping.
+**Distrattori:**
+- Standby: waiting for further instructions; Wilco: message received and understood; Roger: I will follow the instructions given; cleared for take-off: authorised to take off; say again: please repeat the last message; expedite: proceed quickly to carry out the instruction; touch-and-go: landing followed by immediate take-off, without stopping.
+- CPU, RAM, ROM, URL: used in Italian with no translated or adapted native form; the English is directly borrowed.
+- Mole, stress, trial, window.
+
+**D:** ⚠️ Which nine computing terms does lesson 15 list, in order, as English loan words used in Italian without any adaptation?
+**R:** "Some English terms related to computing for **both software and hardware** have entered common everyday usage in Italian and indeed many other languages **without any adaptation**, so as borrowed loan words": "**bit, browser, byte, firewall, internet, malware, mouse, router** and finally **web or worldwide web**. And we could indeed think of many others" (transcript [00:19:37]–[00:20:12]). The handout says without any adaptation of their form, except in pronunciation (p. 9). ⚠️ *Motherboard* and *peripheral* are among the terms translated or adapted, for example via calques ([00:20:50]).
+**Opzione:** Bit, browser, byte, firewall, internet, malware, mouse, router, (World Wide) Web.
+**Distrattori:**
+- Bit, browser, byte, firewall, internet, malware, motherboard, router, (World Wide) Web.
+- Bit, browser, byte, firewall, internet, malware, mouse, router, peripheral.
+- Mole, stress, trial, window.
+
+**D:** ⚠️ Which computing terms does lesson 15 give as translated or adapted into Italian, for example via calques?
+**R:** "Some of them have been **translated or adapted**, for example, via **calques**. So you have **operating system**, which becomes *sistema operativo*, **motherboard**, *scheda madre*, **peripheral**, *periferica*" (transcript [00:20:40]–[00:20:56]; the speech recognition writes "calcs"; handout p. 10, which prints «Sistema operative»). Only the lecturer glosses peripherals: "small devices like a mouse pointer or a keyboard that are used to operate computers" ([00:20:58]). ⚠️ *Mouse* itself is among the loan words used **without** adaptation ([00:20:03]).
+**Opzione:** Operating system (sistema operativo), motherboard (scheda madre), peripheral (periferica).
+**Distrattori:**
+- Operating system (sistema operativo), motherboard (scheda madre), mouse (topo).
+- The figurative, hidden and implicit meanings conveyed by words.
+- Popular vote.
+
+**D:** ⚠️ Which computing acronyms does the lecturer of lesson 15 read out, and how are they used in Italian?
+**R:** "Abbreviations and acronyms that are based on English terms and English phrases … have entered common everyday use in other languages like Italian. So you have **CPU, RAM, ROM, URL**. And all of this will be used quite frequently in Italian with **no real sort of translated or adapted corresponding form** which is native to Italian. The English is directly borrowed" (transcript [00:21:05]–[00:21:42]). ⚠️ The handout lists **five**, adding **USB**, and gives the expansions: Central Processing Unit, Random Access Memory, Read-Only Memory, Uniform Resource Locator, Universal Serial Bus (p. 10).
+**Opzione:** CPU, RAM, ROM, URL: used in Italian with no translated or adapted native form; the English is directly borrowed.
+**Distrattori:**
+- CPU, RAM, ROM, URL: replaced in Italian by translated or adapted native forms; the English is never borrowed.
+- CPU, RAM, ROM, URL: used only by computing experts, never in everyday Italian; the English is directly borrowed.
+- Bit, browser, byte, firewall, internet, malware, mouse, router, (World Wide) Web.
+
+**D:** ⚠️ What is semantic shift, as a phenomenon in the creation of new specialised terminology, according to lesson 15?
+**R:** "A common phenomenon in the creation of new specialized terminology is semantic shift, which occurs when the **same word is used in everyday vocabulary**, but starts to acquire, to receive a **different new specific meaning as a specialized term in a particular domain**" (transcript [00:22:08]; handout p. 11, «scorrimenti semantici», which adds that the new meaning belongs to the discourse community, the group of experts and insiders). ⚠️ In lesson 11 semantic shift is a mechanism of lexicalisation, with *awesome*.
+**Opzione:** The same word used in everyday vocabulary starts to acquire a different, new specific meaning as a specialised term in a particular domain.
+**Distrattori:**
+- The same word used in everyday vocabulary keeps exactly the same meaning when it is used as a specialised term in a particular domain.
+- A sequence of two or more consecutive words.
+- The focus on terminology grew, with coordinated efforts to develop common terminologies in various fields, including fairly small and niche ones.
+
+**D:** ⚠️ Which five words from computing does lesson 15 give as examples of semantic shift, in order?
+**R:** "So on the left hand column here, you have five terms which I'll read out for you. **Bug, cloud, execution, mouse, platform**" (transcript [00:22:35]–[00:22:41]; handout p. 11). ⚠️ *Malware* and *internet* are among the loan words used in Italian without adaptation ([00:20:03]), not examples of semantic shift. *Window*, which also has a computing meaning, is in the next list, of identical terms with different meanings in different fields ([00:24:19]).
+**Opzione:** Bug, cloud, execution, mouse, platform.
+**Distrattori:**
+- Bug, cloud, execution, malware, platform.
+- Bug, cloud, execution, mouse, internet.
+- Operating system (sistema operativo), motherboard (scheda madre), peripheral (periferica).
+
+**D:** ⚠️ In the table of lesson 15, what are the everyday and the technical meanings of bug, cloud, execution, mouse and platform?
+**R:** The lecturer reads only the five words ([00:22:41]) and invites the students to compare the two columns ([00:23:08]); the meanings are in the table of the handout, translated (p. 11). **Bug**: small insect / error in the software, problem in a program. **Cloud**: concentration of water vapour in the sky / virtual server on the Internet. **Execution** (Italian *esecuzione*): carrying out a death sentence / making a program or a command run. **Mouse**: the animal (Italian *topo*) / pointing peripheral. **Platform** (Italian *piattaforma*): raised flat surface / system in which applications are used.
+**Opzione:** Bug: small insect / error in the software, problem in a program; cloud: concentration of water vapour in the sky / virtual server on the Internet; execution: carrying out a death sentence / making a program or a command run; mouse: the animal / pointing peripheral; platform: raised flat surface / system in which applications are used.
+**Distrattori:**
+- Bug: small insect / error in the software, problem in a program; cloud: concentration of water vapour in the sky / system in which applications are used; execution: carrying out a death sentence / making a program or a command run; mouse: the animal / pointing peripheral; platform: raised flat surface / virtual server on the Internet.
+- Galileo Galilei and Johannes Kepler: how scientific progress could be communicated already centuries ago, in lectures and publications, with appropriate language and terms created to encourage access to new discoveries.
+- The standardisation of scientific language.
+
+**D:** ⚠️ Which four terms does lesson 15 give, in order, as examples of identical terms with different specific meanings in different fields?
+**R:** "There are also other cases of **identical terms having different specific meanings in various fields**. For example, **mole** … **Stress** … **Trial** … **Window**" (transcript [00:23:35]–[00:24:19], where the speech recognition writes "mo"; handout p. 11–12). ⚠️ *Malware* and *byte* are among the computing loan words used in Italian without adaptation ([00:20:03]). *Mouse*, the animal and the pointing peripheral, is in the table of **semantic shifts**, everyday words that acquire a technical meaning ([00:22:41]).
+**Opzione:** Mole, stress, trial, window.
+**Distrattori:**
+- Mole, stress, trial, malware.
+- Mole, stress, byte, window.
+- Bug, cloud, execution, mouse, platform.
+
+**D:** ⚠️ In lesson 15, what do mole, stress, trial and window mean in their different fields?
+**R:** **Mole**: "which we can translate as *talpa*, or *neo*" (transcript [00:23:49]); the handout names the fields, veterinary science and dermatology. **Stress**: "a **psychological state** but can also refer to the pressure, to the **tension exerted on building materials in civil engineering**" ([00:23:55]). **Trial**: "in experimental **life science** it refers to a **set of experiments**", or a trial before a **law court**, a *processo* in the legal sense ([00:24:08]). **Window**: features of **architecture or construction** in rooms, homes and offices, and "a concept in **graphic user interfaces** and to manage programs" ([00:24:19]; handout p. 12, which says software design). What is crucial to understand them, both in writing and in speaking, is **context** ([00:24:38]–[00:24:47]).
+**Opzione:** Mole: the animal (talpa) or a mark on the skin (neo); stress: a psychological state or the tension exerted on building materials in civil engineering; trial: a set of experiments in life science or a trial before a law court; window: a feature of architecture and construction or a concept in graphic user interfaces.
+**Distrattori:**
+- Mole: the animal (talpa) or a mark on the skin (neo); stress: a psychological state or a set of experiments in life science; trial: the tension exerted on building materials in civil engineering or a trial before a law court; window: a feature of architecture and construction or a concept in graphic user interfaces.
+- Progress in chemistry and botany led to standardised nomenclatures, a sort of list of recognised concepts with associated names or terms.
+- Automatic term analysis and term extraction, applications to machine translation, and broader systems of knowledge management.
+
+**D:** ⚠️ Why is specialised terminology complex, according to lesson 15, in the lecturer's order?
+**R:** In the same order in the lecture and in the handout (p. 12): its "**unique nature**, which requires **in-depth familiarity** with an area or discipline" (transcript [00:25:01]); "**context-specific definitions and interpretations** also play a role and require specific expertise" ([00:25:11]), so terminology "can hinder understanding for non-experts" ([00:25:19], where the speech recognition writes "known experts"); terminology "is **constantly growing, changing, evolving and adapting** to the latest advancements of knowledge, research and science" ([00:25:30]); **interdisciplinary activities** add "an extra element of complexity" ([00:25:42]); and **translation** makes using terminology across languages particularly complex ([00:26:04]).
+**Opzione:** Its unique nature, which requires in-depth familiarity with an area; context-specific definitions and interpretations, which require specific expertise; it is constantly growing, changing, evolving and adapting; interdisciplinary activities; translation across languages.
+**Distrattori:**
+- Its unique nature, which requires in-depth familiarity with an area; context-specific definitions and interpretations, which require specific expertise; it is fixed once and for all and never changes; interdisciplinary activities; translation across languages.
+- The creation of official dictionaries to organise vocabulary and of encyclopaedias to systematise knowledge more broadly.
+- Air transport and computing (both software and hardware).
+
+**D:** ⚠️ When does the use of jargon and terminology present issues, according to lesson 15?
+**R:** "The **abuse, the excessive use of jargon and terminology** also presents some issues. For example, when there is an **excessive or unnecessary use of difficult technical terms just to show off knowledge** and to **impress an audience of colleagues or clients**, to give an image of expertise and professionalism. But this is something that should be avoided" (transcript [00:26:29]–[00:26:56]). The handout speaks of an audience of listeners or readers, and of an aura of competence that turns out artificial and affected (p. 12).
+**Opzione:** When difficult technical terms are used excessively or unnecessarily, just to show off knowledge and impress an audience of colleagues or clients, to give an image of expertise and professionalism.
+**Distrattori:**
+- When technical terms are used correctly and competently with specialists of the same field, to communicate complex concepts precisely.
+- They are more typical of spoken texts and of informal written texts, such as texts or emails to friends and family; they are typically best avoided in formal and official texts, such as an essay or a dissertation at university.
+- Around 1930.
+
+**D:** ⚠️ According to the lecturer of lesson 15, what should go together, and how should one use the specialised terminology of one's field?
+**R:** "The key point is that the **subject matter expertise and the correct use of specialized terminology should go together**. So absolutely you should be **confident** in using the technical specialized terminology of your area **correctly, competently but without exaggerating**. There's no need to excessively use terminology when it's not required or when the people you're interacting with are **not specialists** in your field" (transcript [00:27:03]–[00:27:22]). ⚠️ The handout: true competence in a subject **often goes with** the correct and conscious use of specialised terminology, especially among experts (p. 12).
+**Opzione:** Subject matter expertise and the correct use of specialised terminology; one should use it confidently, correctly and competently, but without exaggerating, especially with non-specialists.
+**Distrattori:**
+- Subject matter expertise and the frequent use of difficult terminology; one should use as many technical terms as possible, especially with non-specialists.
+- The standardisation of scientific language.
+- The Renaissance.
+
+**D:** ⚠️ According to the self-assessment test of lesson 15 (question 1), to what was particular importance attributed during the Enlightenment?
+**R:** **"The standardisation of scientific language"**: "the Age of the Enlightenment brought a concern for standardization in the language of science" (transcript [00:04:58]; handout p. 4), with the Royal Society in England and the Académie des Sciences in France codifying accepted terminology, and official dictionaries and encyclopaedias consolidating it ([00:05:05]–[00:05:21]). Distractors of the test: "continuing to use only terms from the past" is the reversal, since the Enlightenment codified and consolidated terminology, and other European languages, particularly French, joined Latin ([00:05:39]); the brevity of terms and final vowels are not in the lesson.
+**Opzione:** the standardisation of scientific language
+**Distrattori:**
+- the brevity of terms
+- continuing to use only terms from the past
+- creating terms that ended only with vowels
+
+**D:** ⚠️ According to the self-assessment test of lesson 15 (question 2), which socio-historical phenomena contributed significantly to the development of new specialised terminology in the 20th century?
+**R:** **"The two World Wars and the Cold War"**: "the two world wars … also played a key role in advancing a wide range of technologies that also found important civil uses after the tragic years of the wars" (transcript [00:08:03]), and during the Cold War "the West and the Eastern Bloc engaged in a prolonged competition for technological supremacy, which was epitomized by the space missions between the 1950s, 1960s and 1970s, more or less" ([00:08:22]; handout p. 5, without the dates). Distractors of the test: football World Cups, the Olympic Games and the passage from monarchy to republic play no part in the lesson.
+**Opzione:** the two World Wars and the Cold War
+**Distrattori:**
+- who won the football World Cup in two subsequent editions
+- where the Olympic Games took place
+- the countries that abandoned the monarchy in favour of the republic
+
+**D:** ⚠️ According to the self-assessment test of lesson 15 (question 3), when did proper organised scientific activity in the field of terminology as a specific discipline start?
+**R:** **"Around 1930"**: "although interest in terminology has existed since time immemorial, the systematic scholarly activity in this discipline began around the 1930s, so in the first half of the 20th century" (transcript [00:11:38], where the speech recognition writes "scholar"; handout p. 7), with the work of Eugen Wüster in the 1930s ([00:13:24]). Distractors of the test: dates that mark no start of the discipline. The printing press came before and only increased the need to organise knowledge ([00:11:56]); the 18th and 19th centuries brought nomenclatures in chemistry and botany ([00:12:25]); digital developments date from the end of the 20th century onwards ([00:14:25]).
+**Opzione:** around 1930
+**Distrattori:**
+- before 1570
+- in 1750
+- after 2019
+
+**D:** ⚠️ According to the self-assessment test of lesson 15 (question 4), in relation to which major sectors is English terminology widely used internationally?
+**R:** **"Air transport and computing (both software and hardware)"**: English "has become the language of choice for international air traffic control" (transcript [00:17:24]; handout p. 8), and "some English terms related to computing for both software and hardware have entered common everyday usage in Italian and indeed many other languages" ([00:19:37]). ⚠️ "Both software and hardware" is only in the lecture: the handout does not mention them here (p. 9). Distractors of the test: B and C are mirror options that restrict computing to software only or to hardware only, and cancel each other out; wine making, ballet, antiques and flowers are not in the lesson.
+**Opzione:** air transport and computing (both software and hardware)
+**Distrattori:**
+- sales of antiques from the Renaissance and flower retail
+- computing (only software, but not hardware) and wine making
+- computing (only hardware, but not software) and ballet
+
+**D:** ⚠️ According to the self-assessment test of lesson 15 (question 5), which process is not typical in the creation of new specialised terms?
+**R:** **"Popular vote"**: no vote decides on terms. Semantic shift is "a common phenomenon in the creation of new specialized terminology" (transcript [00:22:08]; handout p. 11), and computing terms from English "have been translated or adapted, for example, via calques" ([00:20:40]; p. 10), as in *operating system* → *sistema operativo*. In lesson 14 "there is no single official authority or body" that decides when terms become meaningful (transcript 14, [00:05:22]). Distractors of the test: semantic shift, adaptation and calque, the three processes the lesson names.
+**Opzione:** popular vote
+**Distrattori:**
+- semantic shift
+- adaptation
+- calque
