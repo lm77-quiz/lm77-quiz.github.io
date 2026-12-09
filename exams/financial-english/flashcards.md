@@ -5185,3 +5185,325 @@
 - surprising, unusual, interesting
 - difficult, impossible, wrong
 - elegant, meaningless, incorrect
+
+## Lezione 18 — Colligation
+
+**D:** ⚠️ How does Michael Stubbs (2001) define colligation, according to lesson 18?
+**R:** "According to a very famous definition by the linguist **Michael Stubbs**, proposed in **2001**, colligation is **the relation between a pair of grammatical categories or a pairing of lexis and grammar**" (transcript [00:00:22]–[00:00:29]; handout p. 4, which gives the page: Stubbs 2001: 65). "Colligation, as conceptualized originally by **John Sinclair**, brings into the framework of extended units of meaning the **dimension of grammar** or grammatical relations" ([00:00:53]; p. 4). ⚠️ Keep the authors apart: Stubbs 2001 defines colligation; Firth 1957 and Baker 1992 define collocation (lesson 17).
+**Opzione:** The relation between a pair of grammatical categories or a pairing of lexis and grammar.
+**Distrattori:**
+- The relation between a pair of lexical items or a pairing of lexis and meaning.
+- Access to, appreciation for, enjoyment of.
+- Achieving aims; aims being achieved; achievable aims; the achievement of an aim.
+
+**D:** ⚠️ In which two ways does colligation foreground the role of grammatical combinations and constraints, according to lesson 18?
+**R:** "Colligation foregrounds the role of grammatical combinations and constraints in two ways. First of all, with regard to **grammatical categories interacting with each other in lexical combinations**. And secondly, in terms of **lexis and vocabulary items interacting with grammatical categories**. So these are two dimensions that sort of interact and cross with each other" (transcript [00:01:08]–[00:01:36]; handout p. 4, which speaks of grammatical combinations «(e delle limitazioni)», and limitations).
+**Opzione:** With regard to grammatical categories interacting with each other in lexical combinations, and in terms of lexis and vocabulary items interacting with grammatical categories.
+**Distrattori:**
+- With regard to grammatical categories interacting with each other in lexical combinations, and in terms of meanings and semantic fields interacting with grammatical categories.
+- A well-known corpus of 100 million words of contemporary British English, which contains a combination of written and oral texts.
+- Aims being achieved: one can say raggiungendo gli scopi, but not really scopi essendo raggiunti, a colligational violation.
+
+**D:** ⚠️ How can colligation be thought of in relation to collocation, according to lesson 18?
+**R:** "Within the framework of extended units of meaning, as concepts developed within corpus linguistics, you can think of colligation as **collocation, the basic foundational level, with the added layer of grammar**" (transcript [00:01:43]; handout p. 4). "As the **second level** of extended units of meaning, colligation concerns the grammatical constructions that connect words" ([00:06:51]; p. 5). ⚠️ Question 1 of the test offers **pronunciation** (A, C), and semantics and pragmatics (B), as distractors: colligation adds **grammar**.
+**Opzione:** As collocation, the basic foundational level, with the added layer of grammar: the second level of the extended units of meaning.
+**Distrattori:**
+- As collocation, the basic foundational level, with the added layer of pronunciation: the second level of the extended units of meaning.
+- In English the singular, good condition, consistently much more frequent on the web according to Google Trends; in Italian the plural, buone condizioni.
+- Object + to + infinitive, as in Mary allows her children to go to school alone.
+
+**D:** ⚠️ Which lemmas does lesson 18 give for running, ran, runs; for children; and for best, better?
+**R:** **Run**; **child**, "the basic singular form"; the adjective **good**, of which *best* and *better* are "respectively ... the superlative and the comparative form" (transcript [00:02:20]–[00:02:56], where the speech recognition writes "running, run, simple past" for *ran*; handout p. 4). "A lemma is the **base form of an inflected or conjugated word**, if you like, the **dictionary entry or headword**" ([00:02:08]; p. 4: «lemma (o lessema)»). ⚠️ *Best* is the superlative, not the lemma. Lesson 01 used the term only for the singular from which the plural is formed (*child/children*).
+**Opzione:** Run; child; good.
+**Distrattori:**
+- Run; child; best.
+- Access to, appreciation for, enjoyment of.
+- The Renaissance.
+
+**D:** ⚠️ What is colligational flexibility, according to lesson 18?
+**R:** "Another important concept here is that of **colligational flexibility**, because colligation focuses on the **grammatical configurations that are taken by words as specific forms of lemmas when they are combined** with regard to their relevant possibilities" (transcript [00:03:18]–[00:03:23], where the speech recognition writes "collegational"; handout p. 4). *Achieve* as a verb and *aim* as a noun "can be combined with **quite a lot of flexibility** in phrases such as the following and others that can be found **both in written and oral spoken language**" ([00:03:50]; p. 4). Question 1 of the test paraphrases it: "it concerns the grammatical configurations of lexical combinations".
+**Opzione:** Colligation focuses on the grammatical configurations taken by words, as specific forms of lemmas, when they are combined: achieve and aim, for example, combine with quite a lot of flexibility.
+**Distrattori:**
+- Colligation focuses on the grammatical configurations taken by words, as specific forms of lemmas, when they are combined: achieve and aim, for example, combine only in one fixed configuration.
+- Combinatorial options that are possible and legitimate in the abstract, but that the community of speakers of a language tends to avoid, or to consider questionable, in actual use.
+- Real use in context: about 25 concordances each of eyes and eye as a noun, extracted randomly from the British National Corpus, with the node word in the middle.
+
+**D:** ⚠️ Which phrases combining the lemmas achieve (verb) and aim (noun) does lesson 18 give, in order?
+**R:** ***Achieving aims***; ***aims being achieved***; ***achievable aims***; ***the achievement of an aim*** (transcript [00:04:09]–[00:05:10], where the speech recognition writes "the achievement of the name"; handout p. 4–5, same order; listed again at [00:10:58]). ⚠️ They are **four**, although the lecturer says "each of these **five** examples" ([00:05:19]). The examples are open: "we could think of many more examples including different forms, different types of these words" ([00:05:19]); the handout says "among others" (p. 4).
+**Opzione:** Achieving aims; aims being achieved; achievable aims; the achievement of an aim.
+**Distrattori:**
+- Achieving aims; aims being achieved; achievable aims; the aim of an achievement.
+- lexical combinations and their potential to create and convey meanings
+- Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+
+**D:** ⚠️ How does lesson 18 describe the grammar of achieving aims, aims being achieved, achievable aims and the achievement of an aim?
+**R:** ***Achieving aims***: "the **progressive *-ing* gerund** form of the verb followed by the **pluralized** version of the noun"; ***aims being achieved***: "the **plural noun** *aims* followed by the **passive progressive** verb *being achieved*"; ***achievable aims***: "a **derived adjective** followed by a **plural noun**"; ***the achievement of an aim***: "a **determiner or an article**, *the*, ... a **derived noun** in a form of **nominalization**, *achievement*, ... a preposition [*of*] ... another determiner, an **indefinite article**, *an*, and finally a **singular noun**, *aim*" (transcript [00:04:09]–[00:05:10]; handout p. 4–5, which names the process «nominalizzazione»). ⚠️ The only **passive** is *aims being achieved*; the only **nominalisation** is *the achievement of an aim* (lesson 05).
+**Opzione:** Progressive -ing gerund + plural noun; plural noun + passive progressive verb; derived adjective + plural noun; article + derived noun (a nominalisation) + preposition + indefinite article + singular noun.
+**Distrattori:**
+- Progressive -ing gerund + plural noun; plural noun + active progressive verb; derived adjective + plural noun; article + derived noun (a nominalisation) + preposition + indefinite article + singular noun.
+- Decide, tend, afford, forbid, allow, enable, permit + to + infinitive; enjoy, avoid + -ing form; be interested, participate + in.
+- An infinitive construction: he eventually decided to quit his job; he tends to talk a lot.
+
+**D:** ⚠️ Are the colligations of achieve and aim marked or unmarked, according to lesson 18?
+**R:** "All previous colligations ... are **perfectly acceptable and standard** in English. This means that they're **all unmarked, not marked colligations** and you can think of them being used **in speaking or in writing pretty much in a similar fashion**" (transcript [00:05:57]–[00:06:11]; handout p. 5: «colligazioni non marcate»). Markedness is defined in lesson 17. ⚠️ Question 3 of the test offers "an umarked colligation" and "a marked colligation" as definitions of a lemma: neither is.
+**Opzione:** Unmarked: they are all perfectly acceptable and standard in English, and are used in speaking or in writing pretty much in a similar fashion.
+**Distrattori:**
+- Marked: they are all perfectly acceptable in English, but unusual, and are used in writing rather than in speaking.
+- A well-known corpus of 100 million words of contemporary British English, which contains a combination of written and oral texts.
+- Flexibly: both the base form and the -ing form are acceptable, with a slight difference in meaning or timing, as in we saw him cross / crossing the street.
+
+**D:** ⚠️ As the second level of the extended units of meaning, what does colligation concern, according to lesson 18?
+**R:** "As the **second level** of extended units of meaning, colligation concerns the **grammatical constructions that connect words**. So **singular, plural, present, past, future, progressive form versus simple present**, etc., and the **connection that words and phrases have with particular grammatical structures and patterns**" (transcript [00:06:51]–[00:07:09]; handout p. 5, without the list of categories). "While collocation concerns the combinations of words **at the lexical level**, colligation is about the **grammatical connections and structures** that are created between words that are used together in written or oral spoken language" ([00:07:23]–[00:07:28]; p. 5). ⚠️ The merely lexical level is collocation.
+**Opzione:** The grammatical constructions that connect words (singular, plural, present, past, future, progressive form versus simple present), and the connection of words and phrases with particular grammatical structures and patterns.
+**Distrattori:**
+- The combinations of words at the merely lexical level, leaving aside the grammatical constructions that connect them (singular, plural, present, past, future, progressive form versus simple present).
+- No: it is legitimate and not a mistake, simply used less often, while the other form is preferred, that is, used more frequently.
+- He drinks water, the water is (not) drinkable; in Italian beve acqua is natural, but l'acqua (non) è bevibile is questionable: with acqua the adjective used is potabile.
+
+**D:** ⚠️ Are colligational connections confined to two consecutive words, according to lesson 18?
+**R:** No: "Remember that these connections are **not confined necessarily to just two consecutive words**, but they could involve **three, four, five, potentially even more** words. So we're also talking about **longer, more extended sequences**" (transcript [00:07:40]–[00:07:49]). In §3 the extended units of meaning concern "not only two words at the time, but also **longer chains of lexico-grammatical associations** ... distributed over 3, 4, 5, 10, 15 words, however many" ([00:23:17]); the handout says two, three, four, five, etc. (p. 12).
+**Opzione:** No: they could involve three, four, five, potentially even more words: longer, more extended sequences.
+**Distrattori:**
+- Yes: unlike collocations, colligational connections are confined to two consecutive words.
+- Break the law is a standard, typical, unmarked collocation; due to colligational constraints, the law is (not) breakable sounds very awkward and unusual, and speakers tend to avoid it: it is dispreferred.
+- Because infrangibile is used preferentially for concrete, fragile materials, such as vetro, parabrezza and occhiali, and has no figurative meaning for something abstract like a law or a rule.
+
+**D:** ⚠️ Which construction typically follows the verbs decide and tend, according to lesson 18, and with which examples?
+**R:** "The verb *decide* in English is **typically followed by an infinitive construction**. As in the sentence, ***he eventually decided to quit his job***" (transcript [00:07:58]–[00:08:09]; handout p. 5). "The verb *tend* behaves similarly. ***He tends to talk a lot.*** You wouldn't say in English, ***he tends of talking a lot***. That doesn't sound quite good because there would be a **grammatical violation** referred to the colligational level of the combination" ([00:08:31]–[00:08:42]). ⚠️ The handout gives only the standard constructions ("as a rule" followed by an infinitive construction, *to go*, *to leave*), with no wrong example and no "violation" (p. 5); the lecturer adds that after *decide*, "typically in **correct standard English**, you'd use the infinitive form": *decide to go, to do, to wear* ([00:08:14]–[00:08:26]).
+**Opzione:** An infinitive construction: he eventually decided to quit his job; he tends to talk a lot.
+**Distrattori:**
+- An -ing construction: he eventually decided quitting his job; he tends of talking a lot.
+- The relation between a pair of grammatical categories or a pairing of lexis and grammar.
+- No: they could involve three, four, five, potentially even more words: longer, more extended sequences.
+
+**D:** ⚠️ With which structure does the verb allow colligate, according to lesson 18?
+**R:** "The verb *allow* in English, which **invariably colligates** with the structure **object + *to* + infinitive**. In examples like ***Mary allows her children to go to school alone***" (transcript [00:08:51]–[00:09:03], where the speech recognition writes "two" for *to*; handout p. 5). ⚠️ The handout says «entra **regolarmente** in colligazione», "**regularly** colligates": the lecturer says "**invariably**". For the lecturer, once *allow* is selected it "dictates a number of grammatical patterns", and the sentence "can be thought of as a **single, unique, extended unit of meaning**" with particular colligational bonds ([00:09:09]–[00:09:35]).
+**Opzione:** Object + to + infinitive, as in Mary allows her children to go to school alone.
+**Distrattori:**
+- Object + -ing form, as in Mary allows her children going to school alone.
+- Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+- The 19th century.
+
+**D:** ⚠️ Why is colligation particularly important, according to lesson 18?
+**R:** "Colligation is particularly important because it is **crucial to produce natural fluent language** following the **most common grammatical patterns** with which words are used in English in particular. Using the appropriate colligational patterns **improves learners' overall skills** in English and helps them **express themselves more accurately and clearly**" (transcript [00:09:45]–[00:09:59]; handout p. 5, which speaks of the most natural grammatical structures).
+**Opzione:** It is crucial to produce natural, fluent language following the most common grammatical patterns of words; appropriate colligational patterns improve learners' overall skills and help them express themselves more accurately and clearly.
+**Distrattori:**
+- It is crucial to produce creative, original language departing from the most common grammatical patterns of words; appropriate colligational patterns improve learners' overall skills and help them express themselves more accurately and clearly.
+- The grammatical configurations that appear to be preferred or, in contrast, avoided when combining specific words by the members of a specific language community.
+- The sense intended by the adjectival expression is lost, although the relative clause looks formally legitimate, like squadra che vince for squadra vincente: a colligational restriction.
+
+**D:** ⚠️ Why is understanding colligation especially useful for students of English as an L2, according to lesson 18?
+**R:** "Understanding the role of colligation is **especially useful for students of English as an L2** as it helps them to **explain language behaviours that are not dependent on general grammar rules but are due to preferential linguistic patterns**. A good understanding of colligation is important because it **improves fluency and accuracy**, making language more natural and more confident" (transcript [00:10:11]–[00:10:30]; handout p. 5–6). ⚠️ The handout attenuates: behaviours that do not depend «in maniera **diretta o esclusiva**», **directly or exclusively**, on general grammar rules, and it says more natural and **idiomatic**.
+**Opzione:** It helps them explain language behaviours that are not dependent on general grammar rules but are due to preferential linguistic patterns, and it improves fluency and accuracy.
+**Distrattori:**
+- It helps them explain language behaviours that are not due to preferential linguistic patterns but depend on general grammar rules, and it improves fluency and accuracy.
+- Real use in context: about 25 concordances each of eyes and eye as a noun, extracted randomly from the British National Corpus, with the node word in the middle.
+- In English the singular, good condition, consistently much more frequent on the web according to Google Trends; in Italian the plural, buone condizioni.
+
+**D:** ⚠️ Which of the achieve/aim phrases has no direct counterpart in Italian, according to lesson 18?
+**R:** **Aims being achieved**. "Not all of them can have a **direct word-for-word translated counterpart in Italian**. In Italian, you can say ***raggiungendo gli scopi***, but you **cannot really say *scopi essendo raggiunti***. That doesn't work. There is a **colligational violation** there" (transcript [00:11:09]–[00:11:31]). The handout names the same phrase, the second, "impossible to translate directly into Italian in a correct way": a reformulation is needed, for example a **relative clause**, ***gli obiettivi che sono in fase di raggiungimento*** (p. 6). Colligation "also has a very important **contrastive and comparative value**" ([00:10:40]; p. 6).
+**Opzione:** Aims being achieved: one can say raggiungendo gli scopi, but not really scopi essendo raggiunti, a colligational violation.
+**Distrattori:**
+- Achieving aims: one can say scopi essendo raggiunti, but not really raggiungendo gli scopi, a colligational violation.
+- Object + to + infinitive, as in Mary allows her children to go to school alone.
+- Decide, tend, afford, forbid, allow, enable, permit.
+
+**D:** ⚠️ Does the colligational contrast between English and Italian make one language better than the other, according to lesson 18?
+**R:** No: "By using colligation as a phraseological concept, we can describe, we can **observe objectively** what is a **typical frequent allowed** pattern in English and where it maps onto Italian, where Italian behaves completely different. That **doesn't mean that either is better than the other or worse** than the other. It simply means that **languages select their own preferences** and they're **not necessarily similar** between any two languages like Italian and English" (transcript [00:11:34]–[00:12:09]; only in the lecture). ⚠️ "Objectively" sits uneasily with lesson 17, which stresses the partly **subjective** nature of collocations, especially in an L2.
+**Opzione:** No: languages select their own preferences, which are not necessarily similar between any two languages, and neither is better or worse than the other.
+**Distrattori:**
+- No: languages share the same colligational preferences, and English and Italian differ only in their vocabulary, which is neither better nor worse.
+- The relation between a pair of grammatical categories or a pairing of lexis and grammar.
+- Combinatorial options that are possible and legitimate in the abstract, but that the community of speakers of a language tends to avoid, or to consider questionable, in actual use.
+
+**D:** ⚠️ How do drink and water combine in English, and why do the same colligations not hold in Italian, according to lesson 18?
+**R:** "For example, ***he drinks water***. ***The water is drinkable or not drinkable***" (transcript [00:12:29]–[00:12:32]). In Italian *lui beve acqua* is fine, "but the sound of ***l'acqua non è bevibile*** or ***l'acqua è bevibile*** ... is **questionable**, at least to some extent in terms of style": *bevibile* is "a legitimate existing word", but "its colligational connection as an adjective with the noun *acqua* is very dubious" ([00:13:15]–[00:13:26]). "The specific adjective that tends to be used most often ... in combination with the lemma *acqua*, is in fact ***potabile***" ([00:13:46]; handout p. 6, which gives only *the water is not drinkable*). Only in the handout: *bevibile* combines, for example, with ***vino***, to say it is barely acceptable, passable; *potabile* is more specialised, for water that is healthy and suitable to drink, and ***questo vino è potabile*** (?) or ***il latte non è più potabile*** (?) would sound forced (p. 6).
+**Opzione:** He drinks water, the water is (not) drinkable; in Italian beve acqua is natural, but l'acqua (non) è bevibile is questionable: with acqua the adjective used is potabile.
+**Distrattori:**
+- He drinks water, the water is (not) drinkable; in Italian beve acqua is natural, but l'acqua (non) è potabile is questionable: with acqua the adjective used is bevibile.
+- Achieving aims; aims being achieved; achievable aims; the achievement of an aim.
+- As collocation, the basic foundational level, with the added layer of grammar: the second level of the extended units of meaning.
+
+**D:** ⚠️ What happens, according to the handout of lesson 18, when ridente cittadina becomes città che ride?
+**R:** Only in the handout (p. 7). ***Ridente cittadina***, a **present participle in adjectival function** followed by a **singular noun**, is perfectly acceptable and standard in Italian. ***Città che ride***, with a **relative pronoun**, would seem legitimate on the merely formal level, as one passes without problems from ***squadra vincente*** to ***squadra che vince*** and from ***giocatore perdente*** to ***giocatore che perde***; but the sense first intended by the adjectival expression **is lost**. These are **colligational restrictions**: morpho-grammatical configurations that are **dispreferred**.
+**Opzione:** The sense intended by the adjectival expression is lost, although the relative clause looks formally legitimate, like squadra che vince for squadra vincente: a colligational restriction.
+**Distrattori:**
+- The sense intended by the adjectival expression is kept, since the relative clause is formally legitimate, like squadra che vince for squadra vincente: no colligational restriction applies.
+- Flexibly: both the base form and the -ing form are acceptable, with a slight difference in meaning or timing, as in we saw him cross / crossing the street.
+- An infinitive construction: he eventually decided to quit his job; he tends to talk a lot.
+
+**D:** ⚠️ What does the technical term dispreferred mean in linguistics, according to lesson 18?
+**R:** The handout: configurations that are **dispreferred**, "a technical term of linguistics that indicates combinatorial options that are **possible and legitimate in the abstract**, but that the **community of speakers of a language tends to avoid or to consider questionable** in actual use" (p. 7, for *città che ride*). The lecturer, for *the law is breakable*: "The technical term for this phenomenon in linguistics is that it is **dispreferred**. Something dispreferred **tends to be avoided**, not to be the obvious choice for people" (transcript [00:28:37]–[00:28:42]; p. 13). ⚠️ Not impossible or forbidden: possible, but avoided.
+**Opzione:** Combinatorial options that are possible and legitimate in the abstract, but that the community of speakers of a language tends to avoid, or to consider questionable, in actual use.
+**Distrattori:**
+- Combinatorial options that are ungrammatical and impossible in the abstract, so that the community of speakers of a language never uses them in actual use.
+- The grammatical constructions that connect words (singular, plural, present, past, future, progressive form versus simple present), and the connection of words and phrases with particular grammatical structures and patterns.
+- With regard to grammatical categories interacting with each other in lexical combinations, and in terms of lexis and vocabulary items interacting with grammatical categories.
+
+**D:** ⚠️ Which prepositions follow the nouns access, appreciation and enjoyment in the examples of lesson 18, while the verbs take none?
+**R:** "Colligations determine the **prepositions that typically follow verbs as opposed to nouns**" (transcript [00:14:44]; handout p. 8): ***We can access the Internet***, "a transitive verb, no preposition required", against ***Today access to the Internet is not available***; ***We all appreciate the important work you have done in the company*** against ***There is great appreciation for his work***; ***I enjoy reading books*** against ***I cannot describe the enjoyment of reading his first novel*** ([00:14:55]–[00:15:20]; p. 8, same order).
+**Opzione:** Access to, appreciation for, enjoyment of.
+**Distrattori:**
+- Access to, appreciation of, enjoyment for.
+- Decide, tend, afford, forbid, allow, enable, permit.
+- calling and answering
+
+**D:** ⚠️ How do verbs of perception such as hear and see colligate, according to lesson 18?
+**R:** "Some English verbs exhibit **quite flexible colligational patterns**. For example, those verbs that express **perception, sensory perception**" (transcript [00:15:33]–[00:15:38]; handout p. 8): ***We heard your friends leave / leaving the house***; ***We saw him cross / crossing the street***; ***We heard this acclaimed pianist play / playing*** ([00:15:44]–[00:15:57]; p. 8). "Both of these are acceptable. They have a **small minor difference in meaning**, but they're **equally acceptable**"; "a slight sort of difference in terms of **timing**" ([00:15:48]–[00:16:01]). "You don't just have one single option for the colligation to be unmarked" ([00:16:16]). ⚠️ The difference in meaning or timing is only in the lecture; the handout leaves the nuances to suggested activity 2.
+**Opzione:** Flexibly: both the base form and the -ing form are acceptable, with a slight difference in meaning or timing, as in we saw him cross / crossing the street.
+**Distrattori:**
+- Rigidly: only the -ing form is acceptable, the base form being a colligational violation, as in we saw him crossing the street.
+- Observing colligations reveals patterns beyond simple word combinations, with an emphasis on the grammatical dimension: lexis and grammar work together and interact in the production of phrasal meaning.
+- It helps them explain language behaviours that are not dependent on general grammar rules but are due to preferential linguistic patterns, and it improves fluency and accuracy.
+
+**D:** ⚠️ Which verbs does lesson 18 list as typically followed by the preposition to and the infinitive base form, in order?
+**R:** ***Decide, tend, afford, forbid, allow, enable, permit*** "are typically followed by the preposition *to* and the infinitive base form of the verb" (transcript [00:16:48]; handout p. 8, same order). ⚠️ The list closes with ***permit***; ***avoid*** goes with ***enjoy***, followed by the *-ing* form ([00:17:00]).
+**Opzione:** Decide, tend, afford, forbid, allow, enable, permit.
+**Distrattori:**
+- Decide, tend, afford, forbid, allow, enable, avoid.
+- Run; child; good.
+- sequences and combinations of words
+
+**D:** ⚠️ What are the three sets of strong colligational preferences of lesson 18?
+**R:** "Some verbs, in contrast, have **very strong colligational preferences** for certain prepositions and constructions" (transcript [00:16:36]; handout p. 8): ***decide, tend, afford, forbid, allow, enable, permit*** "are typically followed by the preposition ***to*** and the **infinitive base form** of the verb"; ***enjoy*** and ***avoid*** "are most often followed by the **progressive gerund *-ing*** form"; ***interest***, in the construction ***be interested***, and ***participate*** "are typically followed by the preposition ***in***" ([00:16:48]–[00:17:07]; p. 8–9, same order). The handout adds that colligation applies to **any** grammatical category, not only verbs (p. 8).
+**Opzione:** Decide, tend, afford, forbid, allow, enable, permit + to + infinitive; enjoy, avoid + -ing form; be interested, participate + in.
+**Distrattori:**
+- Decide, tend, afford, forbid, allow, enable, permit + -ing form; enjoy, avoid + to + infinitive; be interested, participate + in.
+- No: languages select their own preferences, which are not necessarily similar between any two languages, and neither is better or worse than the other.
+- Phrases express certain meanings and can be interpreted as intended due to the surrounding words, rather than in isolation; it concerns both collocation and colligation.
+
+**D:** ⚠️ Which preposition follows be interested and participate, and which phenomenon explains the typical mistake of Italian learners, according to lesson 18?
+**R:** ***In***: "You're *interested in history*, *interested in biology*, for example, and you *participate in a meeting*, you *participate in an event*, **not *to***, as the Italian *partecipare a un evento, a una riunione*. That would be incorrect" (transcript [00:17:15]–[00:17:29]). Colligation helps "to avoid the well-known phenomenon of **interference**, where learners naturally move across, sort of **transfer onto the language they're learning**, English, **the structures, the preferences of their own native language**" ([00:17:31]–[00:17:53]). ⚠️ The handout says not ***to* or *at***, as one might think by replicating the typical Italian combinations, an effect of interference from the other language (p. 9). Lesson 06 met interference with uncountable nouns.
+**Opzione:** In, not to as in Italian partecipare a: interference, where learners transfer onto the language they are learning the structures and preferences of their own native language.
+**Distrattori:**
+- In, not to as in Italian partecipare a: interference, where learners transfer onto their own native language the structures and preferences of the language they are learning.
+- Unmarked: they are all perfectly acceptable and standard in English, and are used in speaking or in writing pretty much in a similar fashion.
+- It is crucial to produce natural, fluent language following the most common grammatical patterns of words; appropriate colligational patterns improve learners' overall skills and help them express themselves more accurately and clearly.
+
+**D:** ⚠️ Which form of the node word eye is more denotative and which more connotative in the concordances of lesson 18, and which collocates show it?
+**R:** "Starting from the plural form, ***eyes***, they appear to be **more denotative, more concrete, more physical** as can be gathered from the most frequent adjectival collocates, ***black, blue, bright, brown, greenish*** eyes. In contrast, ... the singular form of the word, ***eye***, seem to be **more connotative, more abstract, more figurative**, as suggested by the most typical collocates in English. ***Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye***" (transcript [00:20:51]–[00:21:22], where the speech recognition writes "I" for *eye*; handout p. 10–11, same collocates and order). ⚠️ The lecturer: the singular "**tends to have** a more figurative, metaphorical meaning" ([00:22:06]); the handout: it "**sometimes** acquires a **(semi-)metaphorical** meaning, at any rate more often than its plural form" (p. 11). Denotation and connotation: lesson 12.
+**Opzione:** Eyes, the plural, appears more denotative, concrete, physical: black, blue, bright, brown, greenish; eye, the singular, seems more connotative, abstract, figurative: keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+**Distrattori:**
+- Eyes, the plural, appears more connotative, abstract, figurative: black, blue, bright, brown, greenish; eye, the singular, seems more denotative, concrete, physical: keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+- lexical combinations and their potential to create and convey meanings
+- No: they could involve three, four, five, potentially even more words: longer, more extended sequences.
+
+**D:** ⚠️ Which typical collocates of eye, in the singular, does lesson 18 list, in order?
+**R:** ***Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye*** (transcript [00:21:22]; handout p. 11, same order). The lecturer translates them: *tenere d'occhio qualcosa*; literally *volgere un occhio cieco*, that is *far finta di non vedere*; *tenere attentamente d'occhio qualcosa*; *avere un buon occhio per qualcosa*, "the ability to understand something"; *occhio nudo*; *all'attenzione pubblica* ([00:21:34]–[00:21:56]). ⚠️ *Bright* belongs to the plural: *black, blue, bright, brown, greenish* eyes ([00:20:51]; p. 10).
+**Opzione:** Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, public eye.
+**Distrattori:**
+- Keep an eye on, turn a blind eye, keep a close eye, good eye, naked eye, bright eye.
+- Decide, tend, afford, forbid, allow, enable, permit + to + infinitive; enjoy, avoid + -ing form; be interested, participate + in.
+- Focusing only on the definitions and uses of single words gives an incomplete picture, even with extensive and conscious use of dictionaries, while extended units of meaning foreground word combinations in relation to meanings and functions.
+
+**D:** ⚠️ What is a concordance, and what did the two figures of lesson 18 show?
+**R:** "Two slides that show **approximately 25 concordances each**, **concordance means real use in context**, of the two possible colligational variants of the English node word ***eye*** as a noun. First in the **plural** form, *eyes*, ... and then in the **singular**" (transcript [00:18:08]–[00:18:25]; handout p. 9: «concordanze (cioè utilizzi reali in contesto)»). "In the middle column, in red font you have the node word" ([00:19:12]). The examples are "**extracted randomly**" from the British National Corpus ([00:20:06]; p. 9). The handout: an **arbitrary subset** of many more occurrences, comparable "at least quantitatively" (p. 9).
+**Opzione:** Real use in context: about 25 concordances each of eyes and eye as a noun, extracted randomly from the British National Corpus, with the node word in the middle.
+**Distrattori:**
+- A dictionary definition with examples: about 25 concordances each of eyes and eye as a noun, extracted randomly from the British National Corpus, with the node word in the middle.
+- No: languages select their own preferences, which are not necessarily similar between any two languages, and neither is better or worse than the other.
+- they apply similarly both to written and to oral/spoken language
+
+**D:** ⚠️ What is the British National Corpus, according to lesson 18?
+**R:** "A **well-known 100 million word corpus of contemporary British English**, which is called the **British National Corpus or BNC**. The BNC contains a **combination of written and oral texts**, and there was a variety of these in the examples I showed you" (transcript [00:20:06]–[00:20:22]; handout p. 9, which adds that it is very well known and widely used). ⚠️ Written **and** spoken texts, British English, 100 million words.
+**Opzione:** A well-known corpus of 100 million words of contemporary British English, which contains a combination of written and oral texts.
+**Distrattori:**
+- A well-known corpus of 100 million words of contemporary British English, which contains written texts only.
+- sequences and combinations of words
+- words possess and can properly express meaning when they are combined
+
+**D:** ⚠️ What is coselective implication, according to lesson 18?
+**R:** "An important concept related to **collocations and colligations** is that of **co-selective implication**. This means that phrases **express certain meanings** and can be **interpreted as intended due to the surrounding words**, **rather than in isolation**, taken on their own" (transcript [00:22:41]–[00:22:49]; handout p. 12: a concept **equally important** for collocation and colligation). ⚠️ The handout attenuates: thanks «(**anche**)», (also), to the surrounding words. The connections can extend over "3, 4, 5, 10, 15 words, however many" ([00:23:17]).
+**Opzione:** Phrases express certain meanings and can be interpreted as intended due to the surrounding words, rather than in isolation; it concerns both collocation and colligation.
+**Distrattori:**
+- Phrases express certain meanings and can be interpreted as intended in isolation, word by word, rather than through the surrounding words; it concerns both collocation and colligation.
+- Progressive -ing gerund + plural noun; plural noun + passive progressive verb; derived adjective + plural noun; article + derived noun (a nominalisation) + preposition + indefinite article + singular noun.
+- Unmarked: they are all perfectly acceptable and standard in English, and are used in speaking or in writing pretty much in a similar fashion.
+
+**D:** ⚠️ What do colligational constraints indicate, according to lesson 18?
+**R:** "Within this framework, **colligational constraints** indicate the **grammatical configurations that appear to be preferred or, in contrast, avoided when combining specific words** by the members of a specific language community" (transcript [00:23:32]; handout p. 12, which calls them **restrictions** and closes "in relation to the morpho-grammatical structures involved"). ⚠️ Tendencies, not rules: question 5 of the test, "the tendencies of grammatical configurations of vocabulary".
+**Opzione:** The grammatical configurations that appear to be preferred or, in contrast, avoided when combining specific words by the members of a specific language community.
+**Distrattori:**
+- The grammatical configurations that are obligatory or, in contrast, forbidden by the rules of grammar when combining specific words by the members of a specific language community.
+- Run; child; good.
+- words possess and can properly express meaning when they are combined
+
+**D:** ⚠️ Which variant is preferred in English, good condition or good conditions, and which in Italian, according to lesson 18?
+**R:** **English: the singular.** On Google Trends, over 12 months between 2024 and 2025, "the singular variant ***good condition*** is **consistently much more frequently used** on the internet ... if compared to its plural counterpart *good conditions*" (transcript [00:26:04]; handout p. 13; the blue line against the red one). **Italian: the plural.** "In Italian the plural form ... is much more natural, more frequent, more typical, more normal": ***in buone condizioni*** ([00:27:18]–[00:27:35]). "In English the singular is prevalent, is dominant ..., in Italian there's a different **opposite** colligational preference for the plural" ([00:27:51]). ⚠️ The Italian preference is **only in the lecture**: the handout asks the question in suggested activity 5 and does not answer it (p. 13).
+**Opzione:** In English the singular, good condition, consistently much more frequent on the web according to Google Trends; in Italian the plural, buone condizioni.
+**Distrattori:**
+- In English the singular, good condition, consistently much more frequent on the web according to Google Trends; in Italian the singular too, buona condizione.
+- With regard to grammatical categories interacting with each other in lexical combinations, and in terms of lexis and vocabulary items interacting with grammatical categories.
+- Observing colligations reveals patterns beyond simple word combinations, with an emphasis on the grammatical dimension: lexis and grammar work together and interact in the production of phrasal meaning.
+
+**D:** ⚠️ Is the less frequent variant, such as good conditions in English or in buona condizione in Italian, a mistake, according to lesson 18?
+**R:** No. The handout, of English: the plural *good conditions* is **not wrong or forbidden**, it is conceivable and legitimate like the singular; the singular only appears **preferred**, used more frequently, by users of English, at least online (p. 13). The lecturer, of Italian: "Nothing prevents you from using the singular, *in buona condizione*. **It's not a mistake.** It's simply something that people **tend to use less often**, both in speaking and in writing" (transcript [00:27:38]–[00:27:44]). ⚠️ The two sources say it of different languages.
+**Opzione:** No: it is legitimate and not a mistake, simply used less often, while the other form is preferred, that is, used more frequently.
+**Distrattori:**
+- Yes: it is not legitimate but a mistake, which is why it is used less often, while the other form is the only correct one.
+- As collocation, the basic foundational level, with the added layer of grammar: the second level of the extended units of meaning.
+- Because infrangibile is used preferentially for concrete, fragile materials, such as vetro, parabrezza and occhiali, and has no figurative meaning for something abstract like a law or a rule.
+
+**D:** ⚠️ How do break the law and the law is (not) breakable differ, according to lesson 18?
+**R:** "A standard typical **unmarked**, not marked **collocation** in English is ***break the law***. However, **due to colligational constraints**, the configuration ***the law is breakable, the law is not breakable***, sounds **very awkward, very unusual** in English. And speakers would **tend to avoid** it. The technical term for this phenomenon in linguistics is that it is **dispreferred**" (transcript [00:28:17]–[00:28:37]; handout p. 13, which presents it as a further comparative-contrastive example between English and Italian).
+**Opzione:** Break the law is a standard, typical, unmarked collocation; due to colligational constraints, the law is (not) breakable sounds very awkward and unusual, and speakers tend to avoid it: it is dispreferred.
+**Distrattori:**
+- The law is (not) breakable is a standard, typical, unmarked collocation; due to colligational constraints, break the law sounds very awkward and unusual, and speakers tend to avoid it: it is dispreferred.
+- Colligation focuses on the grammatical configurations taken by words, as specific forms of lemmas, when they are combined: achieve and aim, for example, combine with quite a lot of flexibility.
+- It is crucial to produce natural, fluent language following the most common grammatical patterns of words; appropriate colligational patterns improve learners' overall skills and help them express themselves more accurately and clearly.
+
+**D:** ⚠️ Why can one not really say la legge (non) è infrangibile in Italian, according to lesson 18?
+**R:** *Infrangere la legge* corresponds to *break the law*, "but ... *la legge è infrangibile*, you can say, but **the meaning is lost**, because *infrangibile* in Italian refers to ***occhiali, vetro, vetrina, parabrezza della macchina***, for example, but you cannot really say *che una legge, una regola è infrangibile*" (transcript [00:28:55]–[00:29:26]). The handout: passing from a **verb–noun** to a **noun–adjective** sequence, *infrangibile* is used preferentially for **concrete (and fragile) materials**, ***vetro, parabrezza, occhiali, lenti, bicchieri***, «ecc.», and has no figurative meaning for something **abstract** that can (not) be broken (p. 13). ⚠️ *Vetrina* only in the lecture, *lenti* and *bicchieri* only in the handout.
+**Opzione:** Because infrangibile is used preferentially for concrete, fragile materials, such as vetro, parabrezza and occhiali, and has no figurative meaning for something abstract like a law or a rule.
+**Distrattori:**
+- Because infrangibile is used preferentially for abstract things, such as rules and principles, and has no literal meaning for concrete, fragile materials like vetro, parabrezza and occhiali.
+- Colligation focuses on the grammatical configurations taken by words, as specific forms of lemmas, when they are combined: achieve and aim, for example, combine with quite a lot of flexibility.
+- In, not to as in Italian partecipare a: interference, where learners transfer onto the language they are learning the structures and preferences of their own native language.
+
+**D:** ⚠️ What does the conclusion of lesson 18 say about colligation?
+**R:** "Observation of colligations **reveals patterns beyond simple** grammatical vocabulary **combinations** [perhaps a garbled transcription], but with a particular emphasis on the **grammatical dimension**. And colligation is crucial to understand **how lexis and grammar work together in synergy** and they **interact in the production of phrasal meaning**, both when you express meaning and when you have to decode it and understand it" (transcript [00:29:28]–[00:29:55]). The handout: structures well beyond simple **lexical** combinations, also including the grammatical level; essential to understand how lexis and grammar **operate together and interact**, in subtle ways too, to produce **phraseological meaning** (p. 14).
+**Opzione:** Observing colligations reveals patterns beyond simple word combinations, with an emphasis on the grammatical dimension: lexis and grammar work together and interact in the production of phrasal meaning.
+**Distrattori:**
+- Observing colligations reveals patterns beyond simple word combinations, with an emphasis on the grammatical dimension: lexis and grammar work separately, each producing its own part of phrasal meaning.
+- In, not to as in Italian partecipare a: interference, where learners transfer onto the language they are learning the structures and preferences of their own native language.
+- Break the law is a standard, typical, unmarked collocation; due to colligational constraints, the law is (not) breakable sounds very awkward and unusual, and speakers tend to avoid it: it is dispreferred.
+
+**D:** ⚠️ According to the self-assessment test of lesson 18 (question 1), which statement applies to colligation?
+**R:** **"It concerns the grammatical configurations of lexical combinations"**: "colligation focuses on the grammatical configurations that are taken by words as specific forms of lemmas when they are combined" (transcript [00:03:23]; handout p. 4). For Michael Stubbs (2001) it is "the relation between a pair of grammatical categories or a pairing of lexis and grammar" ([00:00:29]; p. 4), and it can be seen as "collocation, the basic foundational level, with the added layer of grammar" ([00:01:43]; p. 4). The distractors are far: colligation adds **grammar**, not pronunciation and spelling (A, C) or semantics and pragmatics (B).
+**Opzione:** it concerns the grammatical configurations of lexical combinations
+**Distrattori:**
+- it relates syntax and pronunciation
+- it combines semantics and pragmatics
+- it focuses on pronunciation difficulty in relation to the spelling of words
+
+**D:** ⚠️ According to the self-assessment test of lesson 18 (question 2), which statement is **not** true in relation to colligation?
+**R:** **"It concerns only nouns, but not verbs"**: the question asks for the statement that is **not** true. Colligation "applies to words of a very wide range of grammatical categories, so it could also apply to adjectives, nouns, adverbs, etc." (transcript [00:16:24]; handout p. 8: any grammatical category), and most of the lesson's examples are **verbs**: *decide, tend, allow* + *to* + infinitive, *enjoy* and *avoid* + *-ing* (p. 5, 8). The three wrong options are true: colligation is the second of Sinclair's extended units of meaning (p. 4), "the connection between words, between vocabulary and the grammar system of a language" ([00:05:47]; p. 5), and concerns phraseological phenomena in relation to grammar ([00:06:51]).
+**Opzione:** it concerns only nouns, but not verbs
+**Distrattori:**
+- it is part of the extended units of meaning proposed by John Sinclair
+- it concerns the connection between vocabulary and grammar
+- it concerns phraseological phenomena in relation to grammar
+
+**D:** ⚠️ According to the self-assessment test of lesson 18 (question 3), what is a lemma?
+**R:** **"The base form of a word, from which its conjugated or inflected forms are derived"**: "a lemma is the base form of an inflected or conjugated word, if you like, the dictionary entry or headword": *running, ran, runs* → *run*; *children* → *child*; *best, better* → *good* (transcript [00:02:08]–[00:03:07]; handout p. 4). ⚠️ B and D are a **mirror pair**, unmarked and marked colligation, and cancel each other out: the lesson does speak of unmarked colligations (*achieve*/*aim*, p. 5), but a colligation is not a base form. The platform writes "umarked", a typo. A, a rhyming pattern, has nothing to do with colligation.
+**Opzione:** the base form of a word, from which its conjugated or inflected forms are derived
+**Distrattori:**
+- a particular rhyming pattern within colligation
+- an umarked colligation
+- a marked colligation
+
+**D:** ⚠️ According to the self-assessment test of lesson 18 (question 4), which feature of colligation is **not** true?
+**R:** **"It is relevant only to English, but not to Italian or other languages"**: the question asks for the feature that is **not** true. The lesson illustrates colligation in Italian too: *raggiungendo gli scopi* but not *scopi essendo raggiunti* (transcript [00:11:21]), *acqua potabile* rather than *acqua bevibile* ([00:13:46]), *buone condizioni* ([00:27:18]) and, in the handout, *ridente cittadina* against *città che ride* (p. 6–7). Colligation "also has a very important contrastive and comparative value" ([00:10:40]; p. 6). The three wrong options are true: colligation is collocation with the added layer of grammar (B; p. 4), it serves to compare the lexico-grammatical patterns of different languages (C; p. 6), and the coselective implication concerns how combinations of words and grammar express meanings (D; p. 12, 14).
+**Opzione:** it is relevant only to English, but not to Italian or other languages
+**Distrattori:**
+- it is closely related to collocation
+- it can help to compare typical grammatical patterns of different languages
+- it relates vocabulary, grammar and meaning
+
+**D:** ⚠️ According to the self-assessment test of lesson 18 (question 5), what do colligational constraints relate to?
+**R:** **"The tendencies of grammatical configurations of vocabulary"**: "colligational constraints indicate the grammatical configurations that appear to be preferred or, in contrast, avoided when combining specific words" (transcript [00:23:32]; handout p. 12): configurations possible in the abstract but **dispreferred** in actual use (p. 7), such as *the law is (not) breakable* against *break the law* ([00:28:37]; p. 13). ⚠️ A is the close trap: prepositions do play a part in colligation (*interested in*, *participate in*: [00:17:07]; p. 9), but constraints concern which configurations are preferred, not repetitions of prepositions. B and D, rhetorical effects and punctuation, are far.
+**Opzione:** the tendencies of grammatical configurations of vocabulary
+**Distrattori:**
+- repetitions of prepositions within complex sentences
+- rhetorical effects that are used in spoken language
+- the importance of punctuation to clearly separate sentences in writing
