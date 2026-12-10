@@ -6111,3 +6111,328 @@
 - textual coherence
 - semantic cohesion
 - syntactic contrast
+
+## Lezione 21 — The terminology of business English
+
+**D:** ⚠️ How does lesson 21 define business English?
+**R:** "Business English is **the part of technical and specialised English** used in **professional and work situations** related to activities such as **commerce, trade, the production and sale of goods and the service industry**" (transcript [00:00:24]; handout p. 4: commerce, economic exchanges, the production and sale of products and goods, and the service industry of various kinds). ⚠️ A part of **technical and specialised** English, not of general English: lesson 05 presents ESP and EPP.
+**Opzione:** The part of technical and specialised English used in professional and work situations related to activities such as commerce, trade, the production and sale of goods and the service industry.
+**Distrattori:**
+- The part of general English used in professional and work situations related to activities such as commerce, trade, the production and sale of goods and the service industry.
+- a lemma and a set of semantically connected words
+- the tendencies of grammatical configurations of vocabulary
+
+**D:** ⚠️ In which situations and communicative scenarios is business English involved, according to lesson 21?
+**R:** "Business English is involved in a **very wide range** of situations and communicative scenarios, **including** writing **economic reports for colleagues**, **market forecasts for investors**, **emails for clients or potential clients**, **delivering presentations**, and **conducting negotiations**, both **face-to-face** and **increasingly commonly online or remotely**" (transcript [00:00:40]; handout p. 4: reports for the colleagues of a company or of a financial institution, oral presentations, negotiations in person or, more and more often, online or remotely). ⚠️ An open list, in writing **and** in speaking: option C of question 2 of the test ("there are no oral/spoken communicative situations…") is wrong.
+**Opzione:** Writing economic reports for colleagues, market forecasts for investors, emails for clients or potential clients, delivering presentations, and conducting negotiations, both face-to-face and increasingly commonly online or remotely.
+**Distrattori:**
+- Writing economic reports for colleagues, market forecasts for investors, emails for clients or potential clients, delivering presentations, and conducting negotiations, but only face-to-face and never online or remotely.
+- Specialized vocabulary used in professional settings to communicate business concepts, ideas and activities; its key areas include, for example, finance, marketing, human resources, accounting, operations.
+- Marketing trends, Negotiating and Change management, slightly reduced and adapted versions of genuine texts, read out for pronunciation and intonation; the third, taken from an audio clip, is not read out.
+
+**D:** ⚠️ What is regarded as particularly important in business English, according to lesson 21?
+**R:** "In Business English in particular, **precise language use**, for example through **technical vocabulary and specialised terminology**, **clear communication** and **a formal style** are regarded as particularly important" (transcript [00:01:07]). ⚠️ The handout says a **tendentially** formal style (p. 4). It is the key of question 1 of the test (technical vocabulary and specialized terms); D, "informal style and slang", reverses the style.
+**Opzione:** Precise language use, for example through technical vocabulary and specialised terminology, clear communication and a formal style.
+**Distrattori:**
+- Precise language use, for example through technical vocabulary and specialised terminology, clear communication and an informal style.
+- Writing economic reports for colleagues, market forecasts for investors, emails for clients or potential clients, delivering presentations, and conducting negotiations, both face-to-face and increasingly commonly online or remotely.
+- Its perception can be elusive and subtle and subject to personal and individual differences; it requires finer sensitivity and involves more grey areas, more unclear cases.
+
+**D:** ⚠️ What does business terminology include, and which key areas does it cover, according to lesson 21?
+**R:** "Business terminology in English includes **specialized vocabulary** that is used in **professional settings** to communicate **business concepts, ideas and activities**" (transcript [00:01:30]; handout p. 4). "Key areas that are covered by business terminology include, **for example**, **finance, marketing, human resources, accounting, operations, etc.**" ([00:01:42]; p. 4, same order, with «ecc.»): an open list. "Being familiar with business terminology in English is **essential** for building, maintaining and developing positive **international professional relationships** and to **boost career prospects** in a globalised business environment in which English enables international communication" ([00:01:55]; p. 4).
+**Opzione:** Specialized vocabulary used in professional settings to communicate business concepts, ideas and activities; its key areas include, for example, finance, marketing, human resources, accounting, operations.
+**Distrattori:**
+- Specialized vocabulary used in professional settings to communicate business concepts, ideas and activities; its key areas are only two, finance and accounting.
+- The part of technical and specialised English used in professional and work situations related to activities such as commerce, trade, the production and sale of goods and the service industry.
+- the relation between a lemma and a group of words that belong to the same semantic field
+
+**D:** ⚠️ How are English business loanwords used in Italian, and into which areas does lesson 21 group them?
+**R:** "English loanwords are **very often used** in business communication **in Italian** as well indeed **in other languages**, other European languages and beyond, **both in writing and in orality or in speaking**" (transcript [00:02:37]; handout p. 4–5). The areas, in order: **project and team management**, **marketing and sales**, **human resources**, **strategy and concepts**, **communication and reporting** ([00:02:56]–[00:03:52]; p. 5, where the first is «Gestione del progetto e dei partecipanti», project and participants management). "These are just some examples. Of course, there are many more" ([00:04:08]). It is the key of question 2 of the test: Italian borrows many terms from English.
+**Opzione:** Very often, in Italian and in other languages, both in writing and in speaking; the areas are project and team management, marketing and sales, human resources, strategy and concepts, communication and reporting.
+**Distrattori:**
+- Very often, in Italian and in other languages, but only in writing and not in speaking; the areas are project and team management, marketing and sales, human resources, strategy and concepts, communication and reporting.
+- Specialized vocabulary used in professional settings to communicate business concepts, ideas and activities; its key areas include, for example, finance, marketing, human resources, accounting, operations.
+- Writing economic reports for colleagues, market forecasts for investors, emails for clients or potential clients, delivering presentations, and conducting negotiations, both face-to-face and increasingly commonly online or remotely.
+
+**D:** ⚠️ Under which heading does lesson 21 list the English loanwords deadline, manager, network or networking, partner, partnership, staff, team building?
+**R:** "In the area of **project and team management** we have, for example, deadline, manager, network or networking, partner, partnership, staff, team building" (transcript [00:02:56]; handout p. 5: deadline, manager, network(ing), partner(ship), staff, team building, ecc.). ⚠️ The handout calls the area «Gestione del progetto e dei partecipanti», project and participants management. The list is open.
+**Opzione:** Project and team management
+**Distrattori:**
+- Human resources
+- Communication and reporting
+
+**D:** ⚠️ Under which heading does lesson 21 list the English loanwords brand, broker, budget, business or core business, cash flow, leader, marketing, performance, target?
+**R:** "With regard to **marketing and sales** we have, for example, brand, broker, budget, business or core business, cash flow, leader, marketing, performance, target" (transcript [00:03:08]; handout p. 5: brand, broker, budget, (core) business, cash flow, leader, marketing, performance, target, ecc.). ⚠️ *Budget* is also a technical term of **accounting**, "a financial plan for spending" ([00:05:30]; p. 5). Lesson 13 gave *cash flow* as a loan word occasionally used in Italian, and lesson 03 *performance* as an anglicism.
+**Opzione:** Marketing and sales
+**Distrattori:**
+- Project and team management
+- Strategy and concepts
+
+**D:** ⚠️ Under which heading does lesson 21 list the English loanwords know-how, onboarding, outsourcing, skill or skill set?
+**R:** "With regard to **human resources**, among others, we have know-how, onboarding, outsourcing, skill or a skill set" (transcript [00:03:24]; handout p. 5: know-how, onboarding, outsourcing, skill(set), ecc.). ⚠️ *Outsourcing* is also a technical term of **operations and human resources**: receiving goods or services from external suppliers ([00:08:02]; p. 6).
+**Opzione:** Human resources
+**Distrattori:**
+- Marketing and sales
+- Communication and reporting
+
+**D:** ⚠️ Under which heading does lesson 21 list the English loanwords best practice or best practices, business plan, startup or start-up, workflow?
+**R:** "**Strategy and concepts** include words such as best practice in the singular or best practices in the plural, business plan, startup, which you can write as two separate words or with a dash connecting them in between, workflow and many others" (transcript [00:03:34]; handout p. 5, «Strategie and concetti»: best practice(s), business plan, start(-)up, workflow, ecc.).
+**Opzione:** Strategy and concepts
+**Distrattori:**
+- Project and team management
+- Human resources
+
+**D:** ⚠️ Under which heading does lesson 21 list the English loanwords audit, briefing, call, check, feedback, report?
+**R:** "With regard to **communication and reporting** in business, we have loan words which are commonly used in Italian such as audit, briefing, call, check, feedback, report and many others" (transcript [00:03:52]; handout p. 5). Lesson 13 defined *audit*, in data management, as an exercise to determine compliance, and suggested "videochiamata" for *call*.
+**Opzione:** Communication and reporting
+**Distrattori:**
+- Marketing and sales
+- Strategy and concepts
+
+**D:** ⚠️ Which areas of the technical vocabulary of business English does lesson 21 illustrate, and with which terms?
+**R:** "Focusing now more on the **technical vocabulary** of business English, there are a number of areas which are covered, **including** those listed below" (transcript [00:04:49]; handout p. 5). **Accounting**: assets, break-even point, budget, capital, equity, liabilities ([00:05:04]–[00:05:52]); **management**: due diligence, incentive, monetize, shareholder, streamline ([00:06:04]–[00:06:52]); **operations and human resources**: digitalization, human resources, inventory, outsourcing, overheads, supply chain ([00:07:07]–[00:09:04]). ⚠️ The handout's names: «Contabilità», «Management e aspetti gestionali», «Operazioni aziendali e risorse umane» (p. 5). *Budget* and *outsourcing* are also loanwords, of marketing and sales and of human resources ([00:03:08]–[00:03:24]).
+**Opzione:** Accounting: assets, break-even point, budget, capital, equity, liabilities; management: due diligence, incentive, monetize, shareholder, streamline; operations and human resources: digitalization, human resources, inventory, outsourcing, overheads, supply chain.
+**Distrattori:**
+- Management: assets, break-even point, budget, capital, equity, liabilities; accounting: due diligence, incentive, monetize, shareholder, streamline; operations and human resources: digitalization, human resources, inventory, outsourcing, overheads, supply chain.
+- Very often, in Italian and in other languages, both in writing and in speaking; the areas are project and team management, marketing and sales, human resources, strategy and concepts, communication and reporting.
+- CEO: chief executive officer; CFO: chief financial officer; COO: chief operating officer; CTO: chief technology officer; HR: human resources; PR: public relations; HQ: headquarters; ROI: return on investment; VP: vice president.
+
+**D:** ⚠️ How does lesson 21 define assets, liabilities and equity?
+**R:** "**Assets**, which means **the items of value owned by a business** like real estate, machinery or equipment" (transcript [00:05:04]; handout p. 5: real estate, machinery and equipment). "**Liabilities**, which are **the financial commitments of a company**, like for instance **loans and mortgages**" ([00:05:52]; p. 5). "**Equity** is **the value of a business after deducting liabilities from assets**" ([00:05:46]; p. 5). ⚠️ Liabilities are deducted from assets, not the other way round. Lesson 13 defined assets as the resources that a business has available and controls that are expected to generate cash flow, liabilities as debts that a business has with others, equity as a company's net value, i.e. assets minus liabilities.
+**Opzione:** Assets: the items of value owned by a business, like real estate, machinery or equipment; liabilities: the financial commitments of a company, like loans and mortgages; equity: the value of a business after deducting liabilities from assets.
+**Distrattori:**
+- Assets: the items of value owned by a business, like real estate, machinery or equipment; liabilities: the financial commitments of a company, like loans and mortgages; equity: the value of a business after deducting assets from liabilities.
+- Budget: a financial plan for spending; capital: the money or other assets present in a business.
+- Inventory: the stock of goods that a company owns; overheads: ongoing expenses required to run a business, for example paying rent for premises and utilities such as electricity, water, gas.
+
+**D:** ⚠️ What is the break-even point, according to lesson 21?
+**R:** "**Break-even point** means **the level of sales** at which **total revenue equals**, corresponds to, **the costs that have been incurred**" (transcript [00:05:18]; handout p. 5: the level of sales at which total revenue equals costs). ⚠️ Equals, not exceeds.
+**Opzione:** The level of sales at which total revenue equals the costs that have been incurred.
+**Distrattori:**
+- The level of sales at which total revenue exceeds the costs that have been incurred.
+- An organizational activity devoted to the production, distribution and/or sale of goods or services to make profits.
+- The research and checks, for example on the assets and liabilities of a business, conducted before a business decision is made, like acquiring a company.
+
+**D:** ⚠️ How does lesson 21 define budget and capital?
+**R:** "**Budget**, as you know, here's another **loan word** which is frequently and commonly used in Italian, means **a financial plan for spending**" (transcript [00:05:30]; handout p. 5). "Then we have **capital**, **the money or other assets present in a business**" ([00:05:39]; p. 5). ⚠️ *Budget* is also among the loanwords of marketing and sales ([00:03:08]; p. 5).
+**Opzione:** Budget: a financial plan for spending; capital: the money or other assets present in a business.
+**Distrattori:**
+- Budget: the money or other assets present in a business; capital: a financial plan for spending.
+- Assets: the items of value owned by a business, like real estate, machinery or equipment; liabilities: the financial commitments of a company, like loans and mortgages; equity: the value of a business after deducting liabilities from assets.
+- Monetize, to convert opportunities into money, and streamline, to improve a process or an organization, increasing its efficiency, for example by eliminating redundancies.
+
+**D:** ⚠️ What is due diligence, according to lesson 21?
+**R:** "**Due diligence**. This refers to **the research and checks**, for example on the **assets and liabilities** of a business, which are conducted **before a business decision is made**, like for instance **acquiring a company**" (transcript [00:06:11]–[00:06:13]; handout p. 5). ⚠️ Before the decision, not after.
+**Opzione:** The research and checks, for example on the assets and liabilities of a business, conducted before a business decision is made, like acquiring a company.
+**Distrattori:**
+- The research and checks, for example on the assets and liabilities of a business, conducted after a business decision is made, like acquiring a company.
+- The set of organizations that contribute to producing and distributing a product throughout its stages, through to delivery to the final customer or client.
+- words or phrases in different languages that may seem equivalent due to formal superficial similarity
+
+**D:** How does lesson 21 define an incentive and a shareholder?
+**R:** "An **incentive** has to do with **the rewards** which are given **to motivate and recognize employees and partners** for their efforts or their achievements" (transcript [00:06:26]; handout p. 5: rewards to motivate and recognize employees and partners). "A **shareholder** is **a person who owns shares in a company**" ([00:06:46]; p. 5). Both are in the management area, with due diligence, monetize and streamline.
+**Opzione:** Incentive: the rewards given to motivate and recognize employees and partners for their efforts or achievements; shareholder: a person who owns shares in a company.
+**Distrattori:**
+- Incentive: the rewards given to motivate and recognize customers and clients for their loyalty; shareholder: a person who owns shares in a company.
+- Monetize, to convert opportunities into money, and streamline, to improve a process or an organization, increasing its efficiency, for example by eliminating redundancies.
+- Inventory: the stock of goods that a company owns; overheads: ongoing expenses required to run a business, for example paying rent for premises and utilities such as electricity, water, gas.
+
+**D:** ⚠️ Which two terms of the management area of lesson 21 are verbs, and what do they mean?
+**R:** "The verb **monetize**, this is a verb, means **to convert opportunities into money**" (transcript [00:06:38]; handout p. 5). "And to **streamline**, again a verb, means **to improve a process or an organization, increasing its efficiency**, for example, **by eliminating redundancies**" ([00:06:52]; p. 5). The other terms of the area, due diligence, incentive and shareholder, are nouns.
+**Opzione:** Monetize, to convert opportunities into money, and streamline, to improve a process or an organization, increasing its efficiency, for example by eliminating redundancies.
+**Distrattori:**
+- Monetize, to improve a process or an organization, increasing its efficiency, for example by eliminating redundancies, and streamline, to convert opportunities into money.
+- Incentive: the rewards given to motivate and recognize employees and partners for their efforts or achievements; shareholder: a person who owns shares in a company.
+- Budget: a financial plan for spending; capital: the money or other assets present in a business.
+
+**D:** ⚠️ What does human resources refer to, according to lesson 21?
+**R:** "**Human resources**, which is often abbreviated as **HR**, refers to **the team or the department of an organization**, for example a company, which is responsible for **hiring, for recruiting and for managing employees and staff**" (transcript [00:07:36]). ⚠️ The handout: responsible for **recruiting and managing employees** (p. 5). Human resources is also an area of the English loanwords ([00:03:24]), and HR is in the list of abbreviations and acronyms ([00:15:10]; p. 8). The handout's Activity 2 gives *human resources* and «risorse umane» as terms more or less similar to their Italian equivalents (p. 6).
+**Opzione:** The team or the department of an organization, for example a company, which is responsible for hiring, recruiting and managing employees and staff.
+**Distrattori:**
+- The team or the department of an organization, for example a company, which is responsible for managing its relationships with customers and clients.
+- Receiving goods or services from external suppliers: they do not originate from within the organization or the company, but are acquired from external sources.
+- The research and checks, for example on the assets and liabilities of a business, conducted before a business decision is made, like acquiring a company.
+
+**D:** ⚠️ What does outsourcing refer to, according to lesson 21?
+**R:** "**Outsourcing**, incidentally another term that is frequently used also in everyday common Italian, refers to **receiving goods or services from external suppliers**. So these goods or services **do not originate from within**, from inside the organization or the company, but they're **acquired from external sources**, from outside, from elsewhere" (transcript [00:08:02]–[00:08:14]; handout p. 6, which gives only the first sentence). ⚠️ *Outsourcing* is also a loanword of human resources ([00:03:24]; p. 5).
+**Opzione:** Receiving goods or services from external suppliers: they do not originate from within the organization or the company, but are acquired from external sources.
+**Distrattori:**
+- Receiving goods or services from internal departments: they originate from within the organization or the company, and are not acquired from external sources.
+- The set of organizations that contribute to producing and distributing a product throughout its stages, through to delivery to the final customer or client.
+- The level of sales at which total revenue equals the costs that have been incurred.
+
+**D:** ⚠️ How does lesson 21 define inventory and overheads?
+**R:** "**Inventory** refers to **the stock of goods that a company owns**" (transcript [00:07:55]; handout p. 6). "Next term is **overheads**, in the plural here. This refers to **ongoing expenses which are required to run a business**. For example, **paying rent for premises** for the actual building or rooms that are used by the company and **paying utilities** such as electricity, water, gas, depending on the type of operations" ([00:08:27]–[00:08:37]; p. 6: e.g. paying rent for premises and utilities). Only the lecturer names electricity, water and gas.
+**Opzione:** Inventory: the stock of goods that a company owns; overheads: ongoing expenses required to run a business, for example paying rent for premises and utilities such as electricity, water, gas.
+**Distrattori:**
+- Inventory: ongoing expenses required to run a business, for example paying rent for premises and utilities such as electricity, water, gas; overheads: the stock of goods that a company owns.
+- Assets: the items of value owned by a business, like real estate, machinery or equipment; liabilities: the financial commitments of a company, like loans and mortgages; equity: the value of a business after deducting liabilities from assets.
+- Incentive: the rewards given to motivate and recognize employees and partners for their efforts or achievements; shareholder: a person who owns shares in a company.
+
+**D:** What is a supply chain, according to lesson 21?
+**R:** "And next, at the bottom of the slide, we have **supply chain**. These are **two separate words** which are, however, **often used together**. ... This means **the set of organizations that contribute to producing and distributing a product** throughout its whole stages of production and distribution **through to delivery to the final customer or client**" (transcript [00:08:53]–[00:09:04]; handout p. 6, without the delivery to the final customer). Lesson 13: the series of organisations and activities involved in creating and delivering products or services.
+**Opzione:** The set of organizations that contribute to producing and distributing a product throughout its stages, through to delivery to the final customer or client.
+**Distrattori:**
+- The set of organizations that contribute to producing a product, but not to distributing it or delivering it to the final customer or client.
+- Receiving goods or services from external suppliers: they do not originate from within the organization or the company, but are acquired from external sources.
+- The level of sales at which total revenue equals the costs that have been incurred.
+
+**D:** ⚠️ How does lesson 21 define a business?
+**R:** "We can say that **a business** is **an organizational activity devoted to the production, distribution, and or sale of goods or services to make profits**. This last part is obviously **very important**" (transcript [00:09:23]–[00:09:36]; handout p. 6: an organisation or activity, which the transcript may have merged). "Businesses are free to organize their activities in whichever way they think is helpful **to meet customer needs** ... **in exchange for a payment**" ([00:09:39]; p. 6). "Businesses can range from **small, local operations** to **large, multinational corporations** and their activities can be part of **a profession, trade or similar activity**" ([00:09:54]; p. 6).
+**Opzione:** An organizational activity devoted to the production, distribution and/or sale of goods or services to make profits.
+**Distrattori:**
+- An organizational activity devoted to the production, distribution and/or sale of goods or services, without the aim of making profits.
+- A legal entity created to conduct business, legally separate from its owner or owners, which can own assets, incur debts, enter contracts and sue in its own name, with the owners having limited liability for its debts.
+- The team or the department of an organization, for example a company, which is responsible for hiring, recruiting and managing employees and staff.
+
+**D:** ⚠️ What is a company, and what does its legal separation from its owners allow, according to lesson 21?
+**R:** "**A company**, more specifically, is typically **a legal entity** which is created **to conduct business** which is **legally separate**, different **from its owner or owners**" (transcript [00:10:08]; handout p. 6). "This separation is very important because it allows the company to **own assets, incur debts, enter contracts and sue in its own name**, with the owners having **limited liability** for a company's debts" ([00:10:23]). ⚠️ The handout adds that the company can also **be sued**, and that the owners are liable only in a limited way for its debts and liabilities (p. 6).
+**Opzione:** A legal entity created to conduct business, legally separate from its owner or owners, which can own assets, incur debts, enter contracts and sue in its own name, with the owners having limited liability for its debts.
+**Distrattori:**
+- A legal entity created to conduct business, legally separate from its owner or owners, which can own assets, incur debts, enter contracts and sue in its own name, with the owners having unlimited liability for its debts.
+- The team or the department of an organization, for example a company, which is responsible for hiring, recruiting and managing employees and staff.
+- it is a set of clear universal laws and strict rules that indicate which words can be correctly used in specific written texts
+
+**D:** ⚠️ Which key characteristics of a business does lesson 21 list?
+**R:** "The key characteristics of a business include the following" (transcript [00:10:43]). **Customer focus**: "successful businesses are good at **meeting or occasionally and ideally exceeding customer needs** to **build loyalty**" ([00:10:48]; handout p. 6: meeting customer needs). **Goods and services**: "a business provides **tangible goods**, for example selling a car, or **intangible services**, for example consultancy" ([00:11:01]; p. 6). **Legal framework**: businesses "**must follow a set of rules and legal regulations**" that apply in the country where they are based or operate or in broader regions like the European Union ([00:11:15]; p. 6: regulations that apply e.g. to companies). **Profit**: "**profit is the primary goal** of a business and it must be generated ... for the business to be viable, to be successful" ([00:11:41]). ⚠️ The handout: the primary goal of a business is **typically** to generate profit (p. 7), and it speaks of the characteristics of a company. ⚠️ Goods are tangible, services intangible.
+**Opzione:** Customer focus, meeting or occasionally and ideally exceeding customer needs to build loyalty; goods and services, tangible goods or intangible services; legal framework, the rules and legal regulations businesses must follow; profit, the primary goal of a business.
+**Distrattori:**
+- Customer focus, meeting or occasionally and ideally exceeding customer needs to build loyalty; goods and services, intangible goods or tangible services; legal framework, the rules and legal regulations businesses must follow; profit, the primary goal of a business.
+- Precise language use, for example through technical vocabulary and specialised terminology, clear communication and a formal style.
+- It can boost morale and engagement, increase productivity and promote safety, starting from the psychological aspects of language use among colleagues, between a boss and employees, and with clients and customers.
+
+**D:** ⚠️ What is an abbreviation, strictly speaking, according to lesson 21, and which examples does it give?
+**R:** "**Strictly speaking**, let's start with a clarification of some basic notions. An abbreviation is **a shortened form of a longer word or phrase**, which is usually obtained **by truncating**, by cutting, **to a recognizable part**. For instance, **the beginning** or **a sufficiently clear selection of the relevant letters**" (transcript [00:12:20]–[00:12:37]; handout p. 8). Examples: ***Jan.*** for January, ***Thu.*** for Thursday, ***Inc.*** for Incorporated, ***Dr.*** for Doctor ([00:12:47], where the speech recognition writes "th" for *Thu.*; p. 8). ⚠️ It is the basis of question 3 of the test: *approx.* is a truncation, USA, FAQ and MBA are made of initial letters. Lesson 11 called the truncation of a word *clipping*.
+**Opzione:** A shortened form of a longer word or phrase, usually obtained by truncating it to a recognizable part, such as the beginning or a sufficiently clear selection of the relevant letters: Jan., Thu., Inc., Dr.
+**Distrattori:**
+- A shortened form of a longer word or phrase, formed by the sequence of its first letters and pronounced as a single word in its own right: Jan., Thu., Inc., Dr.
+- A word formed by the sequence of the first letters of a longer phrase or name, treated and pronounced as a single word in its own right: OPEC, NATO, ATM.
+- the base form of a word, from which its conjugated or inflected forms are derived
+
+**D:** ⚠️ What is an acronym, strictly speaking, according to lesson 21, and which examples does it give?
+**R:** "If we want to be precise, an acronym, **by contrast**, is formed by **the sequence of the first letters of a longer phrase or name** that is **treated and pronounced as a single word in its own right**" (transcript [00:13:07]; handout p. 8). Examples: ***OPEC***, from the Organization of the Petroleum Exporting Countries; ***NATO***, from North Atlantic Treaty Organization, "usually pronounced as one word"; ***ATM***, from automated teller machine, the cash point ([00:13:23]–[00:13:47]; p. 8, where ATM is the Italian «bancomat»). Lesson 11 grouped acronyms and initialisms together (FAQ, laser, CEO, UFO). Questions 3 and 4 of the test.
+**Opzione:** A word formed by the sequence of the first letters of a longer phrase or name, treated and pronounced as a single word in its own right: OPEC, NATO, ATM.
+**Distrattori:**
+- A shortened form of a longer phrase or name, obtained by truncating it to a recognizable part, such as its beginning: OPEC, NATO, ATM.
+- A shortened form of a longer word or phrase, usually obtained by truncating it to a recognizable part, such as the beginning or a sufficiently clear selection of the relevant letters: Jan., Thu., Inc., Dr.
+- the tendencies of grammatical configurations of vocabulary
+
+**D:** ⚠️ What do CEO, CFO, COO, CTO, HR, PR, HQ, ROI and VP stand for, according to lesson 21?
+**R:** "**CEO** stands for **Chief Executive Officer**. Somehow similarly, **CFO** corresponds to **Chief Financial Officer**. **COO** means **Chief Operating Officer**. And **CTO** stands for **Chief Technology Officer**" (transcript [00:14:32]–[00:14:51]; handout p. 8). "These usually are **very senior important roles** within a company or an organization that **work together to provide the overall leadership**" ([00:14:56]; only in the lecture): the *C-suite* of lesson 13. "And then you have **HR**, human resources. **PR**, public relations. **HQ** stands for headquarters, ... the main offices. ... And then you have **ROI**, return on investment. And from this slide, **VP**, Vice President" ([00:15:10]–[00:15:32]; p. 8). ROI is the key of question 4 of the test.
+**Opzione:** CEO: chief executive officer; CFO: chief financial officer; COO: chief operating officer; CTO: chief technology officer; HR: human resources; PR: public relations; HQ: headquarters; ROI: return on investment; VP: vice president.
+**Distrattori:**
+- CEO: chief executive officer; CFO: chief operating officer; COO: chief financial officer; CTO: chief technology officer; HR: human resources; PR: public relations; HQ: headquarters; ROI: return on investment; VP: vice president.
+- SMB stands for small to medium business and SME for small to medium enterprise; many acronyms, treated as words in their own right, can also be pluralized, as in SMEs.
+- A word formed by the sequence of the first letters of a longer phrase or name, treated and pronounced as a single word in its own right: OPEC, NATO, ATM.
+
+**D:** ⚠️ What do AP, AR, CPA, EBITDA, IPO, KPI, M&A, P&L, SMB and SME stand for, according to lesson 21?
+**R:** "**AP** stands for **Accounts Payable**. **AR** for **Accounts Receivable**. **CPA** is for **Certified Public Accountant**, so a professional figure that is very important in business. Then you have **EBITDA** ... That stands for **Earnings Before Interest, Taxes, Depreciation and Amortization**. ... Then we have **IPO**, **Initial Public Offering**. **KPI** stands for **Key Performance Indicator**. **M&A** is for **Mergers and Acquisitions**. **P&L**, **Profit and Loss**. **SMB**, **small to medium business** and **SME**, quite similar, **small to medium enterprise**" (transcript [00:16:13]–[00:17:12], where the speech recognition writes "P&" for *P&L*; handout p. 8–9). EBITDA "can also be pronounced" as a word, "although it's a bit of a mouthful" ([00:16:29]).
+**Opzione:** AP: accounts payable; AR: accounts receivable; CPA: certified public accountant; EBITDA: earnings before interest, taxes, depreciation and amortization; IPO: initial public offering; KPI: key performance indicator; M&A: mergers and acquisitions; P&L: profit and loss; SMB: small to medium business; SME: small to medium enterprise.
+**Distrattori:**
+- AP: accounts receivable; AR: accounts payable; CPA: certified public accountant; EBITDA: earnings before interest, taxes, depreciation and amortization; IPO: initial public offering; KPI: key performance indicator; M&A: mergers and acquisitions; P&L: profit and loss; SMB: small to medium business; SME: small to medium enterprise.
+- CEO: chief executive officer; CFO: chief financial officer; COO: chief operating officer; CTO: chief technology officer; HR: human resources; PR: public relations; HQ: headquarters; ROI: return on investment; VP: vice president.
+- SMB stands for small to medium business and SME for small to medium enterprise; many acronyms, treated as words in their own right, can also be pluralized, as in SMEs.
+
+**D:** ⚠️ What do ACCT, BD, B2B, B2C, CRM, CSR, EPS, MD, QC and QE stand for, according to lesson 21?
+**R:** "Moving on, we have **ACCT**, which is a common **abbreviation** for **account**. **BD** stands for **business development**. **B2B**, **business to business**. **B2C**, **business to customer**. **CRM** stands for **customer relationship management**. **CSR**, **corporate social responsibility**. **EPS**, **Earnings Per Share**. **MD**, **Marketing Director**. **QC**, **Quality Control**. **QE**, **Quantitative Easing**" (transcript [00:17:58]–[00:18:20]; handout p. 9). ⚠️ The handout writes B2C: Business to **Consumer**. ⚠️ MD is the **marketing** director in the lesson.
+**Opzione:** ACCT: account; BD: business development; B2B: business to business; B2C: business to customer or consumer; CRM: customer relationship management; CSR: corporate social responsibility; EPS: earnings per share; MD: marketing director; QC: quality control; QE: quantitative easing.
+**Distrattori:**
+- ACCT: account; BD: business development; B2B: business to business; B2C: business to customer or consumer; CRM: corporate social responsibility; CSR: customer relationship management; EPS: earnings per share; MD: marketing director; QC: quality control; QE: quantitative easing.
+- A shortened form of a longer word or phrase, usually obtained by truncating it to a recognizable part, such as the beginning or a sufficiently clear selection of the relevant letters: Jan., Thu., Inc., Dr.
+- the typical collocates are not from the same semantic field
+
+**D:** ⚠️ What do SMB and SME stand for, and can acronyms like these be used in the plural, according to lesson 21?
+**R:** "**SMB**, **small to medium business** and **SME**, quite similar, **small to medium enterprise**" (transcript [00:17:12]; handout p. 9). "Of course, **many of these acronyms can also be used in the plural**." *SMEs*, with the -s at the end, stands for small to medium enterprises: "bear in mind that some of these acronyms, **since they're treated as words in their own right**, can be **pluralized** to indicate a group, a number, several of those items" ([00:17:19]–[00:17:58]; only in the lecture).
+**Opzione:** SMB stands for small to medium business and SME for small to medium enterprise; many acronyms, treated as words in their own right, can also be pluralized, as in SMEs.
+**Distrattori:**
+- SMB stands for small to medium business and SME for small to medium enterprise; acronyms are made of initial letters, so they can never be pluralized.
+- Precise language use, for example through technical vocabulary and specialised terminology, clear communication and a formal style.
+- it concerns the emotional response that some word combinations evoke
+
+**D:** Which business English texts does lesson 21 present, and how?
+**R:** The lecturer shows three texts, **Marketing trends**, **Negotiating** and **Change management**, each "a **slightly reduced, slightly adapted version** of genuine, real text from Business English", with the source at the bottom (transcript [00:19:21]–[00:19:36]; handout p. 9–10: texts of post-intermediate difficulty, from the British Council's LearnEnglish website). He reads the first two "at a normal speed" for the **pronunciation** of words and the **intonation** of sentences ([00:19:50]). "This third text is actually a **transcript from an audio clip**. So **I'm not going to read it out**": students can listen to the original recording ([00:21:59]–[00:22:21]). Text 1: Forbes reports that **72%** of Instagram users have bought something when using the app and **70%** of Pinterest users use the platform to find new and interesting products ([00:20:09]; p. 10).
+**Opzione:** Marketing trends, Negotiating and Change management, slightly reduced and adapted versions of genuine texts, read out for pronunciation and intonation; the third, taken from an audio clip, is not read out.
+**Distrattori:**
+- Marketing trends, Negotiating and Change management, slightly reduced and adapted versions of genuine texts, read out for pronunciation and intonation; the first, taken from an audio clip, is not read out.
+- Very often, in Italian and in other languages, both in writing and in speaking; the areas are project and team management, marketing and sales, human resources, strategy and concepts, communication and reporting.
+- That meaning is created by combining words phraseologically, and not by looking at individual words taken one by one in isolation.
+
+**D:** ⚠️ How does lesson 21 define non-sexist and inclusive language?
+**R:** "This refers to language that **avoids bias, stereotypes or assumptions about a person's gender identity**, using terms and pronouns to refer to people in a way that **respects all genders** and **does not exclude or discriminate against individuals or groups**" (transcript [00:23:16]; handout p. 11, as the definition of non-sexist language). ⚠️ Individuals **and** groups: option C of question 5 of the test ("accepting bias only against individuals, but not against groups") restricts the scope. "The basic principles apply also to Italian as well as virtually to any other language" ([00:24:06]).
+**Opzione:** Language that avoids bias, stereotypes or assumptions about a person's gender identity, using terms and pronouns in a way that respects all genders and does not exclude or discriminate against individuals or groups.
+**Distrattori:**
+- Language that avoids bias, stereotypes or assumptions about a person's gender identity, using terms and pronouns in a way that respects all genders and does not discriminate against individuals, although it may exclude groups.
+- It can boost morale and engagement, increase productivity and promote safety, starting from the psychological aspects of language use among colleagues, between a boss and employees, and with clients and customers.
+- The implicit and connotative meanings that words encode, beyond their dictionary definitions, and the reactions that their use elicits through their typical contexts of use, crucially via their collocates.
+
+**D:** ⚠️ What is inclusive language free from, and what else is it called, according to lesson 21?
+**R:** "Inclusive language is **free from words, phrases or tones** that convey **prejudice, stereotypes or discrimination** against **particular individuals or entire groups**. It is also a type of language that does not, **whether it's deliberately or inadvertently**, **exclude people from being seen as part of a group**. For these reasons, inclusive language is sometimes also called **non-discriminatory language**" (transcript [00:23:35]–[00:23:59]; handout p. 11, which gives a company's workforce as an example of a group).
+**Opzione:** Words, phrases or tones that convey prejudice, stereotypes or discrimination against particular individuals or entire groups; it does not, deliberately or inadvertently, exclude people from being seen as part of a group, and is also called non-discriminatory language.
+**Distrattori:**
+- Words, phrases or tones that convey prejudice, stereotypes or discrimination against particular individuals or entire groups; it does not deliberately exclude people from being seen as part of a group, though it may do so inadvertently, and is also called non-discriminatory language.
+- Marketing trends, Negotiating and Change management, slightly reduced and adapted versions of genuine texts, read out for pronunciation and intonation; the third, taken from an audio clip, is not read out.
+- An organizational activity devoted to the production, distribution and/or sale of goods or services to make profits.
+
+**D:** ⚠️ How can sexist language be recognized, according to lesson 21?
+**R:** "Sexist language can be recognized by the use of **words, terms, or phrases that exclude one sex or specific gender identities** and **suggest that one sex is superior** or even better than the other, **to reinforce stereotypes** or **unnecessarily call attention to gender**" (transcript [00:24:29]–[00:24:43]; handout p. 11). "This typically happens with the use of **generic male pronouns or adjectives** like **he, him, his** in English, when referring in fact to a general, undetermined person, or when using **gendered job titles** like **policeman** as opposed to **police officer**" ([00:24:52]; p. 11), and with language that limits roles through stereotyped descriptions: adjectives such as ***bubbly*** or ***emotional*** for women, and the assumption that men are naturally ***aggressive*** or ***logical*** ([00:25:10]–[00:25:23]). ⚠️ The handout: aggressive or **rational** (p. 11).
+**Opzione:** Words, terms or phrases that exclude one sex or specific gender identities, suggest that one sex is superior, reinforce stereotypes or unnecessarily call attention to gender: generic male pronouns or adjectives like he, him, his, gendered job titles like policeman, stereotyped adjectives like bubbly or emotional for women.
+**Distrattori:**
+- Words, terms or phrases that exclude one sex or specific gender identities, suggest that one sex is superior, reinforce stereotypes or unnecessarily call attention to gender: gender-neutral pronouns or adjectives like they, them, their, gendered job titles like policeman, stereotyped adjectives like bubbly or emotional for women.
+- Language that avoids bias, stereotypes or assumptions about a person's gender identity, using terms and pronouns in a way that respects all genders and does not exclude or discriminate against individuals or groups.
+- it is closely linked to the concept of coselectional implication
+
+**D:** ⚠️ Which three guidelines does lesson 21 give to promote inclusive and respectful language?
+**R:** "A few simple guidelines can be followed to promote the use of inclusive or at least more inclusive and respectful language in English" (transcript [00:25:48], where the speech recognition writes "respective"; handout p. 12). 1. "One can **avoid calling attention to gender when it's not necessary**. For example, by using **the doctor** as opposed to **the female doctor**" ([00:25:58]–[00:26:03]). 2. "The use of **gender-neutral pronouns and adjectives** is very important, like **his or her, they, them or their**, to refer to unspecified persons" ([00:26:13]): *the student must submit his or her assignment*, or *students must submit their assignments* ([00:26:25]–[00:26:46]). 3. "You can also use **gender-neutral terms**": instead of **manpower**, **workforce** and **staff** or **personnel** or **collaborators** ([00:26:55]–[00:27:02]). ⚠️ The handout's second guideline says **nouns**, pronouns and adjectives (p. 12), like the key of question 5 of the test.
+**Opzione:** Avoid calling attention to gender when it's not necessary, as in the doctor rather than the female doctor; use gender-neutral pronouns and adjectives like his or her, they, them, their; use gender-neutral terms like workforce, staff, personnel or collaborators instead of manpower.
+**Distrattori:**
+- Avoid calling attention to gender when it's not necessary, as in the doctor rather than the female doctor; use generic male pronouns and adjectives like he, him, his; use gender-neutral terms like workforce, staff, personnel or collaborators instead of manpower.
+- it is relevant only to English, but not to Italian or other languages
+- A legal entity created to conduct business, legally separate from its owner or owners, which can own assets, incur debts, enter contracts and sue in its own name, with the owners having limited liability for its debts.
+
+**D:** ⚠️ Which benefits of inclusive and respectful language in the workplace does lesson 21 name?
+**R:** "Consistently and naturally using inclusive and respectful language is important in professional and business environments because it creates **a sense of belonging, a sense of community** which can increase **employee engagement, satisfaction and productivity**" (transcript [00:27:21], where the speech recognition writes "respective"; handout p. 12). It "helps to create **a more cohesive and relaxed work environment** by **reducing bias and stereotypes** and by **preventing discrimination**, so that all employees of a company feel **equally valued and considered**" ([00:27:43]; p. 12). "Among other benefits, ... can **boost**, can help **morale and engagement**, **increase productivity** and **promote safety**, starting from the **psychological aspects** that relate to language use among colleagues, between a boss and the people who work for him or her, and among employees and clients and customers" ([00:28:02]). ⚠️ The handout: promoting **a culture of safety, respect and inclusion** (p. 12).
+**Opzione:** It can boost morale and engagement, increase productivity and promote safety, starting from the psychological aspects of language use among colleagues, between a boss and employees, and with clients and customers.
+**Distrattori:**
+- It can boost morale and engagement, increase productivity and promote safety, but only in language use among colleagues, not between a boss and employees or with clients and customers.
+- Language that avoids bias, stereotypes or assumptions about a person's gender identity, using terms and pronouns in a way that respects all genders and does not exclude or discriminate against individuals or groups.
+- The part of technical and specialised English used in professional and work situations related to activities such as commerce, trade, the production and sale of goods and the service industry.
+
+**D:** ⚠️ According to the self-assessment test of lesson 21 (question 1), which elements are specific components of business English?
+**R:** **"Technical vocabulary and specialized terms"**: "in Business English in particular, precise language use, for example through **technical vocabulary and specialised terminology**, clear communication and a formal style are regarded as particularly important" (transcript [00:01:07]; handout p. 4). Business terminology includes specialized vocabulary used in professional settings ([00:01:30]; p. 4). ⚠️ D, "informal style and slang", **reverses** the formal style (the handout: tendentially formal). A (punctuation and capitalization) and B (accent and dialect) are not in the lesson.
+**Opzione:** technical vocabulary and specialized terms
+**Distrattori:**
+- punctuation and capitalization
+- accent and dialect
+- informal style and slang
+
+**D:** ⚠️ According to the self-assessment test of lesson 21 (question 2), which statement is correct in relation to business language?
+**R:** **"Italian borrows many terms from English"**: "English loanwords are very often used in business communication in Italian as well indeed in other languages, ... both in writing and in orality or in speaking" (transcript [00:02:37]; handout p. 4–5), with five areas of examples, from *deadline* to *report* ([00:02:56]–[00:03:52]; p. 5). ⚠️ The three distractors are **absolute claims**. C contradicts the presentations and negotiations of business English ([00:00:40]; p. 4) and the use of loanwords in speaking. B: the handout's Activity 2 speaks of terms **more or less similar** to their Italian equivalents, such as *human resources* and «risorse umane» (p. 6). A has no support in the lesson.
+**Opzione:** Italian borrows many terms from English
+**Distrattori:**
+- punctuation is not used at all when writing business-related documents
+- all specialized terminology is identical between Italian and English
+- there are no oral/spoken communicative situations in which business language is used
+
+**D:** ⚠️ According to the self-assessment test of lesson 21 (question 3), which one, strictly speaking, is an abbreviation and not an acronym: approx., USA, FAQ or MBA?
+**R:** **"approx."**: "an abbreviation is a shortened form of a longer word or phrase, which is usually obtained **by truncating**, by cutting, to a recognizable part. For instance, the beginning or a sufficiently clear selection of the relevant letters" (transcript [00:12:25]–[00:12:37]; handout p. 8), like *Jan.*, *Thu.*, *Inc.*, *Dr.* ([00:12:47]; p. 8). "An acronym, by contrast, is formed by the sequence of **the first letters** of a longer phrase or name" ([00:13:07]; p. 8): USA, FAQ and MBA are made of initial letters. ⚠️ *Approx.* is not among the lesson's examples: the key follows from the definitions. The lesson counts *ATM*, spelled letter by letter, among acronyms, so the question tests truncation against initial letters, not pronunciation. FAQ comes from lesson 11 (acronyms and initialisms).
+**Opzione:** approx.
+**Distrattori:**
+- USA
+- FAQ
+- MBA
+
+**D:** ⚠️ According to the self-assessment test of lesson 21 (question 4), what does the shortened form ROI stand for in business English?
+**R:** **"Return On Investment"**: "and then you have ROI, return on investment" (transcript [00:15:27]; handout p. 8), in the list of common abbreviations and acronyms of business English. Lesson 13 had already given ROI or RoI as the short form of *return on investment*. The three distractors are invented expansions with the same initials R-O-I, absent from the materials.
+**Opzione:** Return On Investment
+**Distrattori:**
+- Rest On Ice
+- Resuming Operations Immediately
+- Renting Out Industry
+
+**D:** ⚠️ According to the self-assessment test of lesson 21 (question 5), how can sexist language be avoided in English?
+**R:** **"Not using generic male nouns, pronouns or adjectives when referring to mixed groups of men and women"**: sexist language "typically happens with the use of **generic male pronouns or adjectives** like he, him, his in English, when referring in fact to a general, undetermined person" (transcript [00:24:52]; handout p. 11); one guideline is "the use of **gender-neutral pronouns and adjectives** ..., like his or her, they, them or their, to refer to unspecified persons" ([00:26:13]; p. 12). ⚠️ *Nouns* is in the handout's guideline (nouns, pronouns and adjectives, p. 12), not in the lecture. A reverses the definition: inclusive language avoids stereotypes ([00:23:16]; p. 11). C **restricts the scope**: non-sexist language does not discriminate against individuals **or groups** ([00:23:16]–[00:23:35]; p. 11). D: adverbs are never mentioned.
+**Opzione:** not using generic male nouns, pronouns or adjectives when referring to mixed groups of men and women
+**Distrattori:**
+- referring to stereotypes that everybody recognizes
+- accepting bias only against individuals, but not against groups
+- limiting the use of adverbs
