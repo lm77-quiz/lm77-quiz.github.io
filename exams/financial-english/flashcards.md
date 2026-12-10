@@ -6436,3 +6436,333 @@
 - referring to stereotypes that everybody recognizes
 - accepting bias only against individuals, but not against groups
 - limiting the use of adverbs
+
+## Lezione 22 — The terminology of English for finance and banking
+
+**D:** ⚠️ Why is English recognized as the language of global finance, and why is knowledge of specialized financial terminology essential, according to lesson 22?
+**R:** "Starting from finance, English is recognized as **the language of global finance**, from **top quality financial news** to **international market analysis reports**. Therefore, knowledge of **specialized financial terminology** is essential to **manage information, data, reports** and especially to **understand trends with accuracy and confidence**" (transcript [00:00:24]–[00:00:35]; handout p. 4: from the best sources of information on finance to the reports with analyses of international markets; in an accurate and reliable way). "For **business owners, financial analysts, consultants and investors**, knowledge of financial English is crucial to operate successfully on international markets" ([00:00:50]; p. 4). Financial English is "the international language of global business" ([00:01:02]; the handout: of global exchanges).
+**Opzione:** English is the language of global finance, from top quality financial news to international market analysis reports; knowledge of specialized financial terminology is essential to manage information, data, reports and to understand trends with accuracy and confidence.
+**Distrattori:**
+- English is the language of global finance, but only for international market analysis reports, not for financial news; knowledge of specialized financial terminology is essential to manage information, data, reports and to understand trends with accuracy and confidence.
+- Italian borrows many terms from English
+- technical vocabulary and specialized terms
+
+**D:** ⚠️ For which professional documents and activities is knowledge of English financial terminology necessary, according to lesson 22?
+**R:** "This knowledge is necessary for **high-quality professional documents** like **audit reports, business proposals, financial analysis**, and also to give **effective oral presentations and talks**, whether it's to clients, customers, colleagues..." (transcript [00:01:56]; handout p. 4: important for high-quality professional documents, for example audit reports, business proposals, financial analyses, and to give presentations and public speeches with confidence). An open list. Knowledge of English financial terminology "is essential for **career growth**, enabling professionals to **negotiate, make better decisions** and be **successful operators on challenging markets**" ([00:01:41]; p. 4).
+**Opzione:** High-quality professional documents like audit reports, business proposals, financial analysis, and effective oral presentations and talks.
+**Distrattori:**
+- High-quality professional documents like audit reports, business proposals, financial analysis, but not oral presentations and talks.
+- Benchmark, bond, broker, business plan, cash flow, corporate, default, offshoring, outlook, rating, spread, trader, in alphabetical order.
+- technical vocabulary and specialized terms
+
+**D:** ⚠️ Why is English crucial in the banking sector, and what does proficiency in English allow banking professionals to do, according to lesson 22?
+**R:** "English is the language of international finance and it is also **crucial in the banking sector** for **global communication, international transactions and worldwide customer service**" (transcript [00:02:26]; handout p. 4). "Proficiency in English allows professionals to **effectively communicate with international clients and partners**, **understand global financial regulations and trends**, and **access up-to-date information** related to the banking sector, which is essential for **job security and career advancement** in a globalized market" ([00:02:43]; p. 4). Large banks use English to communicate with multinational partners and conduct international transactions, and it is the language for negotiating contracts and deals ([00:03:04]–[00:03:13]; p. 4).
+**Opzione:** For global communication, international transactions and worldwide customer service; it allows them to communicate with international clients and partners, understand global financial regulations and trends, and access up-to-date information.
+**Distrattori:**
+- For global communication and international transactions, but not for customer service; it allows them to communicate with international clients and partners, understand global financial regulations and trends, and access up-to-date information.
+- A risk management strategy that involves spreading investments across different types of assets to reduce uncertainty.
+- words or phrases in different languages that may seem equivalent due to formal superficial similarity
+
+**D:** ⚠️ What do strong English skills offer professionals in a highly competitive banking sector, and how is the ability to communicate effectively in English seen, according to lesson 22?
+**R:** "In a **highly competitive** banking sector, strong English skills give professionals **great advantages**, offering opportunities to **work for and with banks in several countries** around the whole world, dealing with **a large variety of employers, clients and projects**" (transcript [00:03:29]; handout p. 4). "The ability to communicate effectively in English is seen as **a sign of professionalism** in Italy, in Europe, as well as beyond, abroad, throughout the whole world, and is essential for good, successful interactions with international clients" ([00:03:49]). ⚠️ The handout: a sign of professionalism **both in Italy and abroad** (p. 5). English also keeps banking professionals constantly up to date with global financial news, market trends and international regulations ([00:04:06]; p. 5).
+**Opzione:** Opportunities to work for and with banks in several countries, with a large variety of employers, clients and projects; the ability to communicate effectively in English is seen as a sign of professionalism in Italy and abroad.
+**Distrattori:**
+- Opportunities to work for and with banks in several countries, with a large variety of employers, clients and projects; the ability to communicate effectively in English is seen as a sign of professionalism abroad, but not in Italy.
+- Italian borrows many terms from English
+- it concerns the emotional response that some word combinations evoke
+
+**D:** ⚠️ Which English loanwords of finance and banking used in Italian does lesson 22 read out, and in which order?
+**R:** "Now we look at some **loan words** which are used in Italian but are originally coming, they're taken from English, which relate to the **finance and banking sectors**" (transcript [00:04:23]; handout p. 5: permanent lexical loans taken in by Italian and other languages). "I'll read them out from top to bottom": **benchmark, bond, broker, business plan, cash flow, corporate, default, offshoring, outlook, rating, spread, trader** ([00:05:17]–[00:05:41]; p. 5, same order). "I usually put them **in alphabetical order** from top to bottom" ([00:05:42]). If unsure about any of them, "look them up" in monolingual and bilingual dictionaries and glossaries, to make them part of your **active vocabulary**, which you can not only recognize but also use when writing or speaking ([00:04:42]–[00:05:04]; only in the lecture). ⚠️ *Broker*, *business plan* and *cash flow* were also loanwords of lesson 21; *bond* is also a technical term of finance.
+**Opzione:** Benchmark, bond, broker, business plan, cash flow, corporate, default, offshoring, outlook, rating, spread, trader, in alphabetical order.
+**Distrattori:**
+- Benchmark, bond, broker, business plan, cash flow, corporate, default, offshoring, outlook, rating, spread, target, in alphabetical order.
+- Assets, balance sheet, bond, capital, cash flow statement, diversification, equity, financial statement, Gross Domestic Product, hedge fund, income statement, initial public offering, interest rate, liability, portfolio, volatility, yield.
+- GP: gross profit; GSV: gross sales value; HF: hedge fund; JV: joint venture; LTV: loan to value; PAT: profit after tax; PBT: profit before tax; VAT: value added tax; VC: venture capital.
+
+**D:** ⚠️ Which terms does lesson 22 list as the technical vocabulary of finance, in order?
+**R:** "Now let's focus a bit more on the **technical vocabulary of finance**" (transcript [00:05:57]; handout p. 5–6, in alphabetical order): **assets, balance sheet, bond, capital, cash flow statement** ([00:06:11]–[00:06:52]), then "some more specialized terminology of finance" ([00:07:06]): **diversification, equity, financial statement, Gross Domestic Product, hedge fund, income statement, initial public offering, interest rate, liability, portfolio, volatility, yield** ([00:07:10]–[00:09:26]). ⚠️ *Interest rate* is a term of finance, *interest* a term of banking; *overdraft* is a term of banking ([00:10:19]–[00:10:37]; p. 6–7).
+**Opzione:** Assets, balance sheet, bond, capital, cash flow statement, diversification, equity, financial statement, Gross Domestic Product, hedge fund, income statement, initial public offering, interest rate, liability, portfolio, volatility, yield.
+**Distrattori:**
+- Assets, balance sheet, bond, capital, cash flow statement, diversification, equity, financial statement, Gross Domestic Product, hedge fund, income statement, initial public offering, interest rate, liability, overdraft, volatility, yield.
+- Account balance, collateral, credit, debit, deposit, direct deposit, interest, loan, overdraft, reserve requirement, revolving credit, transfer, standing order, wire transfer, withdrawal.
+- Benchmark, bond, broker, business plan, cash flow, corporate, default, offshoring, outlook, rating, spread, trader, in alphabetical order.
+
+**D:** ⚠️ Which terms does lesson 22 list as the technical vocabulary of banking, in order?
+**R:** "Moving on now to the **technical vocabulary of banking**" (transcript [00:09:36]; handout p. 6–7): **account balance, collateral, credit, debit, deposit, direct deposit, interest, loan, overdraft, reserve requirement, revolving credit, transfer, standing order, wire transfer, withdrawal** ([00:09:36]–[00:11:32]). ⚠️ Both sources put *transfer* before *standing order*, outside the alphabetical order. *Interest* belongs to banking, *interest rate* to finance ([00:08:37]; p. 6).
+**Opzione:** Account balance, collateral, credit, debit, deposit, direct deposit, interest, loan, overdraft, reserve requirement, revolving credit, transfer, standing order, wire transfer, withdrawal.
+**Distrattori:**
+- Account balance, collateral, credit, debit, deposit, direct deposit, interest rate, loan, overdraft, reserve requirement, revolving credit, transfer, standing order, wire transfer, withdrawal.
+- Assets, balance sheet, bond, capital, cash flow statement, diversification, equity, financial statement, Gross Domestic Product, hedge fund, income statement, initial public offering, interest rate, liability, portfolio, volatility, yield.
+- GP: gross profit; GSV: gross sales value; HF: hedge fund; JV: joint venture; LTV: loan to value; PAT: profit after tax; PBT: profit before tax; VAT: value added tax; VC: venture capital.
+
+**D:** ⚠️ How does lesson 22 define assets and a balance sheet?
+**R:** "First up is **assets**. This refers to **resources with economic value**, for example **cash or equipment**. **Balance sheet**. This is **the summary of a company's assets, liabilities and equity at a specific point in time**" (transcript [00:06:11]–[00:06:21]; handout p. 5). ⚠️ At a point in time: the income statement and the cash flow statement cover a period ([00:06:52], [00:08:18]). Lesson 21 defined assets as the items of value owned by a business, like real estate, machinery or equipment.
+**Opzione:** Assets: resources with economic value, for example cash or equipment; balance sheet: the summary of a company's assets, liabilities and equity at a specific point in time.
+**Distrattori:**
+- Assets: resources with economic value, for example cash or equipment; balance sheet: the summary of a company's assets, liabilities and equity over a specific period of time.
+- Equity: the residual interest in the assets of an entity after deducting liabilities, such as the ownership stake in a company; liability: a company's financial obligation to outside parties, typically a loan.
+- Volatility: a measure of the dispersion of returns for a given security or market index; yield: the income return on an investment, such as the interest on a bond or dividend on a stock.
+
+**D:** ⚠️ What is a bond, according to lesson 22?
+**R:** "A **bond** is **a debt instrument** where **an investor loans money to an entity**, like for example **a government or a corporation**, for **a defined period of time** with **a fixed interest rate**" (transcript [00:06:29]; handout p. 5). ⚠️ The investor lends to the entity: distractor A of question 1 of the test ("a form of lending money to a public investor") reverses the roles. *Bond* is also one of the English loanwords used in Italian ([00:05:21]; p. 5).
+**Opzione:** A debt instrument where an investor loans money to an entity, like a government or a corporation, for a defined period of time with a fixed interest rate.
+**Distrattori:**
+- A debt instrument where an entity, like a government or a corporation, loans money to an investor for a defined period of time with a fixed interest rate.
+- A risk management strategy that involves spreading investments across different types of assets to reduce uncertainty.
+- Interest: a charge for borrowing money or a payment for saving money; loan: money lent by a bank that must be repaid over an agreed period of time, usually with interest.
+
+**D:** ⚠️ How does lesson 22 define a financial statement, an income statement and a cash flow statement?
+**R:** "A **financial statement** is **a record of a company's overall financial activities**, including **balance sheet, income statement and cash flow statement**" (transcript [00:07:35]; handout p. 6). "**Income statement** is **a report showing a company's revenues, expenses and profits or losses** over a specific period of time" ([00:08:18]; p. 6: over a specific period). "**Cash flow statements** are **reports on the sources and uses of cash** by an organization over a certain period of time" ([00:06:52]; p. 5: over a period of time). ⚠️ The balance sheet is a summary at a specific point in time ([00:06:21]).
+**Opzione:** Financial statement: a record of a company's overall financial activities, including balance sheet, income statement and cash flow statement; income statement: a report showing a company's revenues, expenses and profits or losses over a specific period; cash flow statement: reports on the sources and uses of cash by an organization over a period of time.
+**Distrattori:**
+- Financial statement: a record of a company's overall financial activities, including balance sheet, income statement and cash flow statement; income statement: a report showing a company's revenues, expenses and profits or losses at a specific point in time; cash flow statement: reports on the sources and uses of cash by an organization over a period of time.
+- Assets: resources with economic value, for example cash or equipment; balance sheet: the summary of a company's assets, liabilities and equity at a specific point in time.
+- Hedge fund: an investment fund that trades in assets and can use complex trading, portfolio construction and risk management to improve performance; portfolio: a collection of investments such as stocks, bonds and other securities.
+
+**D:** ⚠️ What is diversification, according to lesson 22?
+**R:** "When we talk about **diversification**, we refer to **a risk management strategy** that involves **spreading investments across different types of assets** to **reduce uncertainty**" (transcript [00:07:10]; handout p. 6).
+**Opzione:** A risk management strategy that involves spreading investments across different types of assets to reduce uncertainty.
+**Distrattori:**
+- A risk management strategy that involves concentrating investments in a single type of asset to reduce uncertainty.
+- A debt instrument where an investor loans money to an entity, like a government or a corporation, for a defined period of time with a fixed interest rate.
+- a lemma and a set of semantically connected words
+
+**D:** ⚠️ How does lesson 22 define equity and a liability?
+**R:** "**Equity** concerns **the residual interest in the assets of an entity after deducting liabilities**, **such as** the **ownership stake** in a company" (transcript [00:07:23]; handout p. 6: i.e. the ownership stake). "**Liability** means **a company's financial obligation to outside parties**, **typically** a loan" ([00:08:48]; p. 6: e.g. a loan). ⚠️ Liabilities are deducted from assets. Lesson 21: equity as the value of a business after deducting liabilities from assets, liabilities as the financial commitments of a company, like loans and mortgages; lesson 13: equity as a company's net value, assets minus liabilities.
+**Opzione:** Equity: the residual interest in the assets of an entity after deducting liabilities, such as the ownership stake in a company; liability: a company's financial obligation to outside parties, typically a loan.
+**Distrattori:**
+- Equity: the residual interest in the liabilities of an entity after deducting assets, such as the ownership stake in a company; liability: a company's financial obligation to outside parties, typically a loan.
+- Assets: resources with economic value, for example cash or equipment; balance sheet: the summary of a company's assets, liabilities and equity at a specific point in time.
+- Initial public offering: the first time a company sells shares of stock to the public; interest rate: the amount charged by a lender to a borrower for the use of assets, expressed as a percentage.
+
+**D:** How does lesson 22 define a hedge fund and a portfolio?
+**R:** "A **hedge fund** is **an investment fund that trades in assets** and **can use complex trading, portfolio construction and risk management** to **improve performance**" (transcript [00:08:02]; handout p. 6). "A **portfolio** is **a collection of investments** such as **stocks, bonds and other securities**" ([00:08:56]; p. 6). HF, hedge fund, is also among the abbreviations of finance ([00:17:59]; p. 8).
+**Opzione:** Hedge fund: an investment fund that trades in assets and can use complex trading, portfolio construction and risk management to improve performance; portfolio: a collection of investments such as stocks, bonds and other securities.
+**Distrattori:**
+- Hedge fund: an investment fund that trades in assets but cannot use complex trading, portfolio construction and risk management to improve performance; portfolio: a collection of investments such as stocks, bonds and other securities.
+- Volatility: a measure of the dispersion of returns for a given security or market index; yield: the income return on an investment, such as the interest on a bond or dividend on a stock.
+- Reserve requirement: the minimum amount of cash that a bank must keep in reserve and not lend out; revolving credit: a line of credit that can be used, paid back and used again up to a predefined limit.
+
+**D:** ⚠️ How does lesson 22 define an initial public offering and the interest rate?
+**R:** "**Initial public offering** refers to **the first time a company sells shares of stock to the public**" (transcript [00:08:28]; handout p. 6, with the acronym IPO). "The **interest rate** is **the amount charged by a lender to a borrower** for the use of assets **expressed as a percentage**" ([00:08:37]; p. 6). ⚠️ Charged by the lender to the borrower. IPO was among the abbreviations of lesson 21. *Interest*, a term of banking, is "a charge for borrowing money or a payment for saving money" ([00:10:19]; p. 6).
+**Opzione:** Initial public offering: the first time a company sells shares of stock to the public; interest rate: the amount charged by a lender to a borrower for the use of assets, expressed as a percentage.
+**Distrattori:**
+- Initial public offering: the first time a company sells shares of stock to the public; interest rate: the amount charged by a borrower to a lender for the use of assets, expressed as a percentage.
+- Hedge fund: an investment fund that trades in assets and can use complex trading, portfolio construction and risk management to improve performance; portfolio: a collection of investments such as stocks, bonds and other securities.
+- Interest: a charge for borrowing money or a payment for saving money; loan: money lent by a bank that must be repaid over an agreed period of time, usually with interest.
+
+**D:** ⚠️ How does lesson 22 define volatility and yield, and how is yield pronounced?
+**R:** "**Volatility** is a concept or **a measure of the dispersion of returns** for a given **security or market index**" (transcript [00:09:05]; handout p. 6: a measure). "The **yield**. Check the pronunciation for this word which is spelled Y-I-E-L-D and is pronounced *yield*. That refers to **the income return on an investment** such as **the interest on a bond or dividend on a stock**" ([00:09:16]–[00:09:26], where the speech recognition writes "Y-E-L-D"; p. 6). *Yield* is also the last word of **EAY**, effective annual yield (question 4 of the test).
+**Opzione:** Volatility: a measure of the dispersion of returns for a given security or market index; yield: the income return on an investment, such as the interest on a bond or dividend on a stock.
+**Distrattori:**
+- Volatility: a measure of the dispersion of returns for a given security or market index; yield: the income return on an investment, such as the interest on a stock or dividend on a bond.
+- Initial public offering: the first time a company sells shares of stock to the public; interest rate: the amount charged by a lender to a borrower for the use of assets, expressed as a percentage.
+- Equity: the residual interest in the assets of an entity after deducting liabilities, such as the ownership stake in a company; liability: a company's financial obligation to outside parties, typically a loan.
+
+**D:** ⚠️ How does lesson 22 define account balance, collateral, credit, debit, deposit and direct deposit?
+**R:** "We have **account balance**, which is **the total amount of money in an account**. A **collateral** is **an asset** such as a property that **a borrower pledges to a lender** as **security for a loan**. **Credit** is **the money that is borrowed and must be repaid**, often with some interest. **Debit** is **a sum of money deducted from a bank account**. A **deposit** is **money put into a bank account**. A **direct deposit** is **a payment, like a salary, that is sent directly to a bank account** of an employee" (transcript [00:09:36]–[00:10:10]; handout p. 6, without "of an employee"). ⚠️ The borrower pledges the collateral to the lender, not the other way round.
+**Opzione:** Account balance: the total amount of money in an account; collateral: an asset, such as property, that a borrower pledges to a lender as security for a loan; credit: money that is borrowed and must be repaid, often with interest; debit: a sum of money deducted from a bank account; deposit: money put into a bank account; direct deposit: a payment, like a salary, sent directly to a bank account.
+**Distrattori:**
+- Account balance: the total amount of money in an account; collateral: an asset, such as property, that a lender pledges to a borrower as security for a loan; credit: money that is borrowed and must be repaid, often with interest; debit: a sum of money deducted from a bank account; deposit: money put into a bank account; direct deposit: a payment, like a salary, sent directly to a bank account.
+- Reserve requirement: the minimum amount of cash that a bank must keep in reserve and not lend out; revolving credit: a line of credit that can be used, paid back and used again up to a predefined limit.
+- A debt instrument where an investor loans money to an entity, like a government or a corporation, for a defined period of time with a fixed interest rate.
+
+**D:** ⚠️ How does lesson 22 define interest and a loan?
+**R:** "The **interest** is **a charge, a cost for borrowing money** or **a payment for saving money**" (transcript [00:10:19]; handout p. 6: a charge for borrowing money or a payment for saving money). "**Loan** refers to **money lent by a bank** that **must be repaid over an agreed period of time**, **usually** with interest" ([00:10:28]; p. 6). ⚠️ Interest has two sides, a charge for borrowing **and** a payment for saving; the *interest rate* of finance is the amount charged by a lender to a borrower, expressed as a percentage ([00:08:37]). Distractor C of question 2 of the test plays on *interest*.
+**Opzione:** Interest: a charge for borrowing money or a payment for saving money; loan: money lent by a bank that must be repaid over an agreed period of time, usually with interest.
+**Distrattori:**
+- Interest: a charge for saving money or a payment for borrowing money; loan: money lent by a bank that must be repaid over an agreed period of time, usually with interest.
+- Account balance, collateral, credit, debit, deposit, direct deposit, interest, loan, overdraft, reserve requirement, revolving credit, transfer, standing order, wire transfer, withdrawal.
+- it is closely linked to the concept of coselectional implication
+
+**D:** ⚠️ How does lesson 22 define the reserve requirement and revolving credit?
+**R:** "**Reserve requirement** means **the minimum amount of cash** that the bank **must keep in reserve and not lend out**. **Revolving credit** is **a line of credit** that can be **used, paid back and used again up to a predefined limit**" (transcript [00:10:50]–[00:10:59]; handout p. 7). ⚠️ A minimum, not a maximum. LOC, *line of credit*, is among the abbreviations of banking (p. 9).
+**Opzione:** Reserve requirement: the minimum amount of cash that a bank must keep in reserve and not lend out; revolving credit: a line of credit that can be used, paid back and used again up to a predefined limit.
+**Distrattori:**
+- Reserve requirement: the maximum amount of cash that a bank must keep in reserve and not lend out; revolving credit: a line of credit that can be used, paid back and used again up to a predefined limit.
+- For global communication, international transactions and worldwide customer service; it allows them to communicate with international clients and partners, understand global financial regulations and trends, and access up-to-date information.
+- Return On Investment
+
+**D:** ⚠️ How does lesson 22 define a transfer, a standing order, a wire transfer and a withdrawal?
+**R:** "A **transfer** means **moving money between accounts**. A **standing order** is **an instruction to a bank to make a fixed, regular payment** from one account to another. A **wire transfer** is **a fast electronic transfer of money between banks** often for **large or international amounts**. And a **withdrawal** means **taking money out of a bank account**" (transcript [00:11:08]–[00:11:32]; handout p. 7). ⚠️ Both sources put transfer before standing order. An **overdraft** is caused by withdrawing more money than is available ([00:10:37]; p. 7).
+**Opzione:** Transfer: moving money between accounts; standing order: an instruction to a bank to make a fixed, regular payment from one account to another; wire transfer: a fast electronic transfer of money between banks, often for large or international amounts; withdrawal: taking money out of a bank account.
+**Distrattori:**
+- Transfer: moving money between accounts; standing order: an instruction to a bank to make a single, one-off payment from one account to another; wire transfer: a fast electronic transfer of money between banks, often for large or international amounts; withdrawal: taking money out of a bank account.
+- For global communication, international transactions and worldwide customer service; it allows them to communicate with international clients and partners, understand global financial regulations and trends, and access up-to-date information.
+- the typical collocates are not from the same semantic field
+
+**D:** ⚠️ What do AM, AOP, CA, CAO, CFA, CFS, Corp., CSI, EAR and EAY stand for, according to lesson 22?
+**R:** "**AM** stands for **account manager**. **AOP** is **adjusted operating profit**. **CA** stands for **current account**. **CAO** means **chief administrative officer or chief accounting officer**, one of these two. **CFA** is a **chartered financial analyst**. **CFS** means **Consolidated Financial Statement**. **CORP**, followed by a full stop, stands for **Corporation** ... **CSI** stands for **Corporate Social Investment**. **E-A-R** ... means **effective annual rate** and finally **E-A-Y** stands for **effective annual yield**" (transcript [00:16:56]–[00:17:49]; handout p. 8). ⚠️ The Y of EAY is **yield** (question 4 of the test).
+**Opzione:** AM: account manager; AOP: adjusted operating profit; CA: current account; CAO: chief administrative officer or chief accounting officer; CFA: chartered financial analyst; CFS: consolidated financial statement; Corp.: corporation; CSI: corporate social investment; EAR: effective annual rate; EAY: effective annual yield.
+**Distrattori:**
+- AM: account manager; AOP: adjusted operating profit; CA: current account; CAO: chief administrative officer or chief accounting officer; CFA: chartered financial analyst; CFS: consolidated financial statement; Corp.: corporation; CSI: corporate social investment; EAR: effective annual yield; EAY: effective annual rate.
+- Return On Investment
+- approx.
+
+**D:** ⚠️ What do GP, GSV, HF, JV, LTV, PAT, PBT, VAT and VC stand for, according to lesson 22?
+**R:** "**GP** stands for **gross profit**, **GSV** **gross sales value**, **HF** **hedge fund**, **JV** **joint venture**, **LTV** **loan to value**, **PAT** **profit after tax**, **PBT** **profit before tax**. **VAT**, **Value Added Tax**. ... And then you have **VC** for **Venture Capital**" (transcript [00:17:59]–[00:18:43]; handout p. 8). ⚠️ PAT after tax, PBT before tax. VAT corresponds to the Italian IVA ([00:18:23]; p. 8).
+**Opzione:** GP: gross profit; GSV: gross sales value; HF: hedge fund; JV: joint venture; LTV: loan to value; PAT: profit after tax; PBT: profit before tax; VAT: value added tax; VC: venture capital.
+**Distrattori:**
+- GP: gross profit; GSV: gross sales value; HF: hedge fund; JV: joint venture; LTV: loan to value; PAT: profit before tax; PBT: profit after tax; VAT: value added tax; VC: venture capital.
+- Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, Sensitivity
+- approx.
+
+**D:** ⚠️ Which item of the abbreviations and acronyms of finance of lesson 22 is, technically, an abbreviation rather than an acronym?
+**R:** "**CORP**, followed by a full stop, stands for **Corporation**, so **this is technically an abbreviation while the others are acronyms**" (transcript [00:17:26]; only in the lecture; handout p. 8: Corp.: Corporation). Lesson 21: an abbreviation is obtained by truncating a longer word or phrase (*Jan.*, *Inc.*), an acronym is formed by the first letters of a longer phrase or name.
+**Opzione:** Corp., for Corporation
+**Distrattori:**
+- CSI, for Corporate Social Investment
+- CFS, for Consolidated Financial Statement
+- AOP, for Adjusted Operating Profit
+
+**D:** ⚠️ Which English acronym corresponds to the Italian IVA, according to lesson 22?
+**R:** "**VAT**, **Value Added Tax**. So VAT corresponds to the Italian **IVA**, *Imposta sul Valore Aggiunto*. In English that is Value Added Tax and its corresponding acronym, so the match for IVA, if you like, is VAT" (transcript [00:18:20]–[00:18:39]; handout p. 8: corresponding to IVA in Italy).
+**Opzione:** VAT, Value Added Tax
+**Distrattori:**
+- GSV, Gross Sales Value
+- PBT, Profit Before Tax
+- VC, Venture Capital
+
+**D:** ⚠️ What do BIC, CD, CIF, CVV, DDA, DIS, DTI, EFT, EMV and FSA stand for, according to lesson 22?
+**R:** "**BIC** ... stands for **Bank Identifier or Identification Code**" (transcript [00:18:55]; handout p. 8: Identifier/Identification). "**CD** is **Certificate of Deposit**, **CIF** – **Customer Information File**, **CVV** – **Card Verification Value**, **DDA** – **Demand Deposit Account**, **DIS** – **Deposit Insurance System**, **DTI** – **Debt to Income Ratio**, **EFT** – **Electronic Funds Transfer**, **EMV** – **Europay, Mastercard and Visa** and **FSA** stands for **Financial Services Authority**" ([00:19:14]–[00:19:41]; p. 8–9). CAMELS, between BIC and CD, has its own card.
+**Opzione:** BIC: bank identifier or identification code; CD: certificate of deposit; CIF: customer information file; CVV: card verification value; DDA: demand deposit account; DIS: deposit insurance system; DTI: debt-to-income ratio; EFT: electronic funds transfer; EMV: Europay, MasterCard and Visa; FSA: financial services authority.
+**Distrattori:**
+- BIC: bank identifier or identification code; CD: certificate of deposit; CIF: customer information file; CVV: card verification value; DDA: deposit insurance system; DIS: demand deposit account; DTI: debt-to-income ratio; EFT: electronic funds transfer; EMV: Europay, MasterCard and Visa; FSA: financial services authority.
+- textual colligation
+- not using generic male nouns, pronouns or adjectives when referring to mixed groups of men and women
+
+**D:** ⚠️ What does CAMELS stand for, according to lesson 22?
+**R:** "**CAMELS**, this is **a fairly peculiar one**. CAMELS stands for **Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, Sensitivity**. So it **covers a range of key concepts**" (transcript [00:19:01]–[00:19:11]; handout p. 8). Six concepts, one per letter, the last being **Sensitivity**.
+**Opzione:** Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, Sensitivity
+**Distrattori:**
+- Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, Solvency
+- Europay, MasterCard and Visa
+- Society for Worldwide Interbank Financial Telecommunication
+
+**D:** ⚠️ What do IBAN, IMO, ISA, LOC, NDA, PIN, POS, RTP, SEPA, SWIFT and VAR stand for, according to lesson 22?
+**R:** **IBAN**: International Bank Account Number; **IMO**: International Money Order; **ISA**: Individual Savings Account; **LOC**: Line of Credit; **NDA**: Non-Disclosure Agreement; **PIN**: Personal Identification Number; **POS**: Point of Sale; **RTP**: Real-Time Payments; **SEPA**: Single Euro Payments Area; **SWIFT**: "Society for Worldwide Interbank Financial Telecommunication"; **VAR**: Value at Risk (handout p. 9). ⚠️ The transcript lists them ([00:19:49]–[00:20:29]) but has lost the full forms, except SWIFT ([00:20:13]): they come from the handout. Only the handout says that some of these, for example IBAN, POS and SEPA, are commonly used in Italian too (p. 8). *Line of credit* is how revolving credit is defined ([00:10:59]).
+**Opzione:** IBAN: international bank account number; IMO: international money order; ISA: individual savings account; LOC: line of credit; NDA: non-disclosure agreement; PIN: personal identification number; POS: point of sale; RTP: real-time payments; SEPA: single euro payments area; SWIFT: Society for Worldwide Interbank Financial Telecommunication; VAR: value at risk.
+**Distrattori:**
+- IBAN: international bank account number; IMO: individual money order; ISA: international savings account; LOC: line of credit; NDA: non-disclosure agreement; PIN: personal identification number; POS: point of sale; RTP: real-time payments; SEPA: single euro payments area; SWIFT: Society for Worldwide Interbank Financial Telecommunication; VAR: value at risk.
+- Capital Adequacy, Asset Quality, Management, Earnings, Liquidity, Sensitivity
+- positive or negative
+
+**D:** ⚠️ How does the first text of lesson 22 define finance, and which institutions does it call financial intermediaries?
+**R:** "**Finance refers to the process of raising funds or capital for any kind of expenditure.** Consumers, business firms and governments often do not have the funds available ... and must **borrow or sell equity** to obtain the money they need. **Savers and investors**, on the other hand, accumulate funds which could earn interest or dividends if put to productive use. ... The institutions that **channel funds from savers to users** are called **financial intermediaries**. They include **commercial banks, savings banks, savings and loan associations, credit unions, insurance companies, pension funds and investment companies**" (transcript [00:21:37]–[00:22:35]; handout p. 9–10; Encyclopaedia Britannica, reduced and adapted). The lecturer reads it "at the sort of regular fairly slow pace" for the pronunciation of words and the intonation of sentences ([00:21:00]–[00:21:19]).
+**Opzione:** Finance is the process of raising funds or capital for any kind of expenditure; financial intermediaries, which channel funds from savers to users, include commercial banks, savings banks, savings and loan associations, credit unions, insurance companies, pension funds and investment companies.
+**Distrattori:**
+- Finance is the process of raising funds or capital for any kind of expenditure; financial intermediaries, which channel funds from users to savers, include commercial banks, savings banks, savings and loan associations, credit unions, insurance companies, pension funds and investment companies.
+- High-quality professional documents like audit reports, business proposals, financial analysis, and effective oral presentations and talks.
+- Opportunities to work for and with banks in several countries, with a large variety of employers, clients and projects; the ability to communicate effectively in English is seen as a sign of professionalism in Italy and abroad.
+
+**D:** ⚠️ Which three broad areas of finance does the second text of lesson 22 name, and what is business finance?
+**R:** "Three broad areas in finance have developed specialized institutions, procedures, standards and goals: **business finance, personal finance and public finance**. In developed nations, an elaborate structure of financial markets and institutions exists to serve the needs of these areas jointly and separately. **Business finance** is **a form of applied economics** that uses **the quantitative data provided by accounting, the tools of statistics and economic theory** in an effort to **optimize the goals of a corporation** or other business entity. Business financing makes use of **short-term credit** in the form of **trade credit, bank loans and commercial paper**" (transcript [00:23:21]–[00:24:07]; handout p. 10; Encyclopaedia Britannica, reduced and adapted).
+**Opzione:** Business finance, personal finance and public finance; business finance is a form of applied economics that uses the quantitative data provided by accounting, the tools of statistics and economic theory to optimize the goals of a corporation or other business entity.
+**Distrattori:**
+- Business finance, personal finance and public finance; business finance is a form of theoretical economics that uses the quantitative data provided by accounting, the tools of statistics and economic theory to optimize the goals of a corporation or other business entity.
+- Opportunities to work for and with banks in several countries, with a large variety of employers, clients and projects; the ability to communicate effectively in English is seen as a sign of professionalism in Italy and abroad.
+- High-quality professional documents like audit reports, business proposals, financial analysis, and effective oral presentations and talks.
+
+**D:** ⚠️ What does using non-sexist and inclusive language show, and why is it particularly important in finance and banking, according to lesson 22?
+**R:** "The way in which we use language can have **a significant impact** on our colleagues, clients, customers and suppliers. Using non-sexist and inclusive language shows **awareness, respect and consideration** for people with **different backgrounds, origins, identities and ideas**. Non-sexist and inclusive language helps to develop **a respectful mindset and work environment** in which **everyone is and feels equally valued**" (transcript [00:26:07]–[00:26:27]; handout p. 11). "This is particularly important in finance and banking insofar as **English is the language that more than any other connects people internationally**, **both native speakers and non-native speakers**" ([00:26:38]; p. 11, which adds: today and for the foreseeable future). This part of the lesson is based on the **Standard Chartered Bank Inclusive Language Guide** ([00:26:55]; p. 11, note 1).
+**Opzione:** Awareness, respect and consideration for people with different backgrounds, origins, identities and ideas; it matters in finance and banking because English, more than any other language, connects native and non-native speakers internationally.
+**Distrattori:**
+- Awareness, respect and consideration for people with different backgrounds, origins, identities and ideas; it matters in finance and banking because English, more than any other language, connects native speakers internationally, but not non-native speakers.
+- In principle it means men or boys, but in everyday, especially informal language it is often used to mean people, or to refer to a mixed group of males and females.
+- Businessman, businesswoman: businessperson or person in business; chairman, chairwoman: chair, chairperson; mankind: humankind; husband, wife, boyfriend, girlfriend: spouse, partner; ladies, gentlemen and guys: all, colleagues, everyone, folks.
+
+**D:** ⚠️ Why do certain words and phrases become no longer acceptable, according to lesson 22?
+**R:** "Languages **naturally change over time** for various reasons, partly **in response to the evolution of social attitudes, beliefs and values**. This process may involve that certain words, terms and phrases that reveal **embedded and potentially**, at least to some extent, **unconscious biases within mainstream culture** become **no longer acceptable**, **especially in professional communication**, because they possess **derogatory and stigmatized negative associations**" (transcript [00:27:38]–[00:28:08]; handout p. 11: all living languages; professional communication both written and oral; negative or stigmatising meanings).
+**Opzione:** They reveal embedded and potentially unconscious biases within mainstream culture and possess derogatory and stigmatized negative associations, so they become no longer acceptable, especially in professional communication.
+**Distrattori:**
+- They reveal embedded and potentially unconscious biases within mainstream culture and possess derogatory and stigmatized negative associations, so they become no longer acceptable, especially in informal everyday conversation.
+- Businessman, businesswoman: businessperson or person in business; chairman, chairwoman: chair, chairperson; mankind: humankind; husband, wife, boyfriend, girlfriend: spouse, partner; ladies, gentlemen and guys: all, colleagues, everyone, folks.
+- In formal professional contexts, particularly in companies, financial institutions and banks, especially when you do not know the people you are addressing, both in writing and in speaking.
+
+**D:** ⚠️ What does inclusive language aim to do, according to lesson 22?
+**R:** "Inclusive language, instead, **aims to foster diversity** by avoiding the use of words, terms, phrases and expressions that may, **intentionally or unintentionally** even, **exclude, alienate, offend or misrepresent** individuals or members of specific groups or communities" (transcript [00:28:10]; handout p. 11). ⚠️ The handout: diversity in workplaces, including financial and banking ones, and «escludere, indispettire, offendere o rappresentare in modo improprio», exclude, **annoy**, offend or misrepresent.
+**Opzione:** To foster diversity by avoiding words, terms, phrases and expressions that may, intentionally or unintentionally, exclude, alienate, offend or misrepresent individuals or members of specific groups or communities.
+**Distrattori:**
+- To foster diversity by avoiding words, terms, phrases and expressions that intentionally exclude, alienate, offend or misrepresent individuals or members of specific groups or communities, while unintentional uses do not matter.
+- In principle it means men or boys, but in everyday, especially informal language it is often used to mean people, or to refer to a mixed group of males and females.
+- In formal professional contexts, particularly in companies, financial institutions and banks, especially when you do not know the people you are addressing, both in writing and in speaking.
+
+**D:** ⚠️ What does being proactively inclusive involve, according to lesson 22?
+**R:** "Being **proactively inclusive** is **not as simple as replacing words or phrases with more acceptable alternatives**, but is a key part of **a broader mindset shift**, of which **language use is a key component**, particularly insofar as language is the channel, is the instrument through which we commonly relate to other people" (transcript [00:28:31]; handout p. 11: a broader change of mentality that concerns language as a fundamental component, but is not limited to it). Many of the people we address are strangers, whose views, origins and groups we do not know ([00:28:57]–[00:29:06]).
+**Opzione:** Not just replacing words or phrases with more acceptable alternatives: it is a key part of a broader mindset shift, of which language use is a key component.
+**Distrattori:**
+- Just replacing words or phrases with more acceptable alternatives: no broader mindset shift is needed, since language use is the only component.
+- It helps to avoid expressing bias or perpetuating stereotypes; many languages, including English and especially Italian, adopted the so-called universal male form, in words such as mankind or manpower, assuming that the default human being is male.
+- They reveal embedded and potentially unconscious biases within mainstream culture and possess derogatory and stigmatized negative associations, so they become no longer acceptable, especially in professional communication.
+
+**D:** ⚠️ What does gender-neutral and gender-inclusive language help to avoid, and what form did many languages historically adopt, according to lesson 22?
+**R:** "Gender-neutral language and gender-inclusive language helps to **avoid expressing bias** or **perpetuating stereotypes** related to a particular sex or gender. By avoiding sexist words and using gender-inclusive language, **all gender identities are respected and acknowledged**" (transcript [00:29:21]–[00:29:32], where the speech recognition writes "expression bias"; handout p. 12: individual and collective). "Historically, many languages, including **English and especially Italian**, among many others, have adopted the so-called **universal male form**, in words such as ***mankind*** or ***manpower***, conveying ... the assumption that **the default, or only worth mentioning human being, is male**" ([00:29:41]). ⚠️ The handout: including English **and** Italian; the so-called «maschile sopraesteso», over-extended masculine (p. 12). *Mankind* becomes *humankind* in the table ([00:32:40]); lesson 21 replaced *manpower* with *workforce*, *staff*, *personnel* or *collaborators*.
+**Opzione:** It helps to avoid expressing bias or perpetuating stereotypes; many languages, including English and especially Italian, adopted the so-called universal male form, in words such as mankind or manpower, assuming that the default human being is male.
+**Distrattori:**
+- It helps to avoid expressing bias or perpetuating stereotypes; many languages, including English and especially Italian, adopted the so-called universal male form, in words such as humankind or workforce, assuming that the default human being is male.
+- They reveal embedded and potentially unconscious biases within mainstream culture and possess derogatory and stigmatized negative associations, so they become no longer acceptable, especially in professional communication.
+- Awareness, respect and consideration for people with different backgrounds, origins, identities and ideas; it matters in finance and banking because English, more than any other language, connects native and non-native speakers internationally.
+
+**D:** ⚠️ What does the word guys mean in principle, and how is it often used, according to lesson 22?
+**R:** "This is why in everyday, **especially informal** language, a word in English such as ***guys***, which **in principle means men or boys**, is often used to intend **people**, so to refer to **a mixed group of males and females**" (transcript [00:30:15]; handout p. 12: «uomini», men, in (informal) everyday English). "Instead of saying, ladies, gentlemen, or **even worse, guys**, if you're in front of a mixed audience of men and women, what you can say is, **everybody, everyone, all, dear colleagues or folks**" ([00:33:01]; p. 12: All, Colleagues, Everyone, Folks). Distractor A of question 5 of the test is *guy*.
+**Opzione:** In principle it means men or boys, but in everyday, especially informal language it is often used to mean people, or to refer to a mixed group of males and females.
+**Distrattori:**
+- In principle it means men or boys, and in everyday, especially informal language it is used only to refer to groups of males.
+- Not just replacing words or phrases with more acceptable alternatives: it is a key part of a broader mindset shift, of which language use is a key component.
+- Awareness, respect and consideration for people with different backgrounds, origins, identities and ideas; it matters in finance and banking because English, more than any other language, connects native and non-native speakers internationally.
+
+**D:** ⚠️ Which gender-neutral and inclusive alternatives does the two-column table of lesson 22 give for its gendered words?
+**R:** The table compares **gendered** words on the left with **gender-neutral and inclusive** words on the right (transcript [00:31:14]; handout p. 12): **businessman, businesswoman** → **businessperson** or **person in business**, in the plural **businesspeople** or **people in business**; **chairman, chairwoman** → **chair, chairperson**; **mankind** → **humankind**; **husband, wife, boyfriend, girlfriend** → **spouse, partner**; **ladies, gentlemen** and **guys** → **all, colleagues, everyone, folks** ([00:31:59]–[00:33:24]). ⚠️ The lecturer says "everybody, everyone, all, dear colleagues or folks" ([00:33:01]). *Business person* and *business people* can be spelled joined or separate ([00:32:17]; only in the lecture). Question 5 of the test: *partner*.
+**Opzione:** Businessman, businesswoman: businessperson or person in business; chairman, chairwoman: chair, chairperson; mankind: humankind; husband, wife, boyfriend, girlfriend: spouse, partner; ladies, gentlemen and guys: all, colleagues, everyone, folks.
+**Distrattori:**
+- Businessman, businesswoman: businessperson or person in business; chairman, chairwoman: chair, chairlady; mankind: humankind; husband, wife, boyfriend, girlfriend: spouse, partner; ladies, gentlemen and guys: all, colleagues, everyone, folks.
+- To foster diversity by avoiding words, terms, phrases and expressions that may, intentionally or unintentionally, exclude, alienate, offend or misrepresent individuals or members of specific groups or communities.
+- It helps to avoid expressing bias or perpetuating stereotypes; many languages, including English and especially Italian, adopted the so-called universal male form, in words such as mankind or manpower, assuming that the default human being is male.
+
+**D:** ⚠️ In which contexts are the options in the right-hand column of the table of lesson 22 more appropriate and preferable?
+**R:** "The options on the right are **more appropriate and preferable in formal professional contexts**, particularly in **companies, financial institutions and banks**, **especially when you do not know the people** that you're talking to or that you're addressing in writing" (transcript [00:31:32]; handout p. 12, without the last clause). "These ways of referring to people work **both in writing**, for example in emails, **as well as in spoken language**, in orality" ([00:33:26]; only in the lecture).
+**Opzione:** In formal professional contexts, particularly in companies, financial institutions and banks, especially when you do not know the people you are addressing, both in writing and in speaking.
+**Distrattori:**
+- In formal professional contexts, particularly in companies, financial institutions and banks, especially when you do not know the people you are addressing, but only in writing, not in speaking.
+- To foster diversity by avoiding words, terms, phrases and expressions that may, intentionally or unintentionally, exclude, alienate, offend or misrepresent individuals or members of specific groups or communities.
+- Not just replacing words or phrases with more acceptable alternatives: it is a key part of a broader mindset shift, of which language use is a key component.
+
+**D:** ⚠️ According to the self-assessment test of lesson 22 (question 1), which is an acceptable definition of "capital"?
+**R:** **"Financial resources or assets available for use, including equity as well as debt"**: "capital means **the financial resources or assets available for use**, including **both equity and debt**" (transcript [00:06:43]; handout p. 5), in the technical vocabulary of finance. ⚠️ A, "a form of lending money to a public investor", reverses the roles of the definition of **bond**, where **an investor loans money to an entity** ([00:06:29]; p. 5); B and D are not in the lesson. Lesson 21 gave a business definition of capital: the money or other assets present in a business.
+**Opzione:** financial resources or assets available for use, including equity as well as debt
+**Distrattori:**
+- a form of lending money to a public investor
+- a mechanism through which banks avoid paying taxes
+- a fixed fee that investment banks charge to open an account
+
+**D:** ⚠️ According to the self-assessment test of lesson 22 (question 2), which is an acceptable definition of "overdraft" as used in banking terminology?
+**R:** **"A deficit in an account that is caused by taking out more money than is available"**: "overdraft is **a deficit in an account** caused by withdrawing, **by taking out more money than is actually available** and present in the account" (transcript [00:10:37]; handout p. 7: caused by withdrawing more money than is present in the account). The key takes the lecturer's words. ⚠️ B is close to **account balance**, "the total amount of money in an account" ([00:09:36]; p. 6), restricted to savings accounts; C plays on **interest**, "a charge for borrowing money or a payment for saving money" ([00:10:19]; p. 6); D is an absolute claim ("only to banks, but not to other types of institutions or individuals").
+**Opzione:** a deficit in an account that is caused by taking out more money than is available
+**Distrattori:**
+- the total amount of money available in a savings account
+- the overall interests paid every year by a bank to good account holders
+- a form of tax relief that is available only to banks, but not to other types of institutions or individuals
+
+**D:** ⚠️ According to the self-assessment test of lesson 22 (question 3), what does GDP stand for in financial English?
+**R:** **"Gross Domestic Product"**: it "refers to **the total value of all goods and services produced on a country's territory** during **a specific period**" (transcript [00:07:46]; handout p. 6, which gives the acronym: Gross Domestic Product (GDP)), in the technical vocabulary of finance. The three distractors are invented expansions with the same initials G-D-P, absent from the materials.
+**Opzione:** Gross Domestic Product
+**Distrattori:**
+- Great Depression Productivity
+- Good Devaluation Process
+- Grant Donor Prospect
+
+**D:** ⚠️ According to the self-assessment test of lesson 22 (question 4), what does the last letter of the abbreviated form EAY stand for in financial language?
+**R:** **"Yield"**: "E-A-Y stands for **effective annual yield**. **The pronunciation of that last word which corresponds to the Y is yield**, effective annual yield" (transcript [00:17:39]–[00:17:49]; handout p. 8), right after EAR, effective annual rate. *Yield* is "the income return on an investment, such as the interest on a bond or dividend on a stock" ([00:09:26]; p. 6). ⚠️ *Year* is the trap, suggested by the *annual* that precedes the Y; *yacht* and *yesterday* only share the initial letter.
+**Opzione:** yield
+**Distrattori:**
+- year
+- yacht
+- yesterday
+
+**D:** ⚠️ According to the self-assessment test of lesson 22 (question 5), which word can be considered gender-neutral or inclusive: guy, wife, partner or chairwoman?
+**R:** **"Partner"**: "words indicating family roles, like husband, wife, or boyfriend, girlfriend, can be replaced by the more general, because **gender neutral and inclusive**, words like **spouse or partner**" (transcript [00:32:44]; handout p. 12, right-hand column of the table). ⚠️ The three distractors come from the **left-hand column**, the gendered words: *guys*, which in principle means men or boys ([00:30:15]), becomes *all, colleagues, everyone, folks*; *wife* becomes *spouse* or *partner*; *chairman* and *chairwoman* become *chair* or *chairperson* ([00:32:29]; p. 12).
+**Opzione:** partner
+**Distrattori:**
+- guy
+- wife
+- chairwoman
