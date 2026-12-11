@@ -7996,3 +7996,381 @@
 - in contrast
 - alternatively
 - otherwise
+
+## Lezione 26 — Company profiles in English
+
+**D:** ⚠️ How does lesson 26 define a company profile, and what is it used for?
+**R:** "**A company profile is a professional summary that gives an overview of a business**" (transcript [00:00:25]; handout p. 3). "It is **a very important marketing tool to present the company to clients, investors or potential partners to promote its activities and to generate new business opportunities**" ([00:00:48]; p. 3, the same). On the formats: "Company profiles can be printed, which means available on paper, but nowadays they are also commonly available in digital format, to be distributed over the internet and by other electronic channels, such as email or social media networks and platforms" ([00:01:19]; p. 3: "often" also produced in digital format). ⚠️ A marketing tool for clients, investors or potential partners.
+**Opzione:** A professional summary that gives an overview of a business: a very important marketing tool to present the company to clients, investors or potential partners, to promote its activities and to generate new business opportunities.
+**Distrattori:**
+- A professional summary that gives an overview of a business: a very important marketing tool to present the company only to its own employees, to promote its activities and to generate new business opportunities.
+- A big business entity that often, though not necessarily, operates in more than one country, with its central management and headquarters typically located in a single home country.
+- MNEs possess significant economic as well as political power, often with annual revenues that exceed the GDP of many nations.
+
+**D:** ⚠️ Which elements does a company profile typically include, according to lesson 26?
+**R:** "**Typically, a company profile includes the history, services and or products, mission, key personnel such as senior management and highlights of the business in question**" (transcript [00:00:32]; handout p. 3, the same five items in the same order: «la storia, i servizi e/o prodotti, la mission, il personale chiave come i manager principali e aspetti salienti dell'azienda»). ⚠️ "Typically" and "includes": an open list. Question 3 of the test takes history, services and products, and mission as distractors; *failed product launches*, the key, are not in the list.
+**Opzione:** The history, services and/or products, mission, key personnel such as senior management, and highlights of the business.
+**Distrattori:**
+- The history, services and/or products, mission, key personnel such as senior management, and failures of the business.
+- International operations and investment, some form of centralized control, large-scale business across countries, global strategies, and strong, easily identifiable brands.
+- Scalability, innovation, high risk and uncertainty, and external funding.
+
+**D:** ⚠️ What are the essential elements of company profiles, according to lesson 26?
+**R:** "**Essential elements of company profiles include contact details, engaging text and optionally some visuals to describe the company and its key accomplishments**" (transcript [00:01:04]; handout p. 3). ⚠️ The visuals are **optional**. The handout details the contact details, "(address of the head office, email address, website and telephone numbers)", and has "an interesting text (and, at discretion, visual elements) that describes the company and its main successes" (p. 3).
+**Opzione:** Contact details, engaging text and optionally some visuals to describe the company and its key accomplishments.
+**Distrattori:**
+- Contact details, engaging text and necessarily some visuals to describe the company and its key accomplishments.
+- High risk, significant innovation and external funding from some investors.
+- International operations and investment, some form of centralized control, large-scale business across countries, global strategies, and strong, easily identifiable brands.
+
+**D:** ⚠️ How does lesson 26 define small and medium-sized enterprises (SMEs)?
+**R:** "**Small and medium-sized enterprises, whose acronym in English is SME for small and medium-sized enterprise, so SMEs in the plural, are independent businesses with fewer than 250 employees and limited annual turnover or balance sheets**" (transcript [00:01:48]–[00:02:00]; handout p. 3: «piccole e medie imprese (PMI)», independent businesses with fewer than 250 employees and a limited turnover or annual balance sheets). ⚠️ Fewer than **250** employees. In lesson 21, SME stands for small to medium enterprise.
+**Opzione:** Independent businesses with fewer than 250 employees and limited annual turnover or balance sheets.
+**Distrattori:**
+- Independent businesses with fewer than 500 employees and limited annual turnover or balance sheets.
+- A big business entity that often, though not necessarily, operates in more than one country, with its central management and headquarters typically located in a single home country.
+- A newly established company characterized by strong growth prospects, often driven by innovation in technology.
+
+**D:** ⚠️ Which thresholds define medium-sized and small enterprises in Europe, according to lesson 26?
+**R:** "In Europe, **medium-sized enterprises typically have fewer than 250 employees and their turnover is less than 50 million euros**, while **small enterprises have fewer than 50 members of staff and a turnover that is below 10 million euros**" (transcript [00:02:12]–[00:02:26]; handout p. 3). ⚠️ For medium-sized enterprises the handout speaks of **balance sheets**, not turnover: «i loro bilanci ammontano a meno di 50 milioni di Euro», their balance sheets amount to less than 50 million euros (p. 3). Question 2 of the test follows the lecturer: only 175 employees and 45 million is under both limits.
+**Opzione:** Medium-sized: fewer than 250 employees and a turnover of less than 50 million euros; small: fewer than 50 members of staff and a turnover below 10 million euros.
+**Distrattori:**
+- Medium-sized: fewer than 250 employees and a turnover of less than 10 million euros; small: fewer than 50 members of staff and a turnover below 50 million euros.
+- Unicorn: a privately held company with a valuation exceeding 1 billion US dollars.
+- MNEs possess significant economic as well as political power, often with annual revenues that exceed the GDP of many nations.
+
+**D:** ⚠️ How important are SMEs worldwide and in Europe, according to lesson 26?
+**R:** "Worldwide, across the world, **SMEs represent approximately 90% of businesses and provide about 50% of total employment**" (transcript [00:02:38]; handout p. 3). "**SMEs constitute 99% of all businesses in the European Union**, which in itself explains their importance for the economy, but also more broadly for society. And in Europe there are **around 26 million** small and medium-sized enterprises" ([00:02:52]–[00:03:06]; p. 3). ⚠️ 90% of **businesses**, 50% of **employment**.
+**Opzione:** Worldwide, approximately 90% of businesses and about 50% of total employment; in the European Union, 99% of all businesses, with around 26 million SMEs in Europe.
+**Distrattori:**
+- Worldwide, approximately 50% of businesses and about 90% of total employment; in the European Union, 99% of all businesses, with around 26 million SMEs in Europe.
+- Unicorn: a privately held company with a valuation exceeding 1 billion US dollars.
+- The home country is where the headquarters are located, usually where the parent company is based; host countries are those where foreign subsidiaries operate.
+
+**D:** ⚠️ Which key components of company profiles does lesson 26 list, and in which order?
+**R:** "Let's discuss now **the key components of company profiles**" (transcript [00:03:20]): **company history or milestones** ([00:03:24]), **core values** ([00:03:46]), **corporate governance** ([00:04:00]), **mission statement** ([00:04:09]), **tagline or slogan** ([00:04:26]), **vision statement** ([00:04:42]). Handout p. 3–4, the same order, introduced as «alcune delle componenti chiave», some of the key components. ⚠️ The **value proposition** is one of the main concepts of company profiles, not one of the key components.
+**Opzione:** Company history or milestones, core values, corporate governance, mission statement, tagline or slogan, vision statement.
+**Distrattori:**
+- Company history or milestones, core values, corporate governance, mission statement, tagline or slogan, value proposition.
+- Branch or office, conglomerate, joint venture, parent company, stateless corporation, subsidiary, foreign direct investment (FDI), global value chain (GVC), home country / host country, intra-firm trade, transfer pricing.
+- Terms: accelerator, expansion or growth, exit, onboarding, unicorn; phrases: angel fund, buyable start-ups, early stage, joint venture, seed stage, small business start-ups, social start-up.
+
+**D:** How does lesson 26 define company history or milestones, core values and corporate governance?
+**R:** "Let's start with **company history or milestones**. This includes **key dates, such as the year when the company was established or founded, and the timeline of significant achievements in its growth and success**" (transcript [00:03:24]). "**Core values** ... are **the fundamental principles that orient the corporate culture and that guide its decision-making processes**" ([00:03:46]). "**Corporate governance** refers to **the system and key people through which the company is managed and controlled**" ([00:04:00]). Handout p. 3, the same; its heading for corporate governance is «Vertici aziendali», the company's top management. ⚠️ Principles for core values, system and key people for corporate governance.
+**Opzione:** Company history or milestones: key dates, such as the year when the company was established or founded, and the timeline of significant achievements in its growth and success; core values: the fundamental principles that orient the corporate culture and guide its decision-making processes; corporate governance: the system and key people through which the company is managed and controlled.
+**Distrattori:**
+- Company history or milestones: key dates, such as the year when the company was established or founded, and the timeline of significant achievements in its growth and success; core values: the system and key people through which the company is managed and controlled; corporate governance: the fundamental principles that orient the corporate culture and guide its decision-making processes.
+- Branch or office: a local office of the parent company that is not a separate legal entity.
+- Onboarding: the process through which new employees acquire the necessary knowledge, behaviors, skills and information to become effective members of the company.
+
+**D:** ⚠️ How does lesson 26 define the mission statement, the tagline or slogan, and the vision statement?
+**R:** "**The mission statement** is also very important. This is a summary, **a very short statement of the central purpose of the company, what it tries to do in its main field of activity**" (transcript [00:04:09]). "And then companies typically have **a tagline or slogan**. This is **a short, easily memorable message or phrase that encapsulates the nature and distinctive identity of the brand** in question" ([00:04:26]). "Another element is **a vision statement**. This refers to **the long-term view of the company, the key goals of the activities which are projected into the future**" ([00:04:42]). Handout p. 4, the same. ⚠️ The mission is the **central purpose**, the vision the **long-term view** projected into the future.
+**Opzione:** Mission statement: a very short statement of the central purpose of the company, what it tries to do in its main field of activity; tagline or slogan: a short, easily memorable message or phrase that encapsulates the nature and distinctive identity of the brand; vision statement: the long-term view of the company, the key goals of its activities projected into the future.
+**Distrattori:**
+- Mission statement: a very short statement of the central purpose of the company, what it tries to do in its main field of activity; tagline or slogan: a short, easily memorable message or phrase that encapsulates the nature and distinctive identity of the brand; vision statement: the short-term view of the company, the key goals of its activities projected into the future.
+- Conglomerate: a large diversified multinational that owns a variety of unrelated business entities across different industries.
+- Angel fund: a group of angel investors who work together and coordinate in the investment process.
+
+**D:** ⚠️ Which main concepts of company profiles does lesson 26 list, and in which order?
+**R:** "Let's now discuss **some of the main concepts of company profiles**" (transcript [00:04:58]): **core business** ([00:05:05]), **key performance indicators** ([00:05:14]), **strategic growth and goals** ([00:05:29]), **target market or audience** ([00:05:41]), **the unique selling point or unique selling proposition with the acronym USP or the competitive edge** ([00:05:56]), **value proposition** ([00:06:21]). Handout p. 4, the same order, with the acronym **KPI**, which the lecturer does not say, and «Obiettivi di crescita o strategici», growth or strategic goals. ⚠️ The **vision statement** is one of the key components, not one of the main concepts.
+**Opzione:** Core business, key performance indicators (KPIs), strategic growth and goals, target market or audience, unique selling point or proposition (USP) or competitive edge, value proposition.
+**Distrattori:**
+- Core business, key performance indicators (KPIs), strategic growth and goals, target market or audience, unique selling point or proposition (USP) or competitive edge, vision statement.
+- Best practice, boil the ocean, core competency, cutting or bleeding edge, game changer, move the needle, return on investment (ROI), back to the drawing board, drill down, deep dive, win-win situation, low-hanging fruit, push the envelope.
+- Terms: accelerator, expansion or growth, exit, onboarding, unicorn; phrases: angel fund, buyable start-ups, early stage, joint venture, seed stage, small business start-ups, social start-up.
+
+**D:** ⚠️ How does lesson 26 define core business, key performance indicators (KPIs), and strategic growth and goals?
+**R:** "One, first of all, is that of **core business**. This refers to **the main products, services or activities that the company offers on the market**. **Key performance indicators** refer to **metrics and evaluation criteria that are used to measure the success of the company**. **Strategic growth and goals** refer to **the future direction of the company, for example in terms of plans for expansion, acquisition, etc.**" (transcript [00:05:05]–[00:05:29]; handout p. 4, without "on the market"). ⚠️ For KPIs the handout says "to measure **and benchmark**" the success of a company, and gives the acronym **KPI**, which the lecturer does not say. ⚠️ The **main** products, services or activities. *Core competency*, among the phrases of multinationals, is the defining strength or main capability of the company.
+**Opzione:** Core business: the main products, services or activities that the company offers on the market; key performance indicators (KPIs): metrics and evaluation criteria used to measure the success of the company; strategic growth and goals: the future direction of the company, e.g. in terms of plans for expansion, acquisition, etc.
+**Distrattori:**
+- Core business: the secondary products, services or activities that the company offers on the market; key performance indicators (KPIs): metrics and evaluation criteria used to measure the success of the company; strategic growth and goals: the future direction of the company, e.g. in terms of plans for expansion, acquisition, etc.
+- Stateless corporation: a company that operates globally without a strong singular identification with one specific country.
+- Seed stage: seed funding, when you develop a concept and build a prototype of a product or service.
+
+**D:** ⚠️ How does lesson 26 define the target market or audience, the unique selling point or proposition (USP), and the value proposition?
+**R:** "**The target market or audience** concerns **the specific groups or segment of consumers and customers that the company aims to serve** with its products or services. **The unique selling point or unique selling proposition with the acronym USP or the competitive edge** refers to **what differentiates the company from its competition on the market**. So what is specific, what is typical and unique about that company and what it offers on the market. Finally on this slide we have **the value proposition** that refers to **the value that the company promises to bring to deliver to its customers and stakeholders**" (transcript [00:05:41]–[00:06:21]; handout p. 4). ⚠️ The USP **differentiates** the company from its competition; the value proposition is what it **promises** to customers and stakeholders.
+**Opzione:** Target market or audience: the specific groups or segment of consumers and customers that the company aims to serve; USP or competitive edge: what differentiates the company from its competition on the market; value proposition: the value that the company promises to deliver to its customers and stakeholders.
+**Distrattori:**
+- Target market or audience: the specific groups or segment of consumers and customers that the company aims to serve; USP or competitive edge: what the company has in common with its competition on the market; value proposition: the value that the company promises to deliver to its customers and stakeholders.
+- Intra-firm trade: the trading that takes place between different branches or subsidiaries of the same multinational company.
+- Social start-up: driven by a social mission rather than just economic profit.
+
+**D:** ⚠️ How does lesson 26 define an associated enterprise and an autonomous enterprise?
+**R:** "**An associated enterprise is a business with 25-50% ownership by another firm. An autonomous enterprise, in contrast, is an independent business with less than 25% ownership by another firm**" (transcript [00:06:57]–[00:07:06]; handout p. 5, the same). ⚠️ From **25% to 50%** for associated, **less than 25%** for autonomous.
+**Opzione:** Associated enterprise: a business with 25–50% ownership by another firm; autonomous enterprise: an independent business with less than 25% ownership by another firm.
+**Distrattori:**
+- Associated enterprise: a business with less than 25% ownership by another firm; autonomous enterprise: an independent business with 25–50% ownership by another firm.
+- FDI: the mechanism by which multinational corporations establish operations abroad by investing in assets, e.g. plants, offices, equipment, in another country.
+- Buyable start-ups: aimed at being acquired by larger companies.
+
+**D:** How does lesson 26 define access to finance or capital, a mom-and-pop business and a small office, home office (SOHO)?
+**R:** "**Access to finance or capital is a complex and difficult aspect of SME operations which requires solid financial history**" (transcript [00:06:46]; handout p. 4). "**A mom and pop business**, this is somehow slightly American, is **an informal way to refer to a small-scale family-run business**. And another relatively informal term is **small office, home office, with the acronym SOHO**. This is used for **very small or home-based sole proprietor businesses**, which is typically for example of freelance activities, freelance journalists, freelance translators, content creators these days" ([00:07:17]–[00:07:39]). The handout: mom-and-pop business, literally «impresa di mamma e papà», an informal way of referring to a small family-run business; ⚠️ SOHO, a very small, home-based business **or one with a single owner** (p. 5). ⚠️ Informal.
+**Opzione:** Access to finance or capital: a complex and difficult aspect of SME operations which requires solid financial history; mom-and-pop business: an informal way to refer to a small-scale family-run business; SOHO: very small or home-based sole proprietor businesses.
+**Distrattori:**
+- Access to finance or capital: a complex and difficult aspect of SME operations which requires solid financial history; mom-and-pop business: a formal way to refer to a small-scale family-run business; SOHO: very small or home-based sole proprietor businesses.
+- Boil the ocean: trying to do something that is impossible or wasting time on an excessively difficult, unnecessary task.
+- Early stage: the initial market entry and validation.
+
+**D:** ⚠️ How does lesson 26 define backbone of the economy, cliff-edge effect, and engine of growth or innovation?
+**R:** "**Backbone of the economy**, this expression refers to **the crucial role of SMEs which make up the vast majority of businesses**, particularly in the EU and indeed in all of its member states, including Italy and other countries as well. **The cliff edge effect** describes **the rapid increase in compliance obligations and requirements when a company grows beyond the limits of an SME**" (transcript [00:08:08]–[00:08:26]). "**The engine of growth or innovation** is a metaphor that highlights **the important role that SMEs play in promoting economic growth and original imaginative ideas to be and remain competitive in the market**" ([00:08:39]). Handout p. 5: the backbone underlines the fundamental **economic and social** role of SMEs, which make up the vast majority of businesses, e.g. in the EU, and because of this provide employment to a very large share of the total workforce. ⚠️ A rapid **increase**, when a company grows **beyond** the limits of an SME.
+**Opzione:** Backbone of the economy: the crucial role of SMEs, which make up the vast majority of businesses; cliff-edge effect: the rapid increase in compliance obligations and requirements when a company grows beyond the limits of an SME; engine of growth or innovation: the important role of SMEs in promoting economic growth and original, imaginative ideas to be and remain competitive in the market.
+**Distrattori:**
+- Backbone of the economy: the crucial role of SMEs, which make up the vast majority of businesses; cliff-edge effect: the rapid decrease in compliance obligations and requirements when a company grows beyond the limits of an SME; engine of growth or innovation: the important role of SMEs in promoting economic growth and original, imaginative ideas to be and remain competitive in the market.
+- Cutting or bleeding edge: the frontier of technological innovation.
+- Accelerator: a fixed-term programme that provides mentorship, valuable advice and training for aspiring entrepreneurs, often culminating in a pitch event.
+
+**D:** How does lesson 26 define a niche player and the regulatory burden?
+**R:** "**A niche player**, note the pronunciation of the first word which is spelled N-I-C-H-E ... Niche is a small place, it's a sort of particular, very limited area of action. So a niche player refers to **SMEs which typically specialize in specific, usually very small, highly focused and targeted markets, services or products**. **The regulatory burden** refers to **the complex challenges that small firms have to deal with to satisfy, among others, tax, fiscal and legal requirements to operate on the market legally**" (transcript [00:08:57]–[00:09:26]; handout p. 5). ⚠️ The challenges of **small firms** (the handout: of SMEs).
+**Opzione:** Niche player: SMEs which typically specialize in specific, usually very small, highly focused and targeted markets, services or products; regulatory burden: the complex challenges that small firms have to deal with to satisfy, among others, tax, fiscal and legal requirements to operate on the market legally.
+**Distrattori:**
+- Niche player: SMEs which typically specialize in specific, usually very small, highly focused and targeted markets, services or products; regulatory burden: the complex challenges that large multinationals have to deal with to satisfy, among others, tax, fiscal and legal requirements to operate on the market legally.
+- Move the needle: to make a clear or measurable difference to an existing situation.
+- Exit: an acquisition or initial public offering (IPO).
+
+**D:** ⚠️ Which core values does the example company profile of lesson 26 show, and how are they presented?
+**R:** "What you see on this slide is an example taken from a company profile of a set of core values" (transcript [00:09:52]). "Going through them from the top to the bottom the core values of this company, of this business are **care, collaboration, passion, sustainability, continuous learning and innovation, and finally responsibility**. And you see that **each of these six core values is associated with a particular visual element, with a graphic symbol**" ([00:10:14]–[00:10:30]). The handout shows the same six values, in the same order and each with an icon, in the image «Our Values» (p. 6). The next example is a timeline of the history and milestones of a company, from its foundation in 1998 up until 2022 ([00:10:44]–[00:11:28]; p. 6).
+**Opzione:** Care, collaboration, passion, sustainability, continuous learning and innovation, and responsibility, each associated with a particular visual element, a graphic symbol.
+**Distrattori:**
+- Care, collaboration, passion, sustainability, continuous learning and innovation, and profitability, each associated with a particular visual element, a graphic symbol.
+- Scalability, innovation, high risk and uncertainty, and external funding.
+- High risk, significant innovation and external funding from some investors.
+
+**D:** ⚠️ How does lesson 26 define a large multinational corporation (MNC), and what power do multinational enterprises (MNEs) possess?
+**R:** "**A large multinational corporation with the acronym MNC is a big business entity that often, though not necessarily, not all the time, operates in more than one country, with its central management and headquarters typically located in a single home country.** These large enterprises, **also known as multinational enterprises, hence the acronym MNEs**, possess **significant economic as well as political power, often with annual revenues that exceed the gross domestic product or GDPs of many nations**" (transcript [00:13:43]–[00:14:06]; handout p. 8: often, but not necessarily always, operates in more than one country; without the acronyms). ⚠️ **Often, though not necessarily**: not always in more than one country. ⚠️ Economic **as well as** political power.
+**Opzione:** A big business entity that often, though not necessarily, operates in more than one country, with its central management and headquarters typically located in a single home country; MNEs possess significant economic as well as political power, often with annual revenues that exceed the GDP of many nations.
+**Distrattori:**
+- A big business entity that always operates in more than one country, with its central management and headquarters typically located in a single home country; MNEs possess significant economic as well as political power, often with annual revenues that exceed the GDP of many nations.
+- Independent businesses with fewer than 250 employees and limited annual turnover or balance sheets.
+- A newly established company characterized by strong growth prospects, often driven by innovation in technology.
+
+**D:** ⚠️ Which key characteristics of large multinationals does lesson 26 list?
+**R:** "**The key characteristics of large multinationals include international operations and investment, some form of centralized control, large-scale business across countries typically, global strategies and strong, easily identifiable brands**" (transcript [00:14:26]). The handout: some key characteristics, «quali ad esempio», such as: international operations and investments, centralized control, large-scale business, global strategies and strong brands (p. 8, same order). ⚠️ An open list ("include", "such as"); ⚠️ **centralized** control. Question 4 of the test takes centralized control, large-scale business and global strategies as distractors; *very young CEO*, the key, is not in the list.
+**Opzione:** International operations and investment, some form of centralized control, large-scale business across countries, global strategies, and strong, easily identifiable brands.
+**Distrattori:**
+- International operations and investment, some form of decentralized control, large-scale business across countries, global strategies, and strong, easily identifiable brands.
+- The history, services and/or products, mission, key personnel such as senior management, and highlights of the business.
+- Company history or milestones, core values, corporate governance, mission statement, tagline or slogan, vision statement.
+
+**D:** ⚠️ Which three main types of multinationals does lesson 26 present, and how are they defined?
+**R:** "There are some main types of multinationals. On this slide we've listed **three main types** ... So first of all we have **the horizontal type**. This means that **the company manages facilities in several countries that produce the same or similar products**. Then you have **vertical multinationals**. This means that **these companies operate in different countries with each facility performing a specific part of the production process**. For example, sourcing raw materials in one country, assembling components in another, and finally selling the final products in a third country. And then we have **diversified multinationals**. This means that **these companies have subsidiaries working in various countries that are not horizontally or vertically integrated** ... **but instead produce a number of different products**, which gives rise to a sort of hybrid type" (transcript [00:14:50]–[00:15:38]; handout p. 8: "the same products, or products that are very similar"). ⚠️ Same products for horizontal, one part of the production process for vertical.
+**Opzione:** Horizontal: facilities in several countries that produce the same or similar products; vertical: operations in different countries, with each facility performing a specific part of the production process; diversified: subsidiaries in various countries that are not horizontally or vertically integrated, but produce a number of different products.
+**Distrattori:**
+- Horizontal: operations in different countries, with each facility performing a specific part of the production process; vertical: facilities in several countries that produce the same or similar products; diversified: subsidiaries in various countries that are not horizontally or vertically integrated, but produce a number of different products.
+- Target market or audience: the specific groups or segment of consumers and customers that the company aims to serve.
+- Small business start-ups: smaller, typically family-funded or self-funded, with lower, slower growth goals.
+
+**D:** ⚠️ How does lesson 26 define a branch or office, a parent company and a subsidiary?
+**R:** "Let's start with **branch or office**. This refers to **a local premise, a local office of the parent company that is not a separate legal entity**" (transcript [00:16:11]). "**The parent company is the main company usually headquartered in a home country that controls foreign affiliates**" ([00:16:44]). "**A subsidiary is a company owned and controlled by a parent company usually operating in a foreign country**" ([00:17:10]). The handout adds that a branch depends entirely on the parent company, being its operational representation on the territory (p. 8), and that the parent company is the one on which all the activities depend, "often" headquartered in the home country (p. 9). ⚠️ For the subsidiary the handout has «di proprietà di, o controllata da», owned by, **or** controlled by, a parent company (p. 9). ⚠️ A branch is **not** a separate legal entity.
+**Opzione:** Branch or office: a local office of the parent company that is not a separate legal entity; parent company: the main company, usually headquartered in a home country, that controls foreign affiliates; subsidiary: a company owned and controlled by a parent company, usually operating in a foreign country.
+**Distrattori:**
+- Branch or office: a local office of the parent company that is a separate legal entity; parent company: the main company, usually headquartered in a home country, that controls foreign affiliates; subsidiary: a company owned and controlled by a parent company, usually operating in a foreign country.
+- Mom-and-pop business: an informal way to refer to a small-scale family-run business.
+- Angel fund: a group of angel investors who work together and coordinate in the investment process.
+
+**D:** ⚠️ How does lesson 26 define a conglomerate and a stateless corporation?
+**R:** "**A conglomerate is a large diversified multinational that owns a variety of unrelated business entities across different industries**" (transcript [00:16:21]). "**A stateless corporation is a company that operates globally without a strong singular identification with one specific country, often spreading its management and operations globally**" ([00:16:55]). Handout p. 8–9, the same. ⚠️ **Unrelated** entities; **without** a strong identification with one country. Between the two, the joint venture is "a business arrangement where two or more parties, often a multinational and a local firm, share capital, risks and profits" ([00:16:32]; p. 9).
+**Opzione:** Conglomerate: a large diversified multinational that owns a variety of unrelated business entities across different industries; stateless corporation: a company that operates globally without a strong singular identification with one specific country.
+**Distrattori:**
+- Conglomerate: a large diversified multinational that owns a variety of unrelated business entities across different industries; stateless corporation: a company that operates globally with a strong singular identification with one specific country.
+- Niche player: SMEs which typically specialize in specific, usually very small, highly focused and targeted markets, services or products.
+- Expansion or growth: scaling operations and increasing the customer base.
+
+**D:** ⚠️ How does lesson 26 define foreign direct investment (FDI) and the global value chain (GVC)?
+**R:** "We have **Foreign Direct Investment or FDI** in the acronym. This is **the mechanism by which multinational corporations establish operations abroad by investing in assets, for example, plants, offices, equipment, etc. in another country**. **The Global Value Chain, or GVC** for short, refers to **the full range of activities which is required to bring a product from conception, from design stage, to actual use and sale, often involving operations in various countries**" (transcript [00:17:26]–[00:17:45]). The handout: "(for example, plants and offices)"; the GVC is the whole range of activities "(design, production, marketing)" required to bring a product "from conception to use" (p. 9). ⚠️ Operations in **various** countries.
+**Opzione:** FDI: the mechanism by which multinational corporations establish operations abroad by investing in assets, e.g. plants, offices, equipment, in another country; GVC: the full range of activities required to bring a product from conception, from design stage, to actual use and sale, often involving operations in various countries.
+**Distrattori:**
+- FDI: the mechanism by which multinational corporations establish operations abroad by investing in assets, e.g. plants, offices, equipment, in another country; GVC: the full range of activities required to bring a product from conception, from design stage, to actual use and sale, always involving operations in a single country.
+- Access to finance or capital: a complex and difficult aspect of SME operations which requires solid financial history.
+- Seed stage: seed funding, when you develop a concept and build a prototype of a product or service.
+
+**D:** ⚠️ What are the home country and the host countries of a multinational, according to lesson 26?
+**R:** The heading is *home country / host country* (the transcript has "The home country or also host country is the home country"): "the home country ... where **the headquarters are located**. In contrast, **host countries are those where foreign subsidiaries operate**. So **the home country is usually where the parent company is based** and the host countries are where the various subsidiaries operate on the market" (transcript [00:18:07]–[00:18:23]; handout p. 9: the "home" country is the one where the headquarters are; the "host" countries are those where the foreign subsidiaries operate). ⚠️ Headquarters at home, subsidiaries in the host countries.
+**Opzione:** The home country is where the headquarters are located, usually where the parent company is based; host countries are those where foreign subsidiaries operate.
+**Distrattori:**
+- The home country is where foreign subsidiaries operate; host countries are those where the headquarters are located, usually where the parent company is based.
+- Value proposition: the value that the company promises to deliver to its customers and stakeholders.
+- Early stage: the initial market entry and validation.
+
+**D:** ⚠️ How does lesson 26 define intra-firm trade and transfer pricing?
+**R:** "And then you have **intra-firm trade**. This refers to **the trading that takes place between different branches or subsidiaries of the same multinational company** [the transcript has "training"]. Finally, **the transfer pricing** refers to **the pricing of goods and services exchanged between subsidiaries of the same multinational corporation, which is a process often used to manage taxation** and tax-related commitments" (transcript [00:18:34]–[00:18:47]; handout p. 9: «il commercio», trade; "often used for tax management"). ⚠️ Both within **the same** multinational.
+**Opzione:** Intra-firm trade: the trading that takes place between different branches or subsidiaries of the same multinational company; transfer pricing: the pricing of goods and services exchanged between subsidiaries of the same multinational corporation, often used to manage taxation.
+**Distrattori:**
+- Intra-firm trade: the trading that takes place between different branches or subsidiaries of the same multinational company; transfer pricing: the pricing of goods and services exchanged between subsidiaries of different multinational corporations, often used to manage taxation.
+- Cliff-edge effect: the rapid increase in compliance obligations and requirements when a company grows beyond the limits of an SME.
+- Social start-up: driven by a social mission rather than just economic profit.
+
+**D:** How does lesson 26 define best practice, boil the ocean and core competency?
+**R:** "Moving on now to the phraseology, some of these phrases will also be common in everyday language, but some of them are a bit more specific to the corporate business world and to the management of companies. **Best practice** refers to **the most effective, efficient or acceptable way of doing something**. **Boil the ocean** means **trying to do something that is impossible or wasting time on an excessively difficult, unnecessary task**. **A core competency** refers to **the defining strength or main capability of the company** or potentially also of an individual who works for the company" (transcript [00:19:07]–[00:19:38]; handout p. 10: "an excessively difficult or unnecessary activity"; core competency only of the company). ⚠️ The strength of **the company**; *core business* is its main products, services or activities.
+**Opzione:** Best practice: the most effective, efficient or acceptable way of doing something; boil the ocean: trying to do something that is impossible or wasting time on an excessively difficult, unnecessary task; core competency: the defining strength or main capability of the company.
+**Distrattori:**
+- Best practice: the most effective, efficient or acceptable way of doing something; boil the ocean: trying to do something that is impossible or wasting time on an excessively difficult, unnecessary task; core competency: the defining strength or main capability of a competitor.
+- Core values: the fundamental principles that orient the corporate culture and guide its decision-making processes.
+- Exit: an acquisition or initial public offering (IPO).
+
+**D:** ⚠️ How does lesson 26 define cutting or bleeding edge, game changer and move the needle?
+**R:** "**The cutting edge or bleeding edge** refers to **the frontier of technological innovation**. **A game changer**, this is a phrase that is used very often, probably sometimes in a sort of hyping manner, refers to **a new idea or product that has a huge impact on the market or on a particular industry**. **Move the needle** means **to make a clear or measurable difference to an existing situation**" (transcript [00:19:49]–[00:20:12]; handout p. 10: game changer, an innovative idea or a new product with a considerable impact on the market; move the needle, literally "(make) the needle move"). ⚠️ A **huge** impact.
+**Opzione:** Cutting or bleeding edge: the frontier of technological innovation; game changer: a new idea or product that has a huge impact on the market or on a particular industry; move the needle: to make a clear or measurable difference to an existing situation.
+**Distrattori:**
+- Cutting or bleeding edge: the frontier of technological innovation; game changer: a new idea or product that has a negligible impact on the market or on a particular industry; move the needle: to make a clear or measurable difference to an existing situation.
+- Tagline or slogan: a short, easily memorable message or phrase that encapsulates the nature and distinctive identity of the brand.
+- Buyable start-ups: aimed at being acquired by larger companies.
+
+**D:** ⚠️ How does lesson 26 define back to the drawing board, drill down and deep dive?
+**R:** "Moving on, we have **back to the drawing board**, which is a sort of figurative expression that is used **when there is a need to start again after a plan or course of action fails or does not give the desired outcome**. **Drill down**, which means **to analyze a topic or some data sets in very great detail** with a lot of attention. **Deep dive** is **a thorough, in-depth analysis of a specific issue**" (transcript [00:20:37]–[00:20:58]; handout p. 10, which adds "(in terms of quality and/or quantity)" to the desired effects). ⚠️ *Drill down* and *deep dive* are both in-depth analysis: the first a verb, the second a noun. Back to the drawing board was already among the phrases of lesson 23.
+**Opzione:** Back to the drawing board: there is a need to start again after a plan or course of action fails or does not give the desired outcome; drill down: to analyze a topic or some data sets in very great detail; deep dive: a thorough, in-depth analysis of a specific issue.
+**Distrattori:**
+- Back to the drawing board: there is a need to start again after a plan or course of action fails or does not give the desired outcome; drill down: to analyze a topic or some data sets only in broad outline; deep dive: a thorough, in-depth analysis of a specific issue.
+- Mission statement: a very short statement of the central purpose of the company, what it tries to do in its main field of activity.
+- Accelerator: a fixed-term programme that provides mentorship, valuable advice and training for aspiring entrepreneurs, often culminating in a pitch event.
+
+**D:** ⚠️ How does lesson 26 define return on investment (ROI), win-win situation, low-hanging fruit and push the envelope?
+**R:** "And then we have **return on investment or ROI** with the acronym, which is **a key metric to measure the success and profitability of a particular action**" (transcript [00:20:20]; handout p. 10: "success **or** profitability"). "A **win-win situation** refers to **an outcome that benefits all the parties involved at the same time** in a specific situation" ([00:21:04]; p. 10: "clear benefits"). "**A low-hanging fruit is a target or a task that can be easily achieved without requiring additional resources or extra efforts**" ([00:21:31]; p. 10). "**Push the envelope** ... means, when it is used as a whole phrase, **to surpass, to go beyond standard limits or go beyond current capabilities**, to advance the frontier of what is possible" ([00:21:42]–[00:21:52]; p. 10). ⚠️ "Not to be taken literally but ... interpreted as whole units" ([00:21:14]). ROI, win-win situation and low-hanging fruit were already in lessons 13, 21 and 23.
+**Opzione:** ROI: a key metric to measure the success and profitability of a particular action; win-win situation: an outcome that benefits all the parties involved at the same time; low-hanging fruit: a target or task that can be easily achieved without requiring additional resources or extra efforts; push the envelope: to go beyond standard limits or current capabilities.
+**Distrattori:**
+- ROI: a key metric to measure the success and profitability of a particular action; win-win situation: an outcome that benefits all the parties involved at the same time; low-hanging fruit: a target or task that can be easily achieved without requiring additional resources or extra efforts; push the envelope: to stay within standard limits or current capabilities.
+- Corporate governance: the system and key people through which the company is managed and controlled.
+- Onboarding: the process through which new employees acquire the necessary knowledge, behaviors, skills and information to become effective members of the company.
+
+**D:** ⚠️ Which terms of large multinationals does lesson 26 list, and in which order?
+**R:** "Let's now focus on **the terminology of large multinationals** that can also be used in the company profiles describing them" (transcript [00:16:03]): **branch or office** ([00:16:11]), **conglomerate** ([00:16:21]), **joint venture** ([00:16:32]), **parent company** ([00:16:44]), **stateless corporation** ([00:16:55]), **subsidiary** ([00:17:10]), **foreign direct investment (FDI)** ([00:17:26]), **global value chain (GVC)** ([00:17:45]), **home country / host country** ([00:18:07]), **intra-firm trade** ([00:18:34]), **transfer pricing** ([00:18:47]). Handout p. 8–9, the same order. ⚠️ The **regulatory burden** is one of the phrases of SMEs.
+**Opzione:** Branch or office, conglomerate, joint venture, parent company, stateless corporation, subsidiary, foreign direct investment (FDI), global value chain (GVC), home country / host country, intra-firm trade, transfer pricing.
+**Distrattori:**
+- Branch or office, conglomerate, joint venture, parent company, stateless corporation, subsidiary, foreign direct investment (FDI), global value chain (GVC), home country / host country, intra-firm trade, regulatory burden.
+- Access to finance or capital, associated enterprise, autonomous enterprise, mom-and-pop business, small office, home office (SOHO).
+- Core business, key performance indicators (KPIs), strategic growth and goals, target market or audience, unique selling point or proposition (USP) or competitive edge, value proposition.
+
+**D:** ⚠️ Which phrases of large multinationals does lesson 26 list, and in which order?
+**R:** "Moving on now to **the phraseology**" (transcript [00:19:07]): **best practice** ([00:19:22]), **boil the ocean** ([00:19:28]), **core competency** ([00:19:38]), **cutting edge or bleeding edge** ([00:19:49]), **game changer** ([00:19:57]), **move the needle** ([00:20:12]), **return on investment or ROI** ([00:20:20]), **back to the drawing board** ([00:20:37]), **drill down** ([00:20:49]), **deep dive** ([00:20:58]), **win-win situation** ([00:21:04]), **low-hanging fruit** ([00:21:14]–[00:21:31]), **push the envelope** ([00:21:42]). Handout p. 10, the same order, introduced as some of the most frequent examples (p. 9). ⚠️ **Backbone of the economy** is one of the phrases of SMEs.
+**Opzione:** Best practice, boil the ocean, core competency, cutting or bleeding edge, game changer, move the needle, return on investment (ROI), back to the drawing board, drill down, deep dive, win-win situation, low-hanging fruit, push the envelope.
+**Distrattori:**
+- Best practice, boil the ocean, core competency, cutting or bleeding edge, game changer, move the needle, return on investment (ROI), back to the drawing board, drill down, deep dive, win-win situation, low-hanging fruit, backbone of the economy.
+- Backbone of the economy, cliff-edge effect, engine of growth or innovation, niche player, regulatory burden.
+- Care, collaboration, passion, sustainability, continuous learning and innovation, and responsibility, each associated with a particular visual element, a graphic symbol.
+
+**D:** ⚠️ How does lesson 26 define a start-up, and how can the word be written?
+**R:** "**A startup, that can be written as one word or as two separate words in English conjoined by a dash or a hyphen, is a newly established company which is characterized by strong growth prospects that is often driven by innovation in technology**" (transcript [00:24:34]–[00:24:41]). ⚠️ The handout: «start-up (o startup ...)», a recently created company characterised by prospects of **strong and rapid** growth, often thanks to technology "(and, more and more often, artificial intelligence)" (p. 13). ⚠️ **Newly** established.
+**Opzione:** A newly established company characterized by strong growth prospects, often driven by innovation in technology; it can be written as one word or as two words joined by a hyphen.
+**Distrattori:**
+- A long-established company characterized by strong growth prospects, often driven by innovation in technology; it can be written as one word or as two words joined by a hyphen.
+- Independent businesses with fewer than 250 employees and limited annual turnover or balance sheets.
+- Diversified: subsidiaries in various countries that are not horizontally or vertically integrated, but produce a number of different products.
+
+**D:** ⚠️ What do start-up companies typically involve, and what can successful ones achieve, according to lesson 26?
+**R:** "**Startup companies typically involve high risk, significant innovation and external funding from some investors. Successful startup businesses have the potential to expand quickly**, frequently operating in technologies, artificial intelligence, digital innovation or specialized sectors **to eventually become major market players in a relatively short period of time**" (transcript [00:24:51]–[00:25:13]). The handout: high **investment** risks, "with the counterpart of the potential considerable return", a lot of innovation and funding from external parties (p. 13). ⚠️ **High** risk, **external** funding.
+**Opzione:** High risk, significant innovation and external funding from some investors; successful start-ups have the potential to expand quickly and to become major market players in a relatively short period of time.
+**Distrattori:**
+- Low risk, significant innovation and external funding from some investors; successful start-ups have the potential to expand quickly and to become major market players in a relatively short period of time.
+- Contact details, engaging text and optionally some visuals to describe the company and its key accomplishments.
+- Care, collaboration, passion, sustainability, continuous learning and innovation, and responsibility, each associated with a particular visual element, a graphic symbol.
+
+**D:** ⚠️ Which key characteristics of start-up companies does lesson 26 list?
+**R:** "**The key characteristics, among others, of startup companies typically include scalability, innovation, high risk and uncertainty, and external funding**" (transcript [00:25:18]; handout p. 13, the same four in the same order). ⚠️ "Among others": an open list. ⚠️ **High** risk and **uncertainty**.
+**Opzione:** Scalability, innovation, high risk and uncertainty, and external funding.
+**Distrattori:**
+- Scalability, innovation, low risk and certainty, and external funding.
+- The history, services and/or products, mission, key personnel such as senior management, and highlights of the business.
+- Core business, key performance indicators (KPIs), strategic growth and goals, target market or audience, unique selling point or proposition (USP) or competitive edge, value proposition.
+
+**D:** ⚠️ How does lesson 26 define an accelerator, expansion or growth, and an exit?
+**R:** "**An accelerator is a fixed term program that provides mentorship, valuable advice and training for aspiring budding entrepreneurs.** These programs often culminate in **a pitch event**, so where the new business people, the new entrepreneurs have the opportunity to present, to propose their business idea to some external investors for funding. Then you have **expansion or growth**. This refers to **scaling operations and increasing the customer base**. **An exit** in this context refers to **an acquisition or initial public offering or IPO** with the acronym" (transcript [00:25:43]–[00:26:19]). ⚠️ The handout: programmes "usually of predefined duration" (p. 13); the exit is an acquisition or initial public offering, that is, the process by which a private company offers shares to the public for the first time, listing on a regulated market such as the stock exchange (p. 13), without the acronym IPO.
+**Opzione:** Accelerator: a fixed-term programme that provides mentorship, valuable advice and training for aspiring entrepreneurs, often culminating in a pitch event; expansion or growth: scaling operations and increasing the customer base; exit: an acquisition or initial public offering (IPO).
+**Distrattori:**
+- Accelerator: a fixed-term programme that provides mentorship, valuable advice and training for aspiring entrepreneurs, often culminating in a pitch event; expansion or growth: scaling down operations and reducing the customer base; exit: an acquisition or initial public offering (IPO).
+- Core business: the main products, services or activities that the company offers on the market.
+- Best practice: the most effective, efficient or acceptable way of doing something.
+
+**D:** ⚠️ How does lesson 26 define onboarding and a unicorn?
+**R:** "**Onboarding**, this specific term, refers to **the process through which new employees acquire necessary knowledge, behaviors, skills and information in order to become effective members of the company** when they are newly hired by that particular company. And **a unicorn** in the area of startup businesses is **a privately held company with a valuation exceeding 1 billion US dollars**. So a very profitable, a very successful company, which is characterized by **rapid growth, high-tech innovation and disruptive market potential**" (transcript [00:26:29]–[00:27:00]). ⚠️ The handout: knowledge, habits and skills, without information (p. 13); the unicorn is characterised by very rapid growth, great technological innovation and **considerable** market potential, without profitability (p. 14). ⚠️ **Privately held**. Question 5 of the test.
+**Opzione:** Onboarding: the process through which new employees acquire the necessary knowledge, behaviors, skills and information to become effective members of the company; unicorn: a privately held company with a valuation exceeding 1 billion US dollars, characterized by rapid growth, high-tech innovation and disruptive market potential.
+**Distrattori:**
+- Onboarding: the process through which new employees acquire the necessary knowledge, behaviors, skills and information to become effective members of the company; unicorn: a publicly listed company with a valuation exceeding 1 billion US dollars, characterized by rapid growth, high-tech innovation and disruptive market potential.
+- USP or competitive edge: what differentiates the company from its competition on the market.
+- Game changer: a new idea or product that has a huge impact on the market or on a particular industry.
+
+**D:** ⚠️ What are the seed stage and the early stage of a start-up, according to lesson 26?
+**R:** "**Early stage refers to the initial market entry and validation.** ... **The seed stage refers to seed funding, when you develop a concept and build a prototype of a product or service**" (transcript [00:27:27]–[00:27:44]; handout p. 14: the phase of the development of the concept and construction of the prototype, without seed funding; early stage, initial entry into the market and validation). ⚠️ Concept and prototype for the **seed** stage, market entry and validation for the **early** stage; in the list of phrases *early stage* comes before *seed stage*.
+**Opzione:** Seed stage: seed funding, when you develop a concept and build a prototype of a product or service; early stage: the initial market entry and validation.
+**Distrattori:**
+- Seed stage: the initial market entry and validation; early stage: seed funding, when you develop a concept and build a prototype of a product or service.
+- Engine of growth or innovation: the important role of SMEs in promoting economic growth and original, imaginative ideas to be and remain competitive in the market.
+- Drill down: to analyze a topic or some data sets in very great detail.
+
+**D:** How does lesson 26 define an angel fund, buyable start-ups, small business start-ups and a social start-up?
+**R:** "Moving on to some phrases, we have **angel fund**, which refers to **a group of angel investors who work together and coordinate in the investment process**. **Buyable startups are aimed at being acquired by larger companies**" (transcript [00:27:14]–[00:27:22]). "**Small business startups are smaller, family-funded typically or self-funded, with lower, slower growth goals.** And **a social startup**, as the name suggests, is **driven by a social mission rather than just economic profit**" ([00:27:55]–[00:28:05]). Handout p. 14: angel fund, a group of investors ... in the process of investing in a start-up; «Buyable start-up» in the singular. ⚠️ **Lower, slower** growth goals. In lesson 23 the business angel is **a person** who invests his or her own money in start-ups.
+**Opzione:** Angel fund: a group of angel investors who work together and coordinate in the investment process; buyable start-ups: aimed at being acquired by larger companies; small business start-ups: smaller, typically family-funded or self-funded, with lower, slower growth goals; social start-up: driven by a social mission rather than just economic profit.
+**Distrattori:**
+- Angel fund: a group of angel investors who work together and coordinate in the investment process; buyable start-ups: aimed at being acquired by larger companies; small business start-ups: smaller, typically family-funded or self-funded, with higher, faster growth goals; social start-up: driven by a social mission rather than just economic profit.
+- Regulatory burden: the complex challenges that small firms have to deal with to satisfy, among others, tax, fiscal and legal requirements to operate on the market legally.
+- Deep dive: a thorough, in-depth analysis of a specific issue.
+
+**D:** ⚠️ How is a joint venture defined among the terms of large multinationals and among the phrases of start-ups, in lesson 26?
+**R:** Among the terms of multinationals: "**A joint venture is a business arrangement where two or more parties, often a multinational and a local firm, share capital, risks and profits**" (transcript [00:16:32]–[00:16:41]; handout p. 9). Among the phrases of start-ups: "**A joint venture is an arrangement, partnership or investment among a group of individuals or entities spanning a limited time period with the purpose of achieving a particular objective**" ([00:27:32]; p. 14). ⚠️ Two different definitions, both true, each in its own section: shared **capital, risks and profits** for multinationals, a **limited time period** and **a particular objective** for start-ups.
+**Opzione:** Among the terms of multinationals: a business arrangement where two or more parties, often a multinational and a local firm, share capital, risks and profits; among the phrases of start-ups: an arrangement, partnership or investment among a group of individuals or entities spanning a limited time period to achieve a particular objective.
+**Distrattori:**
+- Among the terms of multinationals: a business arrangement where two or more parties, often a multinational and a local firm, share capital, risks and profits; among the phrases of start-ups: an arrangement, partnership or investment among a group of individuals or entities spanning an unlimited time period to achieve a particular objective.
+- Cliff-edge effect: the rapid increase in compliance obligations and requirements when a company grows beyond the limits of an SME.
+- Push the envelope: to go beyond standard limits or current capabilities.
+
+**D:** ⚠️ Which terms and which phrases of start-ups does lesson 26 list, and in which order?
+**R:** "Let's now focus on the terms, the specialized technical terms that are used to describe startups" (transcript [00:25:36]): **accelerator** ([00:25:43]), **expansion or growth** ([00:26:12]), **exit** ([00:26:19]), **onboarding** ([00:26:29]), **unicorn** ([00:26:46]). "Moving on to some phrases" ([00:27:14]): **angel fund** ([00:27:15]), **buyable start-ups** ([00:27:22]), **early stage** ([00:27:27]), **joint venture** ([00:27:32]), **seed stage** ([00:27:44]), **small business start-ups** ([00:27:55]), **social start-up** ([00:28:05]). Handout p. 13–14, the same order. ⚠️ The **stateless corporation** is one of the terms of multinationals.
+**Opzione:** Terms: accelerator, expansion or growth, exit, onboarding, unicorn; phrases: angel fund, buyable start-ups, early stage, joint venture, seed stage, small business start-ups, social start-up.
+**Distrattori:**
+- Terms: accelerator, expansion or growth, exit, onboarding, unicorn; phrases: angel fund, buyable start-ups, early stage, joint venture, seed stage, small business start-ups, stateless corporation.
+- Company history or milestones, core values, corporate governance, mission statement, tagline or slogan, vision statement.
+- Contact details, engaging text and optionally some visuals to describe the company and its key accomplishments.
+
+**D:** ⚠️ Which terms and which phrases of SME company profiles does lesson 26 list, and in which order?
+**R:** "Let's now discuss the terminology, the technical specialized terminology of company profiles, particularly of small and medium-sized enterprises" (transcript [00:06:36]): **access to finance or capital** ([00:06:46]), **associated enterprise** ([00:06:57]), **autonomous enterprise** ([00:07:06]), **mom-and-pop business** ([00:07:17]), **small office, home office (SOHO)** ([00:07:33]). "Now let's broaden our focus on to the phraseology" ([00:07:58]): **backbone of the economy** ([00:08:08]), **cliff-edge effect** ([00:08:26]), **engine of growth or innovation** ([00:08:39]), **niche player** ([00:08:57]), **regulatory burden** ([00:09:26]). Handout p. 4–5, the same order. ⚠️ **Transfer pricing** is one of the terms of multinationals.
+**Opzione:** Terms: access to finance or capital, associated enterprise, autonomous enterprise, mom-and-pop business, small office, home office (SOHO); phrases: backbone of the economy, cliff-edge effect, engine of growth or innovation, niche player, regulatory burden.
+**Distrattori:**
+- Terms: access to finance or capital, associated enterprise, autonomous enterprise, mom-and-pop business, small office, home office (SOHO); phrases: backbone of the economy, cliff-edge effect, engine of growth or innovation, niche player, transfer pricing.
+- Branch or office, conglomerate, joint venture, parent company, stateless corporation, subsidiary, foreign direct investment (FDI), global value chain (GVC), home country / host country, intra-firm trade, transfer pricing.
+- Best practice, boil the ocean, core competency, cutting or bleeding edge, game changer, move the needle, return on investment (ROI), back to the drawing board, drill down, deep dive, win-win situation, low-hanging fruit, push the envelope.
+
+**D:** ⚠️ What do the acronyms SME, SOHO, USP, KPI, MNC, MNE, FDI, GVC, ROI and IPO stand for, according to lesson 26?
+**R:** **SME**, "small and medium-sized enterprise, so SMEs in the plural" (transcript [00:01:48]; handout p. 3, which gives the Italian PMI); **SOHO**, "small office, home office" ([00:07:33]; p. 5); **USP**, "the unique selling point or unique selling proposition with the acronym USP" ([00:05:56]; p. 4); **KPI**, key performance indicators (p. 4: «Key performance indicators (KPI)»; the lecturer says only the full form, [00:05:14]); **MNC**, "a large multinational corporation with the acronym MNC" ([00:13:43]); **MNE**, "multinational enterprises, hence the acronym MNEs" ([00:14:06]); **FDI**, "Foreign Direct Investment or FDI in the acronym" ([00:17:26]; p. 9); **GVC**, "the Global Value Chain, or GVC for short" ([00:17:45]; p. 9); **ROI**, "return on investment or ROI with the acronym" ([00:20:20]; p. 10); **IPO**, "an acquisition or initial public offering or IPO with the acronym" ([00:26:19]). ⚠️ SME as an English acronym, MNC, MNE and IPO are only in the lecture (the handout has the Italian PMI), KPI only in the handout. In lesson 21, SME stands for small to medium enterprise.
+**Opzione:** SME: small and medium-sized enterprise; SOHO: small office, home office; USP: unique selling point or proposition; KPI: key performance indicator; MNC: multinational corporation; MNE: multinational enterprise; FDI: foreign direct investment; GVC: global value chain; ROI: return on investment; IPO: initial public offering.
+**Distrattori:**
+- SME: small and medium-sized enterprise; SOHO: small office, home office; USP: unique selling point or proposition; KPI: key profit indicator; MNC: multinational corporation; MNE: multinational enterprise; FDI: foreign direct investment; GVC: global value chain; ROI: return on investment; IPO: initial public offering.
+- Associated enterprise: a business with 25–50% ownership by another firm; autonomous enterprise: an independent business with less than 25% ownership by another firm.
+- Parent company: the main company, usually headquartered in a home country, that controls foreign affiliates.
+
+**D:** ⚠️ According to the self-assessment test of lesson 26 (question 1), which types of companies are indicated by the acronym SMEs in business English?
+**R:** **"Small and medium-sized enterprises"**: "Small and medium-sized enterprises, whose acronym in English is SME for small and medium-sized enterprise, so SMEs in the plural, are independent businesses with fewer than 250 employees and limited annual turnover or balance sheets" (transcript [00:01:48]–[00:02:00]; handout p. 3, «piccole e medie imprese (PMI)»). The key is also the English title of the section given as the reference paragraph. ⚠️ The three distractors are invented expansions that keep the initials S, M and E; *shareholders* and *equity* come from the financial statements of lesson 25.
+**Opzione:** small and medium-sized enterprises
+**Distrattori:**
+- shared median entity businesses
+- single main employer companies
+- shareholders' major equity entities
+
+**D:** ⚠️ According to the self-assessment test of lesson 26 (question 2), which one of these companies qualifies as an SME in Europe?
+**R:** **"175 employees and turnover of 45 million Euros"**: "In Europe, medium-sized enterprises typically have **fewer than 250 employees** and their **turnover is less than 50 million euros**, while small enterprises have fewer than 50 members of staff and a turnover that is below 10 million euros" (transcript [00:02:12]–[00:02:26]; handout p. 3). 175 is fewer than 250, and 45 million is less than 50 million. ⚠️ A two-axis matrix: 100 employees and 55 million is right on employees only; 500 and 65 million, 350 and 95 million fail on both. ⚠️ The handout speaks of **balance sheets** for medium-sized enterprises; the key holds on either reading.
+**Opzione:** 175 employees and turnover of 45 million Euros
+**Distrattori:**
+- 500 employees and turnover of 65 million Euros
+- 100 employees and turnover of 55 million Euros
+- 350 employees and turnover of 95 million Euros
+
+**D:** ⚠️ According to the self-assessment test of lesson 26 (question 3), which one of these is not a typical element of a company profile?
+**R:** **"Failed product launches"**: "Typically, a company profile includes **the history, services and or products, mission**, key personnel such as senior management and highlights of the business in question" (transcript [00:00:32]; handout p. 3). ⚠️ History, services and products, and mission are the first three items of the list, in the same order; failed product launches are not in it. A company profile is "a very important marketing tool", with "engaging text and optionally some visuals to describe the company and its key accomplishments" ([00:00:48]–[00:01:04]; p. 3): it presents successes, not failures.
+**Opzione:** failed product launches
+**Distrattori:**
+- history
+- services and products
+- mission
+
+**D:** ⚠️ According to the self-assessment test of lesson 26 (question 4), which one of these is not a common characteristic of large multinationals?
+**R:** **"Very young CEO"**: "The key characteristics of large multinationals include international operations and investment, **some form of centralized control, large-scale business** across countries typically, **global strategies** and strong, easily identifiable brands" (transcript [00:14:26]; handout p. 8). ⚠️ Centralized control, large-scale business and global strategies are the second, third and fourth items of the list, in the lecturer's words; the age of the CEO is never mentioned in the lesson.
+**Opzione:** very young CEO
+**Distrattori:**
+- centralized control
+- large-scale business
+- global strategies
+
+**D:** ⚠️ According to the self-assessment test of lesson 26 (question 5), what is a unicorn in the terminology of start-up companies?
+**R:** **"A private company valued at more than 1 billion US Dollars"**: "a unicorn in the area of startup businesses is **a privately held company with a valuation exceeding 1 billion US dollars**. So a very profitable, a very successful company, which is characterized by rapid growth, high-tech innovation and disruptive market potential" (transcript [00:26:46]–[00:27:00]; handout p. 14: «un'azienda privata con una valutazione di oltre un miliardo di dollari statunitensi»). ⚠️ The public company that succeeds "for a short period of time" inverts *private* and turns speed into duration; the highly profitable company in an emerging market keeps the lecturer's "very profitable" but drops the defining features, and the lesson never mentions emerging markets (the handout has no profitability: "considerable market potential", p. 14); the very large company with very high salaries has no support in the lesson, and its *salaries* come from the quiz of lesson 25.
+**Opzione:** a private company valued at more than 1 billion US Dollars
+**Distrattori:**
+- a public company that becomes successful very quickly and for a short period of time
+- a highly profitable new company in an emerging market
+- a very large company that pays very high salaries to its senior executives
