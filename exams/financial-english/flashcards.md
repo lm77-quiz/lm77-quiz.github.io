@@ -9436,3 +9436,373 @@
 - press, ergonomy, size, tendency, epistemology and latency
 - print, external, secret, tabular, enormous and lethal
 - progress, extraction, synthetic, territory, elegance and luck
+
+## Lezione 30 — Business proposals in English
+
+**D:** ⚠️ How does lesson 30 define business proposals, and what are they meant to obtain?
+**R:** "To introduce business proposals, we can say that **they are persuasive documents or presentations addressed to a prospective client, partner, or investor to obtain new business, secure funding, or propose a project or deal**" (transcript [00:00:22]–[00:00:26]). They "outline a specific solution to a problem", detailing the scope of work, the deliverables, the timeline and pricing ([00:00:38]). ⚠️ The handout: «un documento o una presentazione formale che mira a convincere un cliente, un partner o un investitore», a **formal** document or presentation that aims to convince a client, a partner or an investor, to obtain new business opportunities, secure **external** funding or propose a project or deal (p. 4). *Persuasive* for the lecturer, *formal* for the handout. The forms are many: "presentations, talks, brochures, et cetera" ([00:00:52]; the handout: presentations, «vendite», sales, brochures). Question 1 of the test asks for the addressees.
+**Opzione:** Persuasive documents or presentations addressed to a prospective client, partner or investor to obtain new business, secure funding, or propose a project or deal.
+**Distrattori:**
+- Persuasive documents or presentations addressed to a prospective client, partner or investor to report past results, justify expenses, or close a completed project or deal.
+- Master service agreement: a contract outlining the overarching terms and conditions for long-term service.
+- A short, high-level overview of the proposal's main points, highlighting its strengths and attractions.
+
+**D:** ⚠️ What is a sales pitch aimed at, and what does it typically highlight, according to lesson 30?
+**R:** "A typical example is that of a sales pitch to explain why a company is the best choice for an investment, a product or service, trying to be as persuasive as possible. **A sales pitch or sales presentation is a short oral presentation aimed at convincing someone to buy a product or service, which typically highlights the benefits and value proposition in a focused and compelling manner**" (transcript [00:01:01]–[00:01:14]). ⚠️ The handout: «un breve discorso», a short speech, **possibly supported by visual elements such as slides or short practical demonstrations** of the product or service, that aims to convince the listener (an individual or a group of people) to buy a product or service, highlighting the benefits and the value proposition in a very specific and attractive way (p. 4). The visual aids are only in the handout. Question 2 of the test asks what a sales pitch is: "a typically solicited short oral presentation". The value proposition came back from lessons 26–29.
+**Opzione:** It is aimed at convincing someone to buy a product or service, and typically highlights the benefits and value proposition in a focused and compelling manner.
+**Distrattori:**
+- It is aimed at convincing someone to buy a product or service, and typically highlights the risks and technical limitations in a neutral and detailed manner.
+- To create effect and impact rather than literally to get an answer, as in: do you really want to see your unhappy customers complaining on social media?
+- Request for information: used to gather information and identify potential vendors to understand available solutions.
+
+**D:** ⚠️ What is the main purpose of business proposals, and why is persuasion essential to them, according to lesson 30?
+**R:** "**The main purpose of business proposals is to convince the receiver or the group of receivers to approve a project, purchase a service or enter a partnership through a deal, which is why persuasion is an essential element of business proposals**" (transcript [00:01:57]). All business proposals share it, "regardless of whether they are oral, spoken, or written, and of the product, service, or market that they focus on" ([00:01:37]). The handout: to convince the person or people addressed to approve a project, a purchase or a service, or «ufficializzare una collaborazione tramite uno specifico accordo», to formalize a collaboration through a specific deal; persuasion is an essential element (p. 4).
+**Opzione:** To convince the receiver or group of receivers to approve a project, purchase a service or enter a partnership through a deal, which is why persuasion is an essential element.
+**Distrattori:**
+- To inform the receiver or group of receivers about a project, a service or a partnership without asking for a deal, which is why persuasion plays only a minor role.
+- With multiple rehearsals and dry runs, to ensure a natural delivery, using notes or bullet points for quick reference rather than a full script.
+- Request for quote or quotation: used when buyers know exactly what they need and are looking for the best price, typically for standard or already existing goods or services.
+
+**D:** ⚠️ What different types of business proposals does lesson 30 distinguish?
+**R:** "There are different types of business proposals, which means that they can be **solicited, which means requested by a client, or unsolicited, sent unilaterally by the company**, by the business, to propose new partnerships, new deals, and take place **in person**, with face-to-face meeting or presentation, or conversely **remotely**, for example via email, through the internet, via teleconference or on the phone" (transcript [00:02:16]–[00:02:45]). The handout: «richieste (cioè invitate o sollecitate espressamente da un cliente)», requested, that is expressly invited or solicited by a client, or not requested, sent unilaterally by the company to propose a new collaboration; in person or remotely (by phone, by email, through the Internet with a video call) (p. 4). ⚠️ **Solicited** = requested by a client; **unsolicited** = sent unilaterally by the company. Question 2 of the test calls the sales pitch "typically solicited".
+**Opzione:** Solicited (requested by a client) or unsolicited (sent unilaterally by the company), and taking place in person (face to face) or remotely (via email, the internet, teleconference or phone).
+**Distrattori:**
+- Solicited (sent unilaterally by the company) or unsolicited (requested by a client), and taking place in person (face to face) or remotely (via email, the internet, teleconference or phone).
+- High-stakes interaction, emotional intelligence, dynamic presentation and real-time feedback.
+- Through pronouns and adjectives like we, us and our, to build rapport and make listeners and readers feel more involved in what is being proposed.
+
+**D:** ⚠️ What are the five main components of typical business proposals, in the lecturer's order?
+**R:** While contents and terms may vary, "some main components tend to remain common and constant" ([00:02:50]): the **executive summary**, "a short, high-level overview of the proposal's main points, highlighting its strengths and attractions"; the **problem statement**, "an explanation of the potential client's needs or pain points"; the **offered solution**, "an explanation of the approach and answers that are offered to solve the identified problems or problem"; **deliverables and timeline**, "a clear description of what will be produced, what will be delivered and by when, with a clear time sequence"; **pricing and terms**, "the cost, the payment conditions and legal constraints that apply to whatever is offered or sold" (transcript [00:03:11]–[00:04:08]). Handout p. 4–5: the same five, in the same order; ⚠️ the problem statement explains «necessità o problemi», needs or problems, and pricing and terms include «aspetti legali», legal aspects. Question 3 of the test names three of them, with deliverables and timeline as two items. The **funding request** is the last section of a business plan (lesson 28).
+**Opzione:** Executive summary, problem statement, offered solution, deliverables and timeline, pricing and terms.
+**Distrattori:**
+- Executive summary, problem statement, offered solution, deliverables and timeline, funding request.
+- Be personable, use stories, prepare for technical issues, be concise and be honest.
+- Guaranteed, proven, free, easy, trusted, immediate.
+
+**D:** ⚠️ How does lesson 30 describe the executive summary of a business proposal?
+**R:** "Typically, there is an executive summary. **This is a short, high-level overview of the proposal's main points, highlighting its strengths and attractions**" (transcript [00:03:11]–[00:03:14]). ⚠️ The handout: a short summary overview of the main points of the business proposal, underlining its strengths and «i motivi principali per cui è valida», **the main reasons why it is valid** (p. 4). The term came back from lesson 28, where it is the first of the nine typical sections of a business plan, an engaging, compelling, short, typically one-page summary: both definitions are true, each in its own lesson.
+**Opzione:** A short, high-level overview of the proposal's main points, highlighting its strengths and attractions.
+**Distrattori:**
+- A long, detailed analysis of the proposal's weakest points, highlighting its risks and limitations.
+- Use open and confident body language and maintain eye contact with your audience to establish trust, rather than just looking at slides, your notes or the screen.
+- Request for proposal: a formal document requesting offers from vendors and providers to solve a specific need.
+
+**D:** ⚠️ What provides evidence of the expertise and professional credibility of whoever makes a business proposal, and when may it be left out, according to lesson 30?
+**R:** "Educational qualifications are also important because they provide evidence of the expertise and professional credibility of an individual. This has to do with **educational background, successful case studies, testimonials or endorsements**, for example by some business partners or some clients and existing customers" (transcript [00:04:13]–[00:04:31]). "However, this information may not need to be included in the specific business proposal, for example, **in the case in which an investor or prospective client has already examined the CV or product portfolio and invited you specifically to give a sales pitch**" ([00:04:44]–[00:05:00]): the proposal can then focus on new information. The handout: the school and possibly academic path, successful case studies, «testimonial o dichiarazioni di sostegno e apprezzamento», testimonials or statements of support and appreciation (p. 5).
+**Opzione:** Educational background, successful case studies, testimonials or endorsements; they may be left out if an investor or prospective client has already examined the CV or product portfolio and invited you to give a sales pitch.
+**Distrattori:**
+- Educational background, successful case studies, testimonials or endorsements; they must always be included, even if an investor or prospective client has already examined the CV or product portfolio and invited you to give a sales pitch.
+- Executive summary, problem statement, offered solution, deliverables and timeline, pricing and terms.
+- Unlike written proposals, they are highly interactive: they allow for real-time feedback, immediate clarification of doubts, answers to questions, and the opportunity to build rapport and trust.
+
+**D:** ⚠️ What is the main difference between a business proposal and a business plan, according to lesson 30?
+**R:** "The main difference, which is very important, between a business proposal and a business plan is that **the latter, the business plan, is an internal document which outlines a long-term, high-level strategy. In contrast, a business proposal is an externally facing, short-term document which is designed to win a specific deal**, usually offering specific solutions to a well-defined problem or need" (transcript [00:05:24]–[00:05:39]). The handout: a business proposal is «un documento (o una presentazione) rivolta all'esterno», a document (or a presentation) addressed to the outside, about the short term (p. 5). ⚠️ The business plan came back from lesson 28 (a detailed formal written document, a sort of roadmap for success) and lesson 29 (it often focuses on start-up operations).
+**Opzione:** A business plan is an internal document outlining a long-term, high-level strategy; a business proposal is an externally facing, short-term document designed to win a specific deal.
+**Distrattori:**
+- A business proposal is an internal document outlining a long-term, high-level strategy; a business plan is an externally facing, short-term document designed to win a specific deal.
+- Typically live, occasionally pre-recorded, face-to-face or video conference-based presentations designed to persuade a potential client or business partner to take a certain course of action.
+- Evidence and logic (data, expert opinions and research), a sense of urgency, and creativity and humour, depending on the circumstances and cultural sensitivities involved.
+
+**D:** ⚠️ How does lesson 30 define persuasive language, and in which fields is it commonly used?
+**R:** "**Persuasive language, in general, concerns communication aimed at influencing emotions, opinions or actions and reactions through linguistic and rhetorical devices, and it is commonly used in advertising, business and politics, among many other fields, to evoke specific feelings or create a sense of urgency, of need for action**" (transcript [00:05:55]–[00:06:12]). The handout: verbal communication that aims to influence emotions, opinions or (re)actions of the listener or reader through linguistic and rhetorical mechanisms, used regularly in many situations, «come ad esempio», such as, advertising, business and politics (p. 5). ⚠️ The list of fields is open. It is used to sell products or services, to convince people to accept a point of view or to agree on an argument ([00:06:25]): "a very powerful tool for achieving objectives in a variety of professional settings, careers, as well as everyday situations" ([00:06:55]).
+**Opzione:** Communication aimed at influencing emotions, opinions or actions and reactions through linguistic and rhetorical devices, commonly used in advertising, business and politics, among many other fields.
+**Distrattori:**
+- Communication aimed at influencing emotions, opinions or actions and reactions through linguistic and rhetorical devices, used only in advertising and never in business or politics.
+- Persuasive documents or presentations addressed to a prospective client, partner or investor to obtain new business, secure funding, or propose a project or deal.
+- They are very frequently the final step in a vendor selection process, and often take place after an initial written proposal has been reviewed, making them crucial for finalizing actual decisions.
+
+**D:** ⚠️ Which words does lesson 30 give as examples of power words?
+**R:** "We can start from talking about power words. These are words that evoke mostly positive emotion or confidence. So you have words such as **guaranteed, proven, free, easy, trusted, immediate**" (transcript [00:07:23]–[00:07:32]). Handout p. 6: the same six, in the same order. ⚠️ *Miraculous, essential, vital, devastating, disastrous* are the examples of **emotive** words, and *we, us* and *our* those of **inclusive language**. Question 4 of the test asks what power words are associated with: "positive feelings and confidence".
+**Opzione:** Guaranteed, proven, free, easy, trusted, immediate.
+**Distrattori:**
+- Guaranteed, proven, free, easy, trusted, disastrous.
+- Miraculous, essential, vital, devastating, disastrous.
+- We, us and our.
+
+**D:** ⚠️ What are emotive words, and which examples does lesson 30 give?
+**R:** "**Emotive words can be positive or negative and appeal to the audience's emotion.** So, for example, adjectives like **miraculous, essential, vital, devastating, disastrous**, the last two, of course, being more negative or clearly negative" (transcript [00:07:49]–[00:08:05]). Handout p. 6: they can be positive or negative and appeal to the emotions of the reader or listener; the same five examples. ⚠️ Power words "evoke **mostly positive** emotion or confidence" ([00:07:27]); emotive words can be positive **or negative**.
+**Opzione:** They can be positive or negative and appeal to the audience's emotion, e.g. miraculous, essential, vital, devastating, disastrous.
+**Distrattori:**
+- They evoke mostly positive emotion or confidence, e.g. guaranteed, proven, free, easy, trusted, immediate.
+- Limited special offer, only while stocks last, apply or sign the deal today.
+- Audience, structure, personnel, practice and visuals.
+
+**D:** ⚠️ How does inclusive language work as a persuasive device, according to lesson 30?
+**R:** "In addition, **inclusive language works through the use of pronouns and adjectives like we, us and our in English to build rapport**, to sort of establish a connection, a relationship and make the listener or listeners and reader or readers of a business proposal feel more involved in what is being proposed" (transcript [00:08:08]–[00:08:18]). The handout: pronouns and **possessive** adjectives like we, us and our, to establish a connection and make whoever listens to or reads a business proposal feel directly involved (p. 6); "to build rapport" is only the lecturer's. ⚠️ Not the inclusive language of lessons 21 and 22, language free from prejudice, stereotypes or discrimination: the same name for a different concept, each true in its own lesson.
+**Opzione:** Through pronouns and adjectives like we, us and our, to build rapport and make listeners and readers feel more involved in what is being proposed.
+**Distrattori:**
+- Through pronouns and adjectives like you, your and yours, to keep a distance and make listeners and readers feel less involved in what is being proposed.
+- It is aimed at convincing someone to buy a product or service, and typically highlights the benefits and value proposition in a focused and compelling manner.
+- Service level agreement: it defines the expected service performance standards, for example 24/7 availability or a maximum response time.
+
+**D:** ⚠️ What are rhetorical questions used for in persuasive language, and which example does lesson 30 give?
+**R:** "Finally, **rhetorical questions are used to create effect and impact, rather than literally to get an answer.** As in the instance of, **do you really want to see your unhappy customers complaining on social media?**" (transcript [00:08:32]). "It's not a genuine question, if you like, but it's done to get the listener or the reader to reflect" on the serious implications for the company ([00:09:02]). The handout: to create an effect on the interlocutors rather than to obtain an actual answer; the real aim is to raise a problem and instil «una specie di senso di colpa per omissione», a sort of sense of guilt by omission, which makes them pay attention to the solutions of the proposal (p. 6). Among the persuasive phrases, rhetorical questions have "How could anyone possibly...?" and "Is it really worth...?" ([00:12:08]; p. 7).
+**Opzione:** To create effect and impact rather than literally to get an answer, as in: do you really want to see your unhappy customers complaining on social media?
+**Distrattori:**
+- To literally get an answer rather than to create effect and impact, as in: do you really want to see your unhappy customers complaining on social media?
+- To convince the receiver or group of receivers to approve a project, purchase a service or enter a partnership through a deal, which is why persuasion is an essential element.
+- They can be positive or negative and appeal to the audience's emotion, e.g. miraculous, essential, vital, devastating, disastrous.
+
+**D:** ⚠️ Which tools and strategies for persuasion in English does lesson 30 present?
+**R:** Three, in the same order in both sources. **Evidence and logic**, "very important in establishing the credibility and persuasive potential of the speaker or writer of a business proposal. Therefore, using data, expert opinions and research are all very helpful ways to present strong arguments" (transcript [00:09:15]–[00:09:30]); ⚠️ the handout adds data «preferibilmente provenienti da fonti autorevoli e accreditate, oltre che recenti e verificabili», preferably from authoritative and accredited, recent and verifiable sources (p. 6). A **sense of urgency**, "creating the feeling that the response to what is heard or read is very important and needs to happen quickly" ([00:09:41]). **Creativity and humour**, "for example through puns, play on words, wit, jokes", "depending on the circumstances and cultural sensitivities involved, especially in international and intercultural contexts" ([00:10:33]; p. 7).
+**Opzione:** Evidence and logic (data, expert opinions and research), a sense of urgency, and creativity and humour, depending on the circumstances and cultural sensitivities involved.
+**Distrattori:**
+- Evidence and logic (data, expert opinions and research), a sense of urgency, and creativity and humour, which work in the same way in every culture and context.
+- Solicited (requested by a client) or unsolicited (sent unilaterally by the company), and taking place in person (face to face) or remotely (via email, the internet, teleconference or phone).
+- Use open and confident body language and maintain eye contact with your audience to establish trust, rather than just looking at slides, your notes or the screen.
+
+**D:** ⚠️ Which typical examples of a sense of urgency does lesson 30 give, among the tools and strategies for persuasion?
+**R:** "Many texts that try to be persuasive rely on a sense of urgency, which involves creating the feeling that the response to what is heard or read is very important and needs to happen quickly, and action must be taken now. Typical examples ... are **limited special offer** ... **Only while stocks last** ... and **apply or sign the deal today**" (transcript [00:09:41]–[00:10:08]). Handout p. 6–7: ‘limited special offer’, ‘only while stocks last’ and ‘apply / sign the deal today’. ⚠️ Among the categories of persuasive phrases, urgency also has "Now is the time to..." and "We/You must act..." ([00:10:59]; p. 7).
+**Opzione:** Limited special offer, only while stocks last, apply or sign the deal today.
+**Distrattori:**
+- Limited special offer, only while stocks last, take your time and think it over.
+- Audience, structure, personnel, practice and visuals.
+- High-stakes interaction, emotional intelligence, dynamic presentation and real-time feedback.
+
+**D:** ⚠️ In which six categories does lesson 30 group persuasive terms and phrases in English, and which phrases go with each?
+**R:** In the same order in both sources (transcript [00:10:59]–[00:12:18]; handout p. 7): **urgency**: "Now is the time to...", "We/You must act..."; **authority**: "It is proven that...", "Research suggests...", "Research has shown...", "The fact of the matter is..."; **evidence**: "There is overwhelming evidence to show...", "Based on..."; **confidence**: "Without a doubt...", "Clearly...", "Anybody can see...", "to sort of generate a feeling of consensus"; **engagement**: "Imagine a world where...", "Let's unlock your potential", "Just think about..."; **rhetorical questions**: "How could anyone possibly...?", "Is it really worth...?" (the lecturer: "Is it really worth damaging your company's reputation instead of investing a thousand dollars"). ⚠️ *It is proven that* and *research has shown* establish **authority**, not evidence.
+**Opzione:** Urgency (now is the time to, we/you must act), authority (it is proven that, research suggests, research has shown, the fact of the matter is), evidence (there is overwhelming evidence to show, based on), confidence (without a doubt, clearly, anybody can see), engagement (imagine a world where, let's unlock your potential, just think about), rhetorical questions (how could anyone possibly, is it really worth).
+**Distrattori:**
+- Urgency (now is the time to, we/you must act), authority (there is overwhelming evidence to show, based on), evidence (it is proven that, research suggests, research has shown, the fact of the matter is), confidence (without a doubt, clearly, anybody can see), engagement (imagine a world where, let's unlock your potential, just think about), rhetorical questions (how could anyone possibly, is it really worth).
+- A business plan is an internal document outlining a long-term, high-level strategy; a business proposal is an externally facing, short-term document designed to win a specific deal.
+- Communication aimed at influencing emotions, opinions or actions and reactions through linguistic and rhetorical devices, commonly used in advertising, business and politics, among many other fields.
+
+**D:** ⚠️ How does lesson 30 describe oral or spoken business proposals?
+**R:** "**Oral or spoken business proposals are typically live, occasionally [...] prerecorded, face-to-face or video conference-based presentations, which are designed to persuade a potential client or business partner to take a certain course of action**" (transcript [00:12:49]; the transcript has "occasionally infrequently prerecorded"). ⚠️ The handout: usually made live in person (or **occasionally pre-recorded**, for example when the company's staff and the potential clients are very far apart and the time difference does not allow a video call in shared office hours) or by videoconference, to convince a potential client or business partner to take some actions (p. 8). The reason for pre-recording is only in the handout. Typically **live**, only **occasionally** pre-recorded.
+**Opzione:** Typically live, occasionally pre-recorded, face-to-face or video conference-based presentations designed to persuade a potential client or business partner to take a certain course of action.
+**Distrattori:**
+- Typically pre-recorded, occasionally live, face-to-face or video conference-based presentations designed to persuade a potential client or business partner to take a certain course of action.
+- Educational background, successful case studies, testimonials or endorsements; they may be left out if an investor or prospective client has already examined the CV or product portfolio and invited you to give a sales pitch.
+- Evidence and logic (data, expert opinions and research), a sense of urgency, and creativity and humour, depending on the circumstances and cultural sensitivities involved.
+
+**D:** ⚠️ What distinguishes oral or spoken business proposals from written ones, according to lesson 30?
+**R:** "**Unlike written proposals, oral or spoken presentations are highly interactive in that they allow for real-time feedback, immediate clarification of doubts, answers to questions, and the opportunity to build rapport and trust**" (transcript [00:13:17]–[00:13:32]). The handout: unlike written proposals, oral sales presentations are usually interactive, with real-time feedback, immediate clarification of doubts and answers to questions, and the opportunity to establish an interpersonal relationship and nurture mutual trust (p. 8). Real-time feedback is also one of their four qualities ([00:14:46]).
+**Opzione:** Unlike written proposals, they are highly interactive: they allow for real-time feedback, immediate clarification of doubts, answers to questions, and the opportunity to build rapport and trust.
+**Distrattori:**
+- Like written proposals, they are not interactive: they do not allow for real-time feedback, immediate clarification of doubts, answers to questions, or the opportunity to build rapport and trust.
+- To create effect and impact rather than literally to get an answer, as in: do you really want to see your unhappy customers complaining on social media?
+- A business plan is an internal document outlining a long-term, high-level strategy; a business proposal is an externally facing, short-term document designed to win a specific deal.
+
+**D:** ⚠️ Why are oral or spoken business proposals high-stakes interactions, according to lesson 30?
+**R:** "**Oral-spoken business proposals are very frequently used as the final high-stakes step in a vendor selection process** to add a human touch with an element of mutual trust and to directly finalize any specific details of a deal" (transcript [00:13:35]–[00:13:39]). "Other key features of oral or spoken business proposals involve **a high-stake interaction because oral proposals often take place after an initial written proposal has been reviewed, making them crucial for finalizing actual decisions**" ([00:13:52]–[00:14:02]). ⚠️ The handout: «l'ultimo passo decisivo nel processo di selezione di un venditore o di un fornitore di servizi», the last decisive step in the selection of a vendor or service provider; «Interazione decisiva»: after an initial written proposal has been examined (and tendentially assessed positively, also against those of competitors), which makes them decisive for the final choice (p. 8). **Final** step, **after** the written proposal.
+**Opzione:** They are very frequently the final step in a vendor selection process, and often take place after an initial written proposal has been reviewed, making them crucial for finalizing actual decisions.
+**Distrattori:**
+- They are very frequently the first step in a vendor selection process, and often take place before an initial written proposal has been submitted, making them crucial for opening negotiations.
+- Communication aimed at influencing emotions, opinions or actions and reactions through linguistic and rhetorical devices, commonly used in advertising, business and politics, among many other fields.
+- Solicited (requested by a client) or unsolicited (sent unilaterally by the company), and taking place in person (face to face) or remotely (via email, the internet, teleconference or phone).
+
+**D:** ⚠️ Which four qualities characterize oral or spoken business proposals, according to lesson 30?
+**R:** The same four, in the same order in both sources (transcript [00:13:52]–[00:14:46]; handout p. 8): **high-stakes interaction**, because they often take place after an initial written proposal has been reviewed; **emotional intelligence**, "because they allow teams to connect on a human level, appealing to trust and confidence **rather than just dry technical competence**" ([00:14:10]–[00:14:21]; the handout: «al di là dell'apprezzamento delle mere competenze tecniche», beyond the appreciation of mere technical skills); **dynamic presentation**, because "they transform static, data-heavy documents into compelling, persuasive narratives" ([00:14:26]); **real-time feedback**, "the possibility to obtain immediate clarification ... allows the presenter to address client concerns instantly" ([00:14:46]).
+**Opzione:** High-stakes interaction, emotional intelligence, dynamic presentation and real-time feedback.
+**Distrattori:**
+- High-stakes interaction, dry technical competence, dynamic presentation and real-time feedback.
+- Non-disclosure agreement.
+- Potential clients, business partners or investors.
+
+**D:** ⚠️ Which five points should you keep in mind to prepare successful oral or spoken business proposals, according to lesson 30?
+**R:** The same five, in the same order in both sources (transcript [00:15:05]–[00:16:49]; handout p. 9): **audience**, "You have to know your audience very well ... to tailor the message specifically to their requirements and expectations. Standard presentations that are always the same regardless of the specific audience hardly work well at all"; **structure**, "start with a strong introduction, followed by a clear, well-supported argument, and finish off with a strong, memorable conclusion"; **personnel**, "Make sure that the subject matter experts and leadership representatives can answer technical questions"; **practice**, multiple rehearsals and dry runs, with notes or bullet points rather than a full script; **visuals**, "engaging, high-quality visual aids to support the pitch". The handout's headings: «Impostarle in base agli interlocutori», «Struttura», «Personale», «Prove», «Elementi visivi». The lecturer introduces them as "some very important elements when preparing or delivering oral spoken business proposals" ([00:15:05]).
+**Opzione:** Audience, structure, personnel, practice and visuals.
+**Distrattori:**
+- Audience, structure, personnel, practice and pricing.
+- Guaranteed, proven, free, easy, trusted, immediate.
+- Executive summary, problem statement, offered solution, deliverables and timeline, pricing and terms.
+
+**D:** ⚠️ How should you practise an oral or spoken business proposal, according to lesson 30?
+**R:** "Practice is very important. **Multiple rehearsals, dry runs, are recommended to ensure a natural delivery using notes or bullet points for quick reference rather than a full script** which can make the sort of delivery a bit more dull, less engaging, less interesting" (transcript [00:16:12]–[00:16:24]). The handout: several simulated rehearsals of the presentation, so that the actual delivery is natural, using only a few notes or an outline of points, «anziché leggere per esteso un discorso già preparato», rather than reading out in full a speech already prepared (p. 9). ⚠️ Notes or bullet points **rather than** a full script.
+**Opzione:** With multiple rehearsals and dry runs, to ensure a natural delivery, using notes or bullet points for quick reference rather than a full script.
+**Distrattori:**
+- With multiple rehearsals and dry runs, to ensure a natural delivery, using a full script rather than notes or bullet points for quick reference.
+- They can be positive or negative and appeal to the audience's emotion, e.g. miraculous, essential, vital, devastating, disastrous.
+- Master service agreement: a contract outlining the overarching terms and conditions for long-term service.
+
+**D:** ⚠️ Which suggestions for the effective delivery of oral or spoken business proposals does lesson 30 give?
+**R:** Five, in the same order in both sources (transcript [00:16:49]–[00:18:20]; handout p. 9): **be personable** (the handout: «Empatia», empathy), with open and confident body language and eye contact; **use stories**, "frame the proposal as a narrative to make it more engaging and appealing"; **prepare for technical issues**, "backup emergency plans, such as hard copies of in-person presentations or links to online versions of your slides for virtual meetings"; **be concise**, "avoiding unnecessarily long and complex presentations and irrelevant details. If your audience wants more information ... they can always ask for it"; **be honest**, "it is often better to promise to follow up after checking with the relevant people or the required information, rather than to guess or to improvise".
+**Opzione:** Be personable, use stories, prepare for technical issues, be concise and be honest.
+**Distrattori:**
+- Be personable, use stories, prepare for technical issues, be exhaustive and be honest.
+- A typically solicited short oral presentation.
+- Limited special offer.
+
+**D:** ⚠️ What does "be personable" mean when delivering an oral or spoken business proposal, according to lesson 30?
+**R:** "**Be personable, so use open and confident body language and maintain eye contact with your audience**, people listening to you, **to establish trust. Do not just look at slides, your notes [or] the screen** that take away the sort of personal connection element" (transcript [00:16:54]–[00:17:04]; the transcript has "your notes are on the screen"). ⚠️ The handout's heading is «Empatia», **empathy**: use open body language and keep eye contact with the audience to establish a sense of trust, avoiding looking only at the slides, the notes or the screen (p. 9). *Personable* for the lecturer, *empathy* for the handout.
+**Opzione:** Use open and confident body language and maintain eye contact with your audience to establish trust, rather than just looking at slides, your notes or the screen.
+**Distrattori:**
+- Use reserved and formal body language and keep your eyes on your slides, your notes or the screen, so as not to lose track of the presentation.
+- They are very frequently the final step in a vendor selection process, and often take place after an initial written proposal has been reviewed, making them crucial for finalizing actual decisions.
+- Persuasive documents or presentations addressed to a prospective client, partner or investor to obtain new business, secure funding, or propose a project or deal.
+
+**D:** ⚠️ What is the scope of work (SOW) of a business proposal, according to lesson 30?
+**R:** "Some terminology of oral spoken business proposals: **Scope of Work or SOW is the definition of the specific tasks, boundaries and goals of the particular project**" (transcript [00:18:20]). Handout p. 10, in English: "Scope of work (SOW): Definition of the specific tasks, boundaries and goals of the project." ⚠️ Not the deliverables (the goods or services to be provided) and not the milestones (the checkpoints).
+**Opzione:** The definition of the specific tasks, boundaries and goals of the particular project.
+**Distrattori:**
+- The tangible or intangible goods or services to be provided, the actual products that the client or customer can expect to receive.
+- Key project checkpoints to measure progress and track the regular and successful development towards the completion of the timeline.
+- A short, high-level overview of the proposal's main points, highlighting its strengths and attractions.
+
+**D:** ⚠️ What are the deliverables of a business proposal, according to lesson 30?
+**R:** "**The deliverables are the tangible or intangible goods or services to be provided, the actual products that the client or customer can expect to receive**" (transcript [00:18:32]). Handout p. 10, in English: "The tangible or intangible goods/services to be provided, the actual products that a client or customer can expect to receive." ⚠️ Tangible **or intangible**. Deliverables and timeline are also one of the five main components of business proposals, "what will be produced, what will be delivered and by when" ([00:03:43]).
+**Opzione:** The tangible or intangible goods or services to be provided, the actual products that the client or customer can expect to receive.
+**Distrattori:**
+- Only the tangible goods to be provided, the physical products that the client or customer can touch, never services.
+- The definition of the specific tasks, boundaries and goals of the particular project.
+- Key project checkpoints to measure progress and track the regular and successful development towards the completion of the timeline.
+
+**D:** ⚠️ What is boilerplate in a business proposal, according to lesson 30?
+**R:** "**Boilerplate refers to pre-written standard text that is used across multiple proposals, for example, at the bottom of a page**" (transcript [00:18:43]). Handout p. 10, in English: "Pre-written, standard text used across multiple proposals"; "for example, at the bottom of a page" is only the lecturer's. ⚠️ **Pre-written** and **standard**, the same across **multiple** proposals.
+**Opzione:** Pre-written, standard text that is used across multiple proposals, for example at the bottom of a page.
+**Distrattori:**
+- Text written from scratch and tailored to each single proposal, for example at the bottom of a page.
+- How long the proposed pricing and terms and conditions are going to be valid, typically two weeks or a month.
+- Request for information: used to gather information and identify potential vendors to understand available solutions.
+
+**D:** ⚠️ What are milestones in a business proposal, according to lesson 30?
+**R:** "**Milestones are key project checkpoints to measure progress and track the regular and successful development towards the completion of the timeline**" (transcript [00:19:00]). Handout p. 10, in English, the same. ⚠️ The term came back: in lesson 26 *company history or milestones* are key dates in the history of a company, and in lesson 29 milestones are a way to set specific measurable goals and to monitor progress (interim milestones). Each use is true in its own lesson.
+**Opzione:** Key project checkpoints to measure progress and track the regular and successful development towards the completion of the timeline.
+**Distrattori:**
+- Final project deadlines, after the completion of the timeline, when progress is measured only once and the project is closed.
+- The definition of the specific tasks, boundaries and goals of the particular project.
+- The tangible or intangible goods or services to be provided, the actual products that the client or customer can expect to receive.
+
+**D:** ⚠️ What is the validity period of a business proposal, and how long is it typically, according to the lecturer?
+**R:** "**The validity period is how long the proposed pricing and terms and conditions are going to be valid, typically two weeks or a month**, and then it depends on the circumstances" (transcript [00:19:10]–[00:19:19]). Handout p. 10, in English: "How long the proposed pricing and terms are going to be valid". ⚠️ The typical duration, two weeks or a month, is only the lecturer's.
+**Opzione:** How long the proposed pricing and terms and conditions are going to be valid, typically two weeks or a month.
+**Distrattori:**
+- How long the proposed pricing and terms and conditions are going to be valid, typically one or two years.
+- Pre-written, standard text that is used across multiple proposals, for example at the bottom of a page.
+- Request for proposal: a formal document requesting offers from vendors and providers to solve a specific need.
+
+**D:** ⚠️ Which of the following is NOT one of the 18 additional useful phrases that lesson 30 lists after the six terms of oral business proposals?
+**R:** **"Limited special offer"** is one of the examples of a sense of urgency among the tools for persuasion ([00:09:57]; p. 7), not one of the useful phrases. The 18 useful phrases, in the same order in both sources (transcript [00:19:23]–[00:20:24]; handout p. 11): *addressing the need for, anticipated results, current challenges, customized approach, implementation strategy, key benefits, leveraging our expertise, operational gaps, our approach will, pain points, strategic alignment, streamlined process, subject to (preliminary) approval, the project will be completed in three phases, with final delivery on/by [date], the investment for this project is [amount], which provides [Value/ROI], to proceed with this partnership, please sign on the dotted line below by [date], value proposition, we are confident that*. ⚠️ The lecturer adds "please **confirm, respond or** sign on the dotted line", and reads [Value/ROI] as "a value or return of investment". Pain points (lesson 27), value proposition (lessons 26–29) and ROI (lessons 13 and 21) came back.
+**Opzione:** Limited special offer.
+**Distrattori:**
+- Leveraging our expertise.
+- Strategic alignment.
+- Subject to (preliminary) approval.
+
+**D:** ⚠️ What are written business proposals, and what are their key components, according to lesson 30?
+**R:** "Some key features are that **they are meant to be persuasive, client-focused documents designed to explain and obtain projects** by outlining a specific problem, a detailed solution and a timeline and pricing to address that. **Key components include an executive summary, a clear problem statement, a detailed solution with deliverables, project timelines, costs and sometimes a call to action**" (transcript [00:22:25]–[00:22:56]). They "must be professional, tailored to the client's needs and highlight why your company is best suited for the job" ([00:22:59]); they vary in length and complexity, but "all business proposals share the common goal of presenting a solution to a problem or need. **That's the bottom line**" ([00:23:10]–[00:23:26]). ⚠️ The handout lists «un invito specifico ad assumere delle azioni», a specific call to action, **without "sometimes"**, and adds that the common goal goes with conveying the credibility and reliability of the company (p. 13). The **funding request** is the last section of a business plan (lesson 28).
+**Opzione:** Persuasive, client-focused documents designed to explain and obtain projects; key components include an executive summary, a clear problem statement, a detailed solution with deliverables, project timelines, costs and sometimes a call to action.
+**Distrattori:**
+- Persuasive, client-focused documents designed to explain and obtain projects; key components include an executive summary, a clear problem statement, a detailed solution with deliverables, project timelines, costs and a funding request.
+- Service level agreement: it defines the expected service performance standards, for example 24/7 availability or a maximum response time.
+- Request for quote or quotation: used when buyers know exactly what they need and are looking for the best price, typically for standard or already existing goods or services.
+
+**D:** ⚠️ What does MSA stand for in business proposals, and what is it, according to lesson 30?
+**R:** "Some acronyms that are used in business proposals in English are **MSA, master service agreement. This is a contract outlining the overarching terms and conditions for long-term service**" (transcript [00:23:30]). Handout p. 13, in English: "MSA (Master Service Agreement): A contract outlining the overarching terms and conditions for long-term service." ⚠️ **Overarching** terms for **long-term** service; the expected service performance standards are defined by the SLA. ⚠️ The expansion counts as much as the definition: question 5 of the test offers invented expansions with the same initials for NDA.
+**Opzione:** Master service agreement: a contract outlining the overarching terms and conditions for long-term service.
+**Distrattori:**
+- Master service agreement: a contract outlining the specific terms and conditions for a single, one-off service.
+- Main sales agreement: a contract outlining the overarching terms and conditions for long-term service.
+- With multiple rehearsals and dry runs, to ensure a natural delivery, using notes or bullet points for quick reference rather than a full script.
+
+**D:** ⚠️ What does RFI stand for in business proposals, and what is it used for, according to lesson 30?
+**R:** "Then you have an **RFI, which is request for information, that is used to gather information and identify potential vendors to understand available solutions**" (transcript [00:23:57]). Handout p. 13, in English: "RFI (Request for Information): Used to gather information and identify potential vendors to understand available solutions." ⚠️ The RFI comes when buyers are still exploring; with an RFQ they "know exactly what they need". ⚠️ The expansion counts as much as the definition: question 5 of the test offers invented expansions with the same initials for NDA.
+**Opzione:** Request for information: used to gather information and identify potential vendors to understand available solutions.
+**Distrattori:**
+- Request for information: used when buyers know exactly what they need and are only looking for the best price.
+- Request for investment: used to gather information and identify potential vendors to understand available solutions.
+- Pre-written, standard text that is used across multiple proposals, for example at the bottom of a page.
+
+**D:** ⚠️ What does RFP stand for in business proposals, and what is it, according to lesson 30?
+**R:** "**An RFP, request for proposal, is a formal document requesting offers from vendors and providers to solve a specific need**" (transcript [00:24:08]). Handout p. 13, in English: "RFP (Request for Proposal): A formal document requesting offers from vendors and providers to solve a specific need." ⚠️ The RFP is issued by the client: the capture plan comes **before** it is released, and the red team review checks the proposal against its evaluation criteria ([00:25:00], [00:25:30]). In the example executive summary, Mainstay National Bank responds to "the request for proposal issued by ACES" (p. 14). ⚠️ The expansion counts as much as the definition: question 5 of the test offers invented expansions with the same initials for NDA.
+**Opzione:** Request for proposal: a formal document requesting offers from vendors and providers to solve a specific need.
+**Distrattori:**
+- Request for proposal: an informal document offering a vendor's services to clients without any specific need.
+- Request for payment: a formal document requesting offers from vendors and providers to solve a specific need.
+- How long the proposed pricing and terms and conditions are going to be valid, typically two weeks or a month.
+
+**D:** ⚠️ What does RFQ stand for in business proposals, and when is it used, according to lesson 30?
+**R:** "**An RFQ, request for quote or quotation, is used when buyers know exactly what they need and what they're looking for, searching for the best price, typically for a standard or already existing goods or services**" (transcript [00:24:20]). Handout p. 13, in English: "RFQ (Request for Quote/Quotation): Used when buyers know exactly what they need and are looking for the best price, typically for standard, or already existing, goods or services." ⚠️ Buyers **know exactly** what they need; to identify potential vendors and understand available solutions is the RFI. ⚠️ The expansion counts as much as the definition: question 5 of the test offers invented expansions with the same initials for NDA.
+**Opzione:** Request for quote or quotation: used when buyers know exactly what they need and are looking for the best price, typically for standard or already existing goods or services.
+**Distrattori:**
+- Request for quote or quotation: used when buyers do not yet know what they need and want to identify potential vendors and understand available solutions.
+- Request for quality: used when buyers know exactly what they need and are looking for the best price, typically for standard or already existing goods or services.
+- Persuasive, client-focused documents designed to explain and obtain projects; key components include an executive summary, a clear problem statement, a detailed solution with deliverables, project timelines, costs and sometimes a call to action.
+
+**D:** ⚠️ What does SLA stand for in business proposals, and what does it define, according to lesson 30?
+**R:** "Next up, you have the **SLA, Service Level Agreement. This defines the expected service performance standards. For example, for things like 24-7 availability on call for people on duty, certain maximum response time for intervention**, et cetera" (transcript [00:24:37]–[00:24:45]). Handout p. 13, in English: "SLA (Service Level Agreement): Defines expected service performance standards (e.g. 24/7 availability, response time, etc.)." ⚠️ Not the MSA, the contract with the overarching terms and conditions for long-term service, and not the NDA, which protects sensitive information shared during the bidding process. ⚠️ The expansion counts as much as the definition: question 5 of the test offers invented expansions with the same initials for NDA.
+**Opzione:** Service level agreement: it defines the expected service performance standards, for example 24/7 availability or a maximum response time.
+**Distrattori:**
+- Service level agreement: a legal contract protecting sensitive information shared during the bidding process.
+- Sales liability agreement: it defines the expected service performance standards, for example 24/7 availability or a maximum response time.
+- Through pronouns and adjectives like we, us and our, to build rapport and make listeners and readers feel more involved in what is being proposed.
+
+**D:** ⚠️ What is a capture plan in business proposals, according to lesson 30?
+**R:** "Some phraseology for written business proposals, you have a capture plan. **This means the strategy developed to win a contract before the request for proposals is released**" (transcript [00:24:55]–[00:25:00]). Handout p. 14, in English: "Capture plan: The strategy developed to win a contract before the request for proposals is released." ⚠️ **Before** the RFP is released.
+**Opzione:** The strategy developed to win a contract before the request for proposals is released.
+**Distrattori:**
+- The strategy developed to win a contract after the request for proposals is released.
+- A review conducted at the beginning of, or during, development to finalize strategies and key priorities.
+- The final approval of the business proposal and pricing before submission to a client for evaluation.
+
+**D:** ⚠️ What is a black hat review in business proposals, according to lesson 30?
+**R:** "**Black hat review**, that's a conventional phrase which means **a competitive analysis of competitors to understand their strengths and weaknesses**" (transcript [00:25:08]). Handout p. 14, in English: "Black hat review: A competitive analysis of competitors to understand their strengths and weaknesses." ⚠️ It looks at the **competitors**, not at one's own proposal. The competitive analysis came back from lessons 28 and 29.
+**Opzione:** A competitive analysis of competitors to understand their strengths and weaknesses.
+**Distrattori:**
+- An analysis of the company's own proposal to understand its strengths and weaknesses.
+- The strategy developed to win a contract before the request for proposals is released.
+- A final, independent review of the proposal against the evaluation criteria used for the request for proposals.
+
+**D:** ⚠️ What is a pink team review in business proposals, according to lesson 30?
+**R:** "**A pink team review**, on the other hand, **is a review conducted at the beginning of or during the development to finalize strategies and key priorities**" (transcript [00:25:19]). Handout p. 14, in English: "Pink team review: A review conducted at the beginning of, or during, development to finalize strategies and key priorities." ⚠️ At the **beginning** of, or **during**, development: the red team review is final and independent, the gold team review is the final approval before submission.
+**Opzione:** A review conducted at the beginning of, or during, development to finalize strategies and key priorities.
+**Distrattori:**
+- A review conducted at the end of development, after submission, to finalize strategies and key priorities.
+- A final, independent review of the proposal against the evaluation criteria used for the request for proposals.
+- The final approval of the business proposal and pricing before submission to a client for evaluation.
+
+**D:** ⚠️ What is a red team review in business proposals, according to lesson 30?
+**R:** "**The red team review is a final independent review of the proposal against the evaluation criteria used for the request for proposals**" (transcript [00:25:30]). Handout p. 14, in English: "Red team review: A final, independent review of the proposal against the evaluation criteria used for the request for proposals." ⚠️ **Final** and **independent**, against the **evaluation criteria** of the RFP.
+**Opzione:** A final, independent review of the proposal against the evaluation criteria used for the request for proposals.
+**Distrattori:**
+- An initial, internal review of the proposal against the evaluation criteria used for the request for proposals.
+- A review conducted at the beginning of, or during, development to finalize strategies and key priorities.
+- A competitive analysis of competitors to understand their strengths and weaknesses.
+
+**D:** ⚠️ What is a gold team review in business proposals, according to lesson 30?
+**R:** "And finally, **the gold team review refers to the final approval of the business proposal and pricing before submission to a client for evaluation**. So it's the last possible stop before sharing the proposal with a client for evaluation" (transcript [00:25:40]–[00:25:50]). Handout p. 14, in English: "Gold team review: The final approval of the business proposal and pricing before submission to a client for evaluation." ⚠️ **Before** submission: the last stop.
+**Opzione:** The final approval of the business proposal and pricing before submission to a client for evaluation.
+**Distrattori:**
+- The final approval of the business proposal and pricing after the client's evaluation.
+- The strategy developed to win a contract before the request for proposals is released.
+- A competitive analysis of competitors to understand their strengths and weaknesses.
+
+**D:** ⚠️ According to the self-assessment test of lesson 30 (question 1), which of the following are examples of typical addressees of a business proposal?
+**R:** **"Potential clients, business partners or investors"**: business proposals "are persuasive documents or presentations addressed to a prospective client, partner, or investor to obtain new business, secure funding, or propose a project or deal" (transcript [00:00:26]; handout p. 4: «convincere un cliente, un partner o un investitore»). The key says *potential* for *prospective* and *business partners* for *partner*. ⚠️ Advertising is one of the fields where persuasive language is commonly used, with business and politics ([00:06:12]; p. 5), but advertising agencies are not the addressees of a business proposal; shop owners and tax authorities, government officials and the police have no support in the lesson.
+**Opzione:** potential clients, business partners or investors
+**Distrattori:**
+- shop owners and tax authorities
+- government officials and the police
+- advertising and marketing agencies
+
+**D:** ⚠️ According to the self-assessment test of lesson 30 (question 2), what is a sales pitch?
+**R:** **"A typically solicited short oral presentation"**: "A sales pitch or sales presentation is a short oral presentation aimed at convincing someone to buy a product or service" (transcript [00:01:14]; handout p. 4: «un breve discorso»). ⚠️ "Typically solicited" is not in the materials, but it follows from them: business proposals "can be solicited, which means requested by a client, or unsolicited" ([00:02:19]), and the only sales pitch the lesson describes is one an investor or prospective client has "invited you specifically to give" ([00:05:00]; p. 5). The glossy brochure mirrors the key on two axes, *normally unsolicited* against *typically solicited* and a written brochure against an oral presentation: brochures are one of the forms of business proposals ([00:00:52]), but a sales pitch is oral. The written statement to a bank and the course lasting a few weeks have no support in the lesson.
+**Opzione:** a typically solicited short oral presentation
+**Distrattori:**
+- a written statement sent to a bank to guarantee the upcoming profits of a company within the next year
+- a course that presents the benefits of a product or service that usually lasts a few weeks
+- a normally unsolicited glossy brocure that describes the work force of a large company
+
+**D:** ⚠️ According to the self-assessment test of lesson 30 (question 3), which elements are typical components of business proposals?
+**R:** **"Executive summary, deliverables, timeline, pricing and terms"**: the main components are the executive summary, the problem statement, the offered solution, deliverables and timeline, and pricing and terms (transcript [00:03:11]–[00:04:02]; handout p. 4–5). The key names three of the five, with deliverables and timeline as two items, and leaves out the problem statement and the offered solution: every item it names is in the list. ⚠️ "Legal and regulatory framework" recalls the "legal constraints" of pricing and terms ([00:04:04]), but customers' addresses and nicknames of senior employees are not components; the *synopsis* may recall the executive summary, but table of contents and IT infrastructure are not in the lesson; in lesson 27 hobbies are among the things to leave out of a CV.
+**Opzione:** executive summary, deliverables, timeline, pricing and terms
+**Distrattori:**
+- dates of birth of senior executives, along with their hobbies and family descriptions
+- table of contents, synopsis, description of corporate IT infrastructure and computing facilities
+- legal and regulatory framework, addresses of existing customers, nicknames of the most senior employees
+
+**D:** ⚠️ According to the self-assessment test of lesson 30 (question 4), what are power words, as part of persuasive language devices in English?
+**R:** **"Are typically associated with positive feelings and confidence"**: "These are words that evoke mostly positive emotion or confidence. So you have words such as guaranteed, proven, free, easy, trusted, immediate. You can see how they sort of sound like they inspire positive feelings and confidence" (transcript [00:07:27]–[00:07:44]; handout p. 6: «evocano principalmente emozioni positive e fiducia»). ⚠️ Negative words belong to the **emotive words**, which "can be positive or negative": *devastating* and *disastrous* are "more negative or clearly negative" ([00:07:49]). *Uncertainty and doubt* inverts *confidence*: to inspire confidence the lesson suggests phrases such as "without a doubt" ([00:11:33]; p. 7). Risky, problematic or dangerous situations have no support in the lesson.
+**Opzione:** are typically associated with positive feelings and confidence
+**Distrattori:**
+- express negative and depressing concepts
+- are used to convey uncertainty and doubt
+- describe risky, problematic or dangerous situations
+
+**D:** ⚠️ According to the self-assessment test of lesson 30 (question 5), what does the acronym NDA stand for, within the context of business proposals?
+**R:** **"Non-disclosure agreement"**: "An NDA is a non-disclosure agreement, so it's a legal contract protecting sensitive information shared during the bidding, the proposal process" (transcript [00:23:45]; handout p. 13: "NDA (Non-Disclosure Agreement): A legal contract protecting sensitive information shared during the bidding process"). ⚠️ The three distractors are invented expansions that keep the initials N, D and A, the same trap as for SMEs in lesson 26, KPI and SWOT in lesson 28 and PESTEL in lesson 29. The NDA protects **sensitive information**; the expected service performance standards are the SLA's, the overarching terms and conditions for long-term service the MSA's.
+**Opzione:** non-disclosure agreement
+**Distrattori:**
+- no-date aspiration
+- next-day allocation
+- nominally-determined accrual

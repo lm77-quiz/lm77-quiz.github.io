@@ -17,7 +17,7 @@
 // se il service worker del repo privato finisse registrato per sbaglio, si
 // disinstalla da solo invece di servire un guscio che non gli appartiene.
 
-const VERSIONE = '63ae5813ab34';
+const VERSIONE = '8d84a97dbd79';
 const GUSCIO = [
   "./",
   "./index.html",
