@@ -8374,3 +8374,381 @@
 - a public company that becomes successful very quickly and for a short period of time
 - a highly profitable new company in an emerging market
 - a very large company that pays very high salaries to its senior executives
+
+## Lezione 27 — Profiles of business people in English
+
+**D:** ⚠️ How does lesson 27 define a business profile, and what are its typical contents?
+**R:** "**A business profile is a tailored, professional description that highlights an individual's skills, experiences and services in business.** Typical contents of a business profile include **activities and experiences in setting up and launching successful companies, building brands, growing businesses or attracting clients**" (transcript [00:00:25]–[00:00:36]; handout p. 4). ⚠️ The handout has «le abilità, le esperienze e le attività», skills, experiences and **activities**, and "attracting clients **and investors**" (p. 4). ⚠️ A business profile describes **an individual**; the company profile of lesson 26 is "a professional summary that gives an overview of a business".
+**Opzione:** A tailored, professional description that highlights an individual's skills, experiences and services in business; typical contents: setting up and launching successful companies, building brands, growing businesses or attracting clients.
+**Distrattori:**
+- A tailored, professional description that highlights a company's skills, experiences and services in business; typical contents: setting up and launching successful companies, building brands, growing businesses or attracting clients.
+- A program that helps aspiring entrepreneurs to accelerate the growth of their start-up companies, often providing mentoring and funding.
+- A new product or service that creates a new market and profoundly changes an existing one.
+
+**D:** ⚠️ According to lesson 27, what does a good business profile act as, and on which platforms is a business profile commonly used?
+**R:** "**A good business profile acts as a bridge between a personal social media account and a formal company profile.** ... **Common platforms where a business profile is used include LinkedIn, professional Instagram accounts or a personal professional website, usually on the homepage or about section of the website**" (transcript [00:00:50]–[00:01:16]; handout p. 4: the home page or the «su di noi» section or page, "'about us' in English"). ⚠️ **Personal** social media account, **formal** company profile.
+**Opzione:** A bridge between a personal social media account and a formal company profile; common platforms: LinkedIn, professional Instagram accounts or a personal professional website, usually on the homepage or about section.
+**Distrattori:**
+- A bridge between a formal social media account and a personal company profile; common platforms: LinkedIn, professional Instagram accounts or a personal professional website, usually on the homepage or about section.
+- Software and tools increasingly used by employers and companies to select promising CVs; the primary challenge is to make it easy for the reader, or for the ATS software, to find the relevant information.
+- The simplest version of a product that can be launched to test the reaction of the market.
+
+**D:** ⚠️ How does lesson 27 define a business person, and how do business people tend to operate compared with entrepreneurs?
+**R:** "**A business person is an individual who works in a business or in commerce, especially at an executive level, and is typically somebody who has founded, owns, or holds shares in a private sector company.** ... **Business people tend to operate within established, lower-risk models focusing on steady, gradual growth and profitability, compared with entrepreneurs**" (transcript [00:01:40]–[00:02:14]; handout p. 4). ⚠️ The handout has «a livello manageriale», at a **managerial** level, and "**more predefined** and low-risk models", "more gradual and continuous growth and profitability" (p. 4). ⚠️ New products, high-risk, high-reward, fast-growth strategies are the **entrepreneur**'s.
+**Opzione:** An individual who works in business or commerce, especially at an executive level, typically someone who has founded, owns or holds shares in a private sector company; business people tend to operate within established, lower-risk models, focusing on steady, gradual growth and profitability.
+**Distrattori:**
+- An individual who works in business or commerce, especially at an executive level, typically someone who has founded, owns or holds shares in a private sector company; business people tend to operate within new, higher-risk models, focusing on fast, high-reward growth and profitability.
+- Driven, forward-thinking, resilient, flexible, adaptable and passionate about what they do; able to put failure in perspective, persist through challenges and maintain determination and motivation even when results are slow or modest.
+- Starting and growing a business using minimal external capital, relying instead on personal savings or operating revenue.
+
+**D:** ⚠️ How does lesson 27 define an entrepreneur?
+**R:** "**An entrepreneur innovates, creating new products or market niches with high-risk, high-reward, fast-growth strategies and is typically driven by a vision to change existing practices**" (transcript [00:01:58]; handout p. 4, the same: "under the push of a vision of changing existing practices"). ⚠️ To **change** existing practices. Business people, by contrast, "tend to operate within established, lower-risk models focusing on steady, gradual growth and profitability" ([00:02:14]).
+**Opzione:** Someone who innovates, creating new products or market niches with high-risk, high-reward, fast-growth strategies, typically driven by a vision to change existing practices.
+**Distrattori:**
+- Someone who innovates, creating new products or market niches with high-risk, high-reward, fast-growth strategies, typically driven by a vision to preserve existing practices.
+- A program that helps aspiring entrepreneurs to accelerate the growth of their start-up companies, often providing mentoring and funding.
+- The initial creative process of generating, developing and brainstorming solutions to meet actual customer needs.
+
+**D:** ⚠️ Into which five categories does lesson 27 group the verbs used to describe oneself in business profiles, and in which order?
+**R:** "Let's now discuss some of the verbs that are used in English to describe oneself in business profiles" (transcript [00:02:26]): **analysis and strategy** ([00:02:35]), **collaboration and communication** ([00:02:57]), **efficiency and improvement** ([00:03:11]), **leadership and initiative** ([00:03:26]), **performance and results** ([00:03:41]). Handout p. 4–5, the same order («Efficiency and improvements»), introduced as "some of the most common verbs". ⚠️ Business development, client acquisition, ..., revenue generation, strategic alliances, strategic planning are the ten categories of the **phraseology**, a different list.
+**Opzione:** Analysis and strategy; collaboration and communication; efficiency and improvements; leadership and initiative; performance and results.
+**Distrattori:**
+- Analysis and strategy; collaboration and communication; efficiency and improvements; leadership and initiative; revenue generation.
+- Business development, client acquisition, cost management, efficiency metrics, market analysis, market penetration, market share, revenue generation, strategic alliances, strategic planning.
+- Buyable, e-commerce, fintech, healthcare, offshoot, scalable, social, tech.
+
+**D:** ⚠️ Which verbs does lesson 27 list under analysis and strategy and under collaboration and communication?
+**R:** "Some verbs refer to **analysis and strategy** and they are **analyzed, diagnosed, interpreted, researched, evaluated, mapped out**. ... And then moving on to the category of **collaboration and communication**, you have **liaised, negotiated, mentored, facilitated, partnered, presented, influenced**" (transcript [00:02:35]–[00:02:57]; handout p. 4, the same verbs in the same order, spelled "analysed" and "mapped (out)"). ⚠️ *Interpreted* analyses, *negotiated* communicates.
+**Opzione:** Analysis and strategy: analysed, diagnosed, interpreted, researched, evaluated, mapped (out); collaboration and communication: liaised, negotiated, mentored, facilitated, partnered, presented, influenced.
+**Distrattori:**
+- Analysis and strategy: analysed, diagnosed, negotiated, researched, evaluated, mapped (out); collaboration and communication: liaised, interpreted, mentored, facilitated, partnered, presented, influenced.
+- Efficiency and improvements: streamlined, restructured, optimized, overhauled, simplified, reduced; leadership and initiative: spearheaded, launched, founded, directed, orchestrated, championed, cultivated, executed.
+- Efficiency metrics: automated, standardised; market analysis: performed, refined, improved; market penetration: led, guided, drove, promoted.
+
+**D:** ⚠️ Which verbs does lesson 27 list under efficiency and improvements and under leadership and initiative?
+**R:** "Then you have the group of **efficiency and improvement** verbs. **Streamlined, restructured, optimized, overhauled, simplified, reduced.** Next up is the group of **leadership and initiative** verbs. **Spearheaded, launched, founded, directed, orchestrated, championed, cultivated, executed**" (transcript [00:03:11]–[00:03:26], where the automatic transcription writes "Spareheaded"; handout p. 4, the same verbs in the same order). ⚠️ *Overhauled* improves efficiency, *orchestrated* leads.
+**Opzione:** Efficiency and improvements: streamlined, restructured, optimized, overhauled, simplified, reduced; leadership and initiative: spearheaded, launched, founded, directed, orchestrated, championed, cultivated, executed.
+**Distrattori:**
+- Efficiency and improvements: streamlined, restructured, optimized, orchestrated, simplified, reduced; leadership and initiative: spearheaded, launched, founded, directed, overhauled, championed, cultivated, executed.
+- Analysis and strategy: analysed, diagnosed, interpreted, researched, evaluated, mapped (out); collaboration and communication: liaised, negotiated, mentored, facilitated, partnered, presented, influenced.
+- Market share: increased, enlarged, extended; revenue generation: increased, won, secured, expanded; strategic alliances: forged, formed, established; strategic planning: introduced, conducted, performed.
+
+**D:** ⚠️ Which verbs does lesson 27 list under performance and results, the last category of verbs?
+**R:** "Finally, on this slide you have the last category of verbs that refer to some **performance and results**. **Accelerated, capitalized, delivered, maximized, outperformed, generated, boosted, exceeded**" (transcript [00:03:41]; handout p. 5, the same verbs in the same order, spelled "capitalised"). ⚠️ The list closes with **exceeded**; *streamlined* is the first verb of efficiency and improvements.
+**Opzione:** Accelerated, capitalised, delivered, maximized, outperformed, generated, boosted, exceeded.
+**Distrattori:**
+- Accelerated, capitalised, delivered, maximized, outperformed, generated, boosted, streamlined.
+- Analysis and strategy; collaboration and communication; efficiency and improvements; leadership and initiative; performance and results.
+- Buyable, e-commerce, fintech, healthcare, offshoot, scalable, social, tech.
+
+**D:** ⚠️ In which tense does lesson 27 give the verbs of business profiles, and why?
+**R:** "Note that **all these verbs are in the simple past tense because they describe actions that have already taken place, actions from the past**" (transcript [00:02:47]). "So remember, all these verbs are given in the simple past form **so that you can immediately use them in a profile** presenting yourself, for example, or the profile of a business person or entrepreneur to describe the actions that they've already put into reality in their previous experience" ([00:05:50], after the phraseology). Only in the lecture: the handout does not mention the tense.
+**Opzione:** In the simple past, because they describe actions that have already taken place, so that they can be used immediately in a profile.
+**Distrattori:**
+- In the simple present, because they describe actions that are still taking place, so that they can be used immediately in a profile.
+- In each section, listing the items backwards, from the most recent first, at the top, to the oldest last, at the bottom.
+- CVs typically follow well-established conventions, with a reader-friendly format and a clear, predictable structure, because employers may initially spend a very short amount of time scanning a CV.
+
+**D:** ⚠️ Which ten categories of phraseology of business profiles does lesson 27 list, and in which order?
+**R:** "Let's now move on to the phraseology of business profiles" (transcript [00:04:35]): **business development**, **client acquisition**, **cost management**, **efficiency metrics**, **market analysis**, **market penetration**, **market share**, **revenue generation**, **strategic alliances**, **strategic planning** ([00:04:39]–[00:05:35]). Handout p. 5, the same order (alphabetical), with "some of the most recurrent collocations" of each category. ⚠️ Leadership and initiative is a category of the **verbs**, not of the phraseology.
+**Opzione:** Business development, client acquisition, cost management, efficiency metrics, market analysis, market penetration, market share, revenue generation, strategic alliances, strategic planning.
+**Distrattori:**
+- Business development, client acquisition, cost management, efficiency metrics, market analysis, market penetration, market share, revenue generation, strategic alliances, leadership and initiative.
+- Analysis and strategy; collaboration and communication; efficiency and improvements; leadership and initiative; performance and results.
+- Name, surname and contact details (telephone, email, LinkedIn profile); professional summary and achievements; key competencies; experience; education and qualifications; professional affiliations.
+
+**D:** ⚠️ Which collocates does lesson 27 give for business development, client acquisition and cost management?
+**R:** "You have **business development** with verbs like **guided, led, improved, optimized**. **Client acquisition**. Verbs related to these are **enhanced, improved, increased**. **Cost management saved, reduced, budgeted, minimized**" (transcript [00:04:39]–[00:04:55]; handout p. 5, the same). ⚠️ *Improved* goes with both business development and client acquisition (and with market analysis); *budgeted* only with cost management.
+**Opzione:** Business development: guided, led, improved, optimized; client acquisition: enhanced, improved, increased; cost management: saved, reduced, budgeted, minimized.
+**Distrattori:**
+- Business development: guided, led, improved, optimized; client acquisition: budgeted, improved, increased; cost management: saved, reduced, enhanced, minimized.
+- Analysis and strategy: analysed, diagnosed, interpreted, researched, evaluated, mapped (out); collaboration and communication: liaised, negotiated, mentored, facilitated, partnered, presented, influenced.
+- Equity: ownership interest in a company, often divided among founders and external investors; valuation: the estimated worth of a company.
+
+**D:** ⚠️ Which collocates does lesson 27 give for efficiency metrics, market analysis and market penetration?
+**R:** "**Efficiency metrics automated, standardized. Market analysis: performed, refined, improved. Market penetration: led, guided, drove, promoted**" (transcript [00:05:01]–[00:05:06], punctuated here: the automatic transcription runs the categories together; handout p. 5, the same, spelled "standardised"). ⚠️ *Led* and *guided* also go with business development, *performed* with strategic planning.
+**Opzione:** Efficiency metrics: automated, standardised; market analysis: performed, refined, improved; market penetration: led, guided, drove, promoted.
+**Distrattori:**
+- Efficiency metrics: drove, standardised; market analysis: performed, refined, improved; market penetration: led, guided, automated, promoted.
+- Efficiency and improvements: streamlined, restructured, optimized, overhauled, simplified, reduced; leadership and initiative: spearheaded, launched, founded, directed, orchestrated, championed, cultivated, executed.
+- Cash flow: the net amount of cash and cash equivalents transferred into and out of a particular business; venture capital (VC): the financing provided by investors to start-up companies with high growth potential.
+
+**D:** ⚠️ Which collocates does lesson 27 give for market share, revenue generation, strategic alliances and strategic planning?
+**R:** "**Market share – increased, enlarged, extended. Revenue generation increased, secured, expanded. Strategic alliances forged, formed, established. Strategic planning introduced, conducted, performed**" (transcript [00:05:06]–[00:05:35]; handout p. 5). ⚠️ For revenue generation the handout lists "increased, **won**, secured, expanded" (p. 5); the lecturer reads it without *won* ([00:05:24]). ⚠️ Alliances are **forged**, plans **introduced**.
+**Opzione:** Market share: increased, enlarged, extended; revenue generation: increased, won, secured, expanded; strategic alliances: forged, formed, established; strategic planning: introduced, conducted, performed.
+**Distrattori:**
+- Market share: increased, enlarged, extended; revenue generation: increased, won, secured, expanded; strategic alliances: introduced, formed, established; strategic planning: forged, conducted, performed.
+- Business development: guided, led, improved, optimized; client acquisition: enhanced, improved, increased; cost management: saved, reduced, budgeted, minimized.
+- Efficiency metrics: automated, standardised; market analysis: performed, refined, improved; market penetration: led, guided, drove, promoted.
+
+**D:** How does lesson 27 define cash flow and venture capital (VC), the two terms used in its definition of burn rate?
+**R:** "**Cash flow is the net amount of cash and cash equivalents transferred into and out of a particular business**" (transcript [00:06:43]; handout p. 5). "Venture capital, abbreviated into the acronym VC. **This refers to the financing provided by investors to startup companies with high growth potential**" ([00:07:13]; p. 5, the same). The lecturer explains the order: "these definitions are listed in alphabetical order" ([00:06:41]), so venture capital comes last. ⚠️ **High** growth potential. In lesson 13, cash flow is "the amount of money that a business moves".
+**Opzione:** Cash flow: the net amount of cash and cash equivalents transferred into and out of a particular business; venture capital (VC): the financing provided by investors to start-up companies with high growth potential.
+**Distrattori:**
+- Cash flow: the net amount of cash and cash equivalents transferred into and out of a particular business; venture capital (VC): the financing provided by investors to start-up companies with low growth potential.
+- Blue sky thinking: creative, unconstrained thinking not limited by current reality or practical concerns; cold calling: initiating contact with potential customers who have not previously expressed an interest.
+- Pivot: a significant strategic change to a business model or product, usually in response to market feedback or data; validation: proving that a demand or need exists in the market for a product or service envisaged by an aspiring entrepreneur.
+
+**D:** ⚠️ How does lesson 27 define equity and valuation?
+**R:** "**Equity refers to ownership interest in a company, often divided among founders and external investors. Valuation is the estimated worth of a company**" (transcript [00:06:53]–[00:07:03]; handout p. 5: equity, «interessi legati alla proprietà di un'azienda, spesso suddivisi tra i fondatori e gli investitori», founders and investors, without "external"). ⚠️ Equity came back: in lesson 25 it is shareholders' equity in the accounting equation (Assets − Liabilities = Equity), in lesson 22 the residual interest in the assets after deducting liabilities. Each definition is true in its own lesson.
+**Opzione:** Equity: ownership interest in a company, often divided among founders and external investors; valuation: the estimated worth of a company.
+**Distrattori:**
+- Equity: the estimated worth of a company; valuation: ownership interest in a company, often divided among founders and external investors.
+- Credit card: a payment card that uses a revolving credit facility; debit card: a payment card that deducts money directly from a bank account; interest rate: the cost of a loan, expressed as a percentage; mortgage: a loan to buy property.
+- Medium-sized: fewer than 250 employees and a turnover of less than 50 million euros; small: fewer than 50 members of staff and a turnover below 10 million euros.
+
+**D:** ⚠️ How does lesson 27 define blue sky thinking and cold calling?
+**R:** "**Blue sky thinking refers to creative, unconstrained thinking not limited by current reality or practical concerns. Cold calling**, which is typical, for example, of call centers, **means initiating contact with potential customers who have not previously expressed an interest.** So if you like, it's a unilateral initiative, an action taken by the company, business, or business person, or entrepreneur to promote oneself" (transcript [00:07:31]–[00:07:51]; handout p. 6: thoughts and reflections without boundaries; proposing a contact with potential clients who have not expressed an interest beforehand). ⚠️ The potential customers have **not** expressed an interest. The call centres and the unilateral initiative are only the lecturer's.
+**Opzione:** Blue sky thinking: creative, unconstrained thinking not limited by current reality or practical concerns; cold calling: initiating contact with potential customers who have not previously expressed an interest.
+**Distrattori:**
+- Blue sky thinking: creative, unconstrained thinking not limited by current reality or practical concerns; cold calling: initiating contact with potential customers who have previously expressed an interest.
+- Pivot: a significant strategic change to a business model or product, usually in response to market feedback or data; validation: proving that a demand or need exists in the market for a product or service envisaged by an aspiring entrepreneur.
+- Equity: ownership interest in a company, often divided among founders and external investors; valuation: the estimated worth of a company.
+
+**D:** ⚠️ How does lesson 27 define the conversion rate?
+**R:** "**The conversion rate refers to the percentage of potential clients or users who take a desired action, for example purchasing, buying a product online after visiting a website**" (transcript [00:08:02]; handout p. 6: after visiting an **e-commerce** site). ⚠️ The users who **take** the desired action. Distractor A of question 2 of the test, offered as a definition of burn rate, is close to it: "the ratio between potential customers in a market segment and the people who buy".
+**Opzione:** The percentage of potential clients or users who take a desired action, for example buying a product online after visiting a website.
+**Distrattori:**
+- The percentage of potential clients or users who do not take a desired action, for example buying a product online after visiting a website.
+- A new product or service that creates a new market and profoundly changes an existing one.
+- A short overview of the educational background, professional experiences, skills, achievements and career interests of a person.
+
+**D:** ⚠️ How does lesson 27 define disruptive innovation?
+**R:** "**Disruptive innovation refers to a new product or service that creates a new market and profoundly changes an existing one**" (transcript [00:08:17]; handout p. 6, the same). ⚠️ It creates a new market **and** profoundly changes the existing one.
+**Opzione:** A new product or service that creates a new market and profoundly changes an existing one.
+**Distrattori:**
+- A new product or service that creates a new market and leaves the existing one unchanged.
+- The simplest version of a product that can be launched to test the reaction of the market.
+- The initial creative process of generating, developing and brainstorming solutions to meet actual customer needs.
+
+**D:** ⚠️ What is a minimum viable product (MVP), according to lesson 27?
+**R:** "**A minimum viable product or MVP refers to the simplest version of a product that can be launched to test the reaction of the market** if consumers and buyers have an interest in that particular product" (transcript [00:08:28]; handout p. 6, without the acronym and without the remark on consumers and buyers). ⚠️ The **simplest** version. The first example profile mentions "a Minimum Viable Product approach" ([00:09:49]; p. 6, the image).
+**Opzione:** The simplest version of a product that can be launched to test the reaction of the market.
+**Distrattori:**
+- The most complete version of a product that can be launched to test the reaction of the market.
+- The percentage of potential clients or users who take a desired action, for example buying a product online after visiting a website.
+- Starting and growing a business using minimal external capital, relying instead on personal savings or operating revenue.
+
+**D:** ⚠️ How does lesson 27 define a pain point and the value proposition?
+**R:** "**Pain point refers to a specific problem that customers or employees of a company or a business experience and therefore needs to be resolved**, needs to be addressed. **The value proposition is the main reason why a product or service of a company is attractive to customers or successful on the market**" (transcript [00:08:45]–[00:08:58]; handout p. 6, the same). ⚠️ The value proposition came back: in lesson 26 it is one of the main concepts of company profiles, "the value that the company promises to bring, to deliver to its customers and stakeholders". Each definition is true in its own lesson.
+**Opzione:** Pain point: a specific problem that customers or employees of a company experience and that needs to be resolved; value proposition: the main reason why a product or service of a company is attractive to customers or successful on the market.
+**Distrattori:**
+- Pain point: a specific problem that customers or employees of a company experience and that can be ignored; value proposition: the main reason why a product or service of a company is attractive to customers or successful on the market.
+- Cash flow: the net amount of cash and cash equivalents transferred into and out of a particular business; venture capital (VC): the financing provided by investors to start-up companies with high growth potential.
+- Buyable: created with the intention of being acquired by a larger company in the future; e-commerce: sell products or services online; fintech: innovate in financial services or products; healthcare: focus on health-related technologies or services.
+
+**D:** In the first short business profile of lesson 27, what do CEO and NGOs stand for, according to the lecturer?
+**R:** The founder "and **CEO, Chief Executive Officer** of Waste Capital Partners" (transcript [00:09:32]) and "to waste management companies and **NGOs, which are non-government organizations**" ([00:09:57]). The image of the profile (handout p. 6) has the abbreviations without the expansions: these are only the lecturer's notes. CEO was already among the acronyms of business in lesson 21.
+**Opzione:** CEO: Chief Executive Officer; NGOs: non-government organizations.
+**Distrattori:**
+- CEO: Chief Executive Officer; NGOs: national government organizations.
+- SMEs: small and medium-sized enterprises.
+- VC: venture capital; MVP: minimum viable product.
+
+**D:** ⚠️ What does a curriculum vitae (CV) provide, according to lesson 27?
+**R:** "A curriculum vitae or CV, which is typically called a resume in American English, **provides a short description, a short overview of the educational background, professional experiences, skills, achievements, and career interests of a person**, of an individual" (transcript [00:12:40]; handout p. 8, the same five items in the same order: «degli studi, delle esperienze professionali, delle competenze, degli obiettivi conseguiti e degli interessi professionali»). ⚠️ The list closes with **career interests**; generic hobbies are among the things to avoid.
+**Opzione:** A short overview of the educational background, professional experiences, skills, achievements and career interests of a person.
+**Distrattori:**
+- A short overview of the educational background, professional experiences, skills, achievements and personal hobbies of a person.
+- The percentage of potential clients or users who take a desired action, for example buying a product online after visiting a website.
+- A bridge between a personal social media account and a formal company profile; common platforms: LinkedIn, professional Instagram accounts or a personal professional website, usually on the homepage or about section.
+
+**D:** ⚠️ According to lesson 27, what conventions do CVs follow, and why must a CV convey the most relevant information in a straightforward way?
+**R:** "**CVs typically follow well-established conventions and have a reader-friendly format with a clear, predictable structure.** **Employers may initially spend a very short amount of time scanning**, looking very quickly through a CV, so it's very important that the CV conveys the most relevant information in a very straightforward and simple, clear way" (transcript [00:12:57]–[00:13:07]; handout p. 8: professional CVs, "as indeed academic ones", follow very clear conventions, with an easy-to-read format and a highly defined structure). ⚠️ A **very short** time.
+**Opzione:** CVs typically follow well-established conventions, with a reader-friendly format and a clear, predictable structure, because employers may initially spend a very short amount of time scanning a CV.
+**Distrattori:**
+- CVs typically follow well-established conventions, with a reader-friendly format and a clear, predictable structure, because employers may initially spend a very long amount of time scanning a CV.
+- In the simple past, because they describe actions that have already taken place, so that they can be used immediately in a profile.
+- Blue sky thinking: creative, unconstrained thinking not limited by current reality or practical concerns; cold calling: initiating contact with potential customers who have not previously expressed an interest.
+
+**D:** ⚠️ According to lesson 27, what is Applicant Tracking System (ATS) technology, and what is the primary challenge for a CV?
+**R:** "You may have heard about **Applicant Tracking System or ATS technology. This refers to software and tools that are increasingly used by employers and companies to select promising CVs** of some candidates that they want to hire. **The primary challenge is to make it easy for the person who reads**, or as the case may be for the applicant tracking system software, **to find the information that is relevant** to the position to which you're applying" (transcript [00:13:26]–[00:13:44]; handout p. 8: used more and more by employers to select promising CVs **automatically**). ⚠️ Used by **employers**, not by candidates.
+**Opzione:** Software and tools increasingly used by employers and companies to select promising CVs; the primary challenge is to make it easy for the reader, or for the ATS software, to find the relevant information.
+**Distrattori:**
+- Software and tools increasingly used by candidates to write promising CVs; the primary challenge is to make it easy for the reader, or for the ATS software, to find the relevant information.
+- A tailored, professional description that highlights an individual's skills, experiences and services in business; typical contents: setting up and launching successful companies, building brands, growing businesses or attracting clients.
+- In the simple past, because they describe actions that have already taken place, so that they can be used immediately in a profile.
+
+**D:** ⚠️ According to lesson 27, what must an effective CV be, especially for business-related positions?
+**R:** "**An effective CV, especially for business-related positions, must be tailored, concise and error-free, focusing on quantifiable achievements rather than just duties** following a few key points" (transcript [00:14:09]–[00:14:19]; handout p. 8: specifically devoted to the type of job applied for, concise and error-free, organised around quantifiable results rather than the duties and responsibilities taken on). ⚠️ Quantifiable achievements **rather than** just duties.
+**Opzione:** Tailored, concise and error-free, focusing on quantifiable achievements rather than just duties.
+**Distrattori:**
+- Tailored, concise and error-free, focusing on duties rather than just quantifiable achievements.
+- Driven, forward-thinking, resilient, flexible, adaptable and passionate about what they do; able to put failure in perspective, persist through challenges and maintain determination and motivation even when results are slow or modest.
+- Strong colors, complex graphics or hard-to-read fonts, which may look very nice to you but may not be reader-friendly for whoever analyzes your CV.
+
+**D:** ⚠️ Which four recommendations (do's) does lesson 27 give for writing a CV for business, after the general rule?
+**R:** "It's good practice to **customize your CV to each job application** specifically by highlighting and foregrounding the relevant skills and showing that you have done research on the job and organization to which you're applying" (transcript [00:14:24]). "A common practice is to **use reverse chronological order**" ([00:14:41]). "It's also very important to **quantify your achievements**" ([00:14:58]). "And then it's very important to **include relevant keywords**" ([00:15:25]). Handout p. 8, the same four in the same order. ⚠️ Generic hobbies and interests are among the things to **avoid**.
+**Opzione:** Customize your CV to each job application; use reverse chronological order; quantify your achievements; include relevant keywords.
+**Distrattori:**
+- Customize your CV to each job application; use reverse chronological order; quantify your achievements; include your hobbies and interests.
+- Name, surname and contact details (telephone, email, LinkedIn profile); professional summary and achievements; key competencies; experience; education and qualifications; professional affiliations.
+- Business development, client acquisition, cost management, efficiency metrics, market analysis, market penetration, market share, revenue generation, strategic alliances, strategic planning.
+
+**D:** ⚠️ What does using reverse chronological order mean in a CV, according to lesson 27?
+**R:** "A common practice is to use reverse chronological order, so **in each section to list the items backwards from the most recent coming first at the top to the oldest which is included last or at the bottom**" (transcript [00:14:41]–[00:14:50]; handout p. 8, the same). ⚠️ The **most recent first**, the oldest last.
+**Opzione:** In each section, listing the items backwards, from the most recent first, at the top, to the oldest last, at the bottom.
+**Distrattori:**
+- In each section, listing the items from the oldest first, at the top, to the most recent last, at the bottom.
+- By using industry-specific terms and mirroring the terminology used in the specific job ad or in the organization's materials, such as brochures, websites and press releases.
+- Not exaggerating or misrepresenting your skills or experience, because it will likely be discovered, and in any case employers value integrity.
+
+**D:** ⚠️ According to lesson 27, how should you quantify your achievements in a CV, and what example does the lecturer give?
+**R:** "It's also very important to quantify your achievements. So in this sense, it's good to **use numbers and data to demonstrate the impact and provide evidence of the value you bring**. For example, in my previous job at company such and such, **I increased annual sales by 12% over three years**" (transcript [00:14:58]–[00:15:17]; handout p. 8, the same example). In the second CV example the lecturer points out twice "the use of numbers, figures, data to demonstrate evidence of the achievements" ([00:20:04]; [00:20:54]). ⚠️ **12%** over **three** years.
+**Opzione:** Using numbers and data to demonstrate the impact and provide evidence of the value you bring, e.g. increasing annual sales by 12% over three years in a previous job.
+**Distrattori:**
+- Using numbers and data to demonstrate the impact and provide evidence of the value you bring, e.g. increasing annual sales by 3% over twelve years in a previous job.
+- In each section, listing the items backwards, from the most recent first, at the top, to the oldest last, at the bottom.
+- Strong colors, complex graphics or hard-to-read fonts, which may look very nice to you but may not be reader-friendly for whoever analyzes your CV.
+
+**D:** ⚠️ According to lesson 27, how should you include relevant keywords in a CV?
+**R:** "And then it's very important to include relevant keywords. You can do this by **using industry-specific terms and mirror, replicate the terminology that is used in a specific job ad or on the organization's materials, be they brochures, websites, press releases or anything else**" (transcript [00:15:25]–[00:15:43]; handout p. 8: the terminology of the specific job and of the organization's materials, "for example brochure, website, etc.", without the job ad and the press releases).
+**Opzione:** By using industry-specific terms and mirroring the terminology used in the specific job ad or in the organization's materials, such as brochures, websites and press releases.
+**Distrattori:**
+- By avoiding industry-specific terms and the terminology used in the specific job ad or in the organization's materials, such as brochures, websites and press releases.
+- Not exaggerating or misrepresenting your skills or experience, because it will likely be discovered, and in any case employers value integrity.
+- A short overview of the educational background, professional experiences, skills, achievements and career interests of a person.
+
+**D:** ⚠️ Which four things to avoid (don'ts) does lesson 27 list for writing a CV for business?
+**R:** "First of all, **don't lie**" (transcript [00:15:55]). "**Don't use complicated visual designs and formats**" ([00:16:17]). "Also **do not include irrelevant information**. You should keep the document professional by avoiding personal details that are not directly relevant to the application" ([00:16:36]–[00:16:42]). "In the same vein, **don't include generic activities or hobbies**. There is no need to mention ... irrelevant hobbies or activities like shopping or socializing with friends" ([00:16:48]–[00:16:59]). Handout p. 9, the same four in the same order, introduced with «tra cui», including; the last is «hobby e interessi generici», generic hobbies and interests. ⚠️ Quantifiable achievements are among the things to **do**.
+**Opzione:** Don't lie; don't use complicated visual designs and formats; don't include irrelevant information; don't include generic activities or hobbies.
+**Distrattori:**
+- Don't lie; don't use complicated visual designs and formats; don't include irrelevant information; don't include quantifiable achievements.
+- Customize your CV to each job application; use reverse chronological order; quantify your achievements; include relevant keywords.
+- Tailored, concise and error-free, focusing on quantifiable achievements rather than just duties.
+
+**D:** ⚠️ What does "don't lie" mean for a CV, according to lesson 27?
+**R:** "First of all, don't lie. That's never a good idea. **You should not exaggerate or misrepresent your skills or experience because it will likely be discovered and in any case employers value integrity.** There's an expectation in business and in formal dealings that you tell the truth, that you're honest" (transcript [00:15:55]–[00:16:09]; handout p. 9: employers look for integrity and honesty). ⚠️ It will **likely** be discovered.
+**Opzione:** Not exaggerating or misrepresenting your skills or experience, because it will likely be discovered, and in any case employers value integrity.
+**Distrattori:**
+- Not exaggerating or misrepresenting your skills or experience, because it will rarely be discovered, but in any case employers value integrity.
+- Using numbers and data to demonstrate the impact and provide evidence of the value you bring, e.g. increasing annual sales by 12% over three years in a previous job.
+- CVs typically follow well-established conventions, with a reader-friendly format and a clear, predictable structure, because employers may initially spend a very short amount of time scanning a CV.
+
+**D:** What does lesson 27 recommend avoiding in the visual design and format of a CV?
+**R:** "Don't use complicated visual designs and formats. So it's good idea to **refrain from using strong colors, complex graphics, or hard to read fonts** that may look very nice to you, but they may not be very reader friendly for whoever is analyzing your CV" (transcript [00:16:17]–[00:16:24]; handout p. 9: very bright colours, complex graphic layouts or characters that are difficult to read). ⚠️ **Hard-to-read** fonts.
+**Opzione:** Strong colors, complex graphics or hard-to-read fonts, which may look very nice to you but may not be reader-friendly for whoever analyzes your CV.
+**Distrattori:**
+- Strong colors, complex graphics or easy-to-read fonts, which may look very nice to you but may not be reader-friendly for whoever analyzes your CV.
+- By using industry-specific terms and mirroring the terminology used in the specific job ad or in the organization's materials, such as brochures, websites and press releases.
+- A tailored, professional description that highlights an individual's skills, experiences and services in business; typical contents: setting up and launching successful companies, building brands, growing businesses or attracting clients.
+
+**D:** ⚠️ Which sections does the first CV-style business profile of lesson 27 show, from the top?
+**R:** "So you see at the top there is **name, surname, contact details, telephone number, email address, LinkedIn profile**, if you have one. And then **professional summary and achievements**, very short, snappy paragraph ... Then you have **key competencies, leadership, change management, risk assessment**. This is just an example" (transcript [00:17:27]–[00:17:51]); then "a section on **experience**" ([00:18:04]), "**Education and qualifications**, very important" ([00:18:21]) and, at the bottom, "**professional affiliations**" ([00:18:34]–[00:18:38]). Handout p. 10, the image: NAME SURNAME, PROFESSIONAL SUMMARY & ACHIEVEMENTS, KEY COMPETENCIES, EXPERIENCE, EDUCATION AND QUALIFICATIONS, PROFESSIONAL AFFILIATIONS. ⚠️ Experience **before** education and qualifications.
+**Opzione:** Name, surname and contact details (telephone, email, LinkedIn profile); professional summary and achievements; key competencies; experience; education and qualifications; professional affiliations.
+**Distrattori:**
+- Name, surname and contact details (telephone, email, LinkedIn profile); professional summary and achievements; key competencies; education and qualifications; experience; professional affiliations.
+- Customize your CV to each job application; use reverse chronological order; quantify your achievements; include relevant keywords.
+- Don't lie; don't use complicated visual designs and formats; don't include irrelevant information; don't include generic activities or hobbies.
+
+**D:** ⚠️ Who are budding entrepreneurs, according to lesson 27, and what characterizes them?
+**R:** "**Budding entrepreneurs means aspiring entrepreneurs**, so people who are new to business, who have an idea, who have a project and want to implement it" (transcript [00:21:55]). "They are typically **individuals in the early stages of conceptualizing, developing, or launching a new business**. Aspiring entrepreneurs are characterized by **a strong drive to innovate, a desire for growth and a need to acquire specific skills or mentorship to turn their initial ideas into successful, profitable businesses that have an impact on the market**" ([00:22:13]–[00:22:21]; handout p. 12: the first steps of the conceptualization, development **and** launch; specific skills to be developed, possibly, under the guidance of more experienced entrepreneur mentors). ⚠️ They **need** skills or mentorship.
+**Opzione:** Aspiring entrepreneurs: typically individuals in the early stages of conceptualizing, developing or launching a new business, characterized by a strong drive to innovate, a desire for growth and a need to acquire specific skills or mentorship.
+**Distrattori:**
+- Aspiring entrepreneurs: typically individuals in the early stages of conceptualizing, developing or launching a new business, characterized by a strong drive to innovate, a desire for growth and no need to acquire specific skills or mentorship.
+- Software and tools increasingly used by employers and companies to select promising CVs; the primary challenge is to make it easy for the reader, or for the ATS software, to find the relevant information.
+- Buyable: created with the intention of being acquired by a larger company in the future; e-commerce: sell products or services online; fintech: innovate in financial services or products; healthcare: focus on health-related technologies or services.
+
+**D:** ⚠️ According to lesson 27, what qualities must budding entrepreneurs have to have any chances of succeeding?
+**R:** "To have any chances of succeeding, **budding entrepreneurs must be driven, forward-thinking individuals who are resilient, flexible, adaptable and passionate about what they do**" (transcript [00:22:39]). "Budding entrepreneurs must be able to **put failure in perspective, persist through challenges and maintain determination and motivation even when results are slow or modest**, perhaps not up to expectation and disappointing" ([00:22:51]–[00:22:53]). ⚠️ The handout has «molto convinti del proprio progetto professionale», strongly convinced of their professional project, in place of *driven*; then oriented to the future, resilient, flexible, adaptable and passionate; failures **and disappointments**, **prolonged** challenges (p. 12). ⚠️ Failure is put **in perspective**, not avoided.
+**Opzione:** Driven, forward-thinking, resilient, flexible, adaptable and passionate about what they do; able to put failure in perspective, persist through challenges and maintain determination and motivation even when results are slow or modest.
+**Distrattori:**
+- Driven, forward-thinking, resilient, flexible, adaptable and passionate about what they do; able to avoid failure entirely, persist through challenges and maintain determination and motivation even when results are slow or modest.
+- Tailored, concise and error-free, focusing on quantifiable achievements rather than just duties.
+- Accelerated, capitalised, delivered, maximized, outperformed, generated, boosted, exceeded.
+
+**D:** ⚠️ How does lesson 27 define an accelerator, among the terms of budding entrepreneurs?
+**R:** "**An accelerator is a program that helps aspiring entrepreneurs to accelerate the growth of their startup companies, often providing mentoring and funding**" (transcript [00:23:11]; handout p. 12, the same). ⚠️ The accelerator came back: in lesson 26 it is "a fixed term program that provides mentorship, valuable advice and training for aspiring budding entrepreneurs", often culminating in a pitch event. Each definition is true in its own lesson. The **incubator** of the same list supports entrepreneurs "with resources, mentoring and sometimes office space" ([00:23:43]).
+**Opzione:** A program that helps aspiring entrepreneurs to accelerate the growth of their start-up companies, often providing mentoring and funding.
+**Distrattori:**
+- A program that helps established multinationals to accelerate the growth of their subsidiaries, often providing mentoring and funding.
+- Someone who innovates, creating new products or market niches with high-risk, high-reward, fast-growth strategies, typically driven by a vision to change existing practices.
+- Using numbers and data to demonstrate the impact and provide evidence of the value you bring, e.g. increasing annual sales by 12% over three years in a previous job.
+
+**D:** ⚠️ What is bootstrapping, according to lesson 27?
+**R:** "**Bootstrapping refers to starting and growing a business using minimal external capital, relying instead on personal savings or operating revenue**" (transcript [00:23:21]; handout p. 12, the same). ⚠️ **Minimal** external capital: venture capital, by contrast, is "the financing provided by investors to startup companies with high growth potential" ([00:07:13]).
+**Opzione:** Starting and growing a business using minimal external capital, relying instead on personal savings or operating revenue.
+**Distrattori:**
+- Starting and growing a business using maximum external capital, relying on investors rather than on personal savings or operating revenue.
+- Aspiring entrepreneurs: typically individuals in the early stages of conceptualizing, developing or launching a new business, characterized by a strong drive to innovate, a desire for growth and a need to acquire specific skills or mentorship.
+- Someone who innovates, creating new products or market niches with high-risk, high-reward, fast-growth strategies, typically driven by a vision to change existing practices.
+
+**D:** ⚠️ How does lesson 27 define ideation?
+**R:** "**Ideation is the initial creative process of generating, developing and brainstorming solutions to meet actual customer needs**" (transcript [00:23:33]). ⚠️ The handout has «generare, sviluppare e attuare soluzioni», generating, developing and **implementing** solutions, to satisfy the needs of customers (p. 12): a real difference; the lecturer says *brainstorming*. ⚠️ The **initial** creative process.
+**Opzione:** The initial creative process of generating, developing and brainstorming solutions to meet actual customer needs.
+**Distrattori:**
+- The final creative process of generating, developing and brainstorming solutions to meet actual customer needs.
+- Aspiring entrepreneurs: typically individuals in the early stages of conceptualizing, developing or launching a new business, characterized by a strong drive to innovate, a desire for growth and a need to acquire specific skills or mentorship.
+- Pain point: a specific problem that customers or employees of a company experience and that needs to be resolved; value proposition: the main reason why a product or service of a company is attractive to customers or successful on the market.
+
+**D:** ⚠️ How does lesson 27 define a pivot and validation?
+**R:** "**A pivot is a significant strategic change to a business model or product, usually in response to market feedback or data.** **Validation refers to proving that a demand or a need exists in the market for a specific product or service that is envisaged by an aspiring entrepreneur** who wants to enter the market" (transcript [00:23:55]–[00:24:05]; handout p. 12, the same). ⚠️ A **significant** strategic change. Validation recalls the early stage of lesson 26, "the initial market entry and validation".
+**Opzione:** Pivot: a significant strategic change to a business model or product, usually in response to market feedback or data; validation: proving that a demand or need exists in the market for a product or service envisaged by an aspiring entrepreneur.
+**Distrattori:**
+- Pivot: a minor, temporary change to a business model or product, usually in response to market feedback or data; validation: proving that a demand or need exists in the market for a product or service envisaged by an aspiring entrepreneur.
+- Pain point: a specific problem that customers or employees of a company experience and that needs to be resolved; value proposition: the main reason why a product or service of a company is attractive to customers or successful on the market.
+- Business development: guided, led, improved, optimized; client acquisition: enhanced, improved, increased; cost management: saved, reduced, budgeted, minimized.
+
+**D:** ⚠️ Which eight types of start-ups does lesson 27 list, and in which order?
+**R:** "Let's look at the main types and key features of startup companies" (transcript [00:24:18]): **buyable** ([00:24:24]), **e-commerce** ([00:24:32]), **fintech** ([00:24:40]), **healthcare** ([00:24:46]), **offshoot** ([00:24:53]), **scalable** ([00:25:04]), **social** ([00:25:18]), **tech** ([00:25:24]). Handout p. 13, the same order (alphabetical), introduced as «le caratteristiche tipiche delle aziende start-up». ⚠️ The **unicorn** of lesson 26 is a privately held company valued at more than 1 billion US dollars, not one of the eight types.
+**Opzione:** Buyable, e-commerce, fintech, healthcare, offshoot, scalable, social, tech.
+**Distrattori:**
+- Buyable, e-commerce, fintech, healthcare, offshoot, scalable, social, unicorn.
+- Central, commercial, investment, retail.
+- Accelerated, capitalised, delivered, maximized, outperformed, generated, boosted, exceeded.
+
+**D:** ⚠️ How does lesson 27 define buyable, e-commerce, fintech and healthcare start-ups?
+**R:** "**Buyable startups are created with the intention of being acquired by a larger company at some point in the future. E-commerce startups sell products or services online.** FinTech [start-ups] **innovate in financial services or products. Healthcare startups focus on health-related technologies or services**" (transcript [00:24:24]–[00:24:46]; handout p. 13, the same). ⚠️ Buyable start-ups are **acquired by** a larger company. They came back: in lesson 26 buyable start-ups "are aimed at being acquired by larger companies".
+**Opzione:** Buyable: created with the intention of being acquired by a larger company in the future; e-commerce: sell products or services online; fintech: innovate in financial services or products; healthcare: focus on health-related technologies or services.
+**Distrattori:**
+- Buyable: created with the intention of acquiring a larger company in the future; e-commerce: sell products or services online; fintech: innovate in financial services or products; healthcare: focus on health-related technologies or services.
+- Market share: increased, enlarged, extended; revenue generation: increased, won, secured, expanded; strategic alliances: forged, formed, established; strategic planning: introduced, conducted, performed.
+- The home country is where the headquarters are located, usually where the parent company is based; host countries are those where foreign subsidiaries operate.
+
+**D:** ⚠️ How does lesson 27 define offshoot, scalable, social and tech start-ups?
+**R:** "**Offshoot startups are spinoffs from existing companies or organizations, often with a specific focus or new approach.** ... **Scalable startups are structured to grow quickly and can scale up without matching increasing costs, maximizing margins** as a result of that. **Social startups aim to address social or environmental issues.** And finally, **tech startups** [innovate in] **software, technology, or artificial intelligence**, increasingly so in the last few years" (transcript [00:24:53]–[00:25:31]; handout p. 13: scalable, without a corresponding increase in operating costs; tech, dedicated to innovation in software, technology and AI). ⚠️ Scalable: **without** matching increasing costs. Social start-ups came back: in lesson 26 a social start-up "is driven by a social mission rather than just economic profit".
+**Opzione:** Offshoot: spin-offs from existing companies or organizations, often with a specific focus or new approach; scalable: structured to grow quickly and scale up without matching increasing costs, maximizing margins; social: aim to address social or environmental issues; tech: innovate in software, technology or artificial intelligence.
+**Distrattori:**
+- Offshoot: spin-offs from existing companies or organizations, often with a specific focus or new approach; scalable: structured to grow quickly and scale up with matching increasing costs, maximizing margins; social: aim to address social or environmental issues; tech: innovate in software, technology or artificial intelligence.
+- Credit card: a payment card that uses a revolving credit facility; debit card: a payment card that deducts money directly from a bank account; interest rate: the cost of a loan, expressed as a percentage; mortgage: a loan to buy property.
+- CEO: Chief Executive Officer; NGOs: non-government organizations.
+
+**D:** ⚠️ According to the self-assessment test of lesson 27 (question 1), what is the main aim of a business profile?
+**R:** **"Present a person's professional identity, networking capabilities and industry expertise"**: a business profile's "**purpose is to showcase a person's professional identity, networking capabilities and industry expertise to a professional audience**, for instance to establish new collaborations and partnerships" (transcript [00:01:00]; handout p. 4: «il suo obiettivo principale», its main objective). The key changes only the verb, *present* for *showcase*. ⚠️ Hobbies are among the things to avoid in a CV ([00:16:48]; p. 9); failures appear only in the qualities of budding entrepreneurs, who "must be able to put failure in perspective" ([00:22:53]; p. 12); physical appearance is never mentioned in the lesson.
+**Opzione:** present a person's professional identity, networking capabilities and industry expertise
+**Distrattori:**
+- describe the hobbies and leisure activities of an employee
+- list all the personal and professional failures of an individual
+- describe the physical appearance and personality of a business person
+
+**D:** ⚠️ According to the self-assessment test of lesson 27 (question 2), what is a good definition of burn rate within business?
+**R:** **"The speed at which a new company uses up venture capital to cover expenses, before generating positive cash flow"**: burn rate "refers to **the speed at which a new company consumes its venture capital to finance overhead before generating positive cash flow**" (transcript [00:06:19]; handout p. 5: «per coprire le spese fisse necessarie», to cover the necessary fixed costs). The key says *uses up* for *consumes* and *cover expenses* for *finance overhead*. ⚠️ The ratio between potential customers and buyers is close to the **conversion rate** of the same lesson ([00:08:02]); the staff turnover and the number of investors approached have no support in the lesson.
+**Opzione:** the speed at which a new company uses up venture capital to cover expenses, before generating positive cash flow
+**Distrattori:**
+- the ratio between potential customers in a market segment and the people who buy the company's products or services
+- the number of newly hired employees vs the staff members who retire from the company within a year
+- the quantity of potential investors who are approached before finding the required capital for a start-up company
+
+**D:** ⚠️ According to the self-assessment test of lesson 27 (question 3), what is a US corporation, trust, association or other organization that does charitable, religious, educational or scientific work and is exempt from federal income tax called?
+**R:** **"501(c)3"**: "**501 is a code, is an abbreviation, that refers to a corporation, trust, association, or other type of organization in the United States of America that conducts charitable, religious, educational, or scientific activities. And for this reason, these organizations are typically exempted from federal income tax**" (transcript [00:10:31]–[00:10:54]; handout p. 6, which spells it "501(c)3", as the test does, and says "is exempted", without "typically"). The code comes from the first short business profile of the lesson, "a 501(c)3 which uses a Minimum Viable Product approach" ([00:09:45]–[00:09:49], where the automatic transcription writes "a 5.1c3"; p. 6, the image). ⚠️ The other three codes are invented and appear nowhere in the materials.
+**Opzione:** 501(c)3
+**Distrattori:**
+- ABC24
+- 52(d)1
+- 303(z)K
+
+**D:** ⚠️ According to the self-assessment test of lesson 27 (question 4), what is a CV usually called in American English?
+**R:** **"Résumé"**: "**A curriculum vitae or CV, which is typically called a resume in American English**, provides a short description, a short overview of the educational background, professional experiences, skills, achievements, and career interests of a person" (transcript [00:12:40]; handout p. 8: «che spesso in inglese americano viene chiamato résumé», often called résumé in American English). ⚠️ The other three words appear nowhere in the materials; *VVCC* doubles the letters of *CV*.
+**Opzione:** résumé
+**Distrattori:**
+- VVCC
+- shorty
+- volley
+
+**D:** ⚠️ According to the self-assessment test of lesson 27 (question 5), what is an incubator in business English, with reference to start-up companies and budding entrepreneurs?
+**R:** **"A program or organization that helps new entrepreneurs by providing resources, mentoring and occasionally office premises"**: "**An incubator, in this context, is a program or organization that supports entrepreneurs with resources, mentoring and sometimes office space**" (transcript [00:23:43]; handout p. 12: «talvolta fornendo spazi per uffici»). The key says *occasionally office premises* for *sometimes office space*. ⚠️ The **accelerator**, the nearest term of the lesson, helps aspiring entrepreneurs "to accelerate the growth of their startup companies, often providing mentoring and funding" ([00:23:11]). In lesson 23 a business incubator "supports early stage companies by offering resources, mentoring and collaboration opportunities" (question 2 of that test). Paying taxes, covering losses and approving investment plans have no support in the lesson.
+**Opzione:** a program or organization that helps new entrepreneurs by providing resources, mentoring and occasionally office premises
+**Distrattori:**
+- a program or organization that pays taxes on behalf of a newly-created start-up company
+- an organization that provides the money to cover wrong investments and financial losses of a failed start-up project
+- an official within the Ministry of Finance who approves private investment plans to support start-up companies
