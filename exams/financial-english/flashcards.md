@@ -7474,3 +7474,525 @@
 - the increasingly serious effects of climate change
 - the ease of memorizing single-digit numbers in English
 - the speed at which people can type on keyboards
+
+## Lezione 25 — Texts in English for business, finance and banking
+
+**D:** ⚠️ What does lesson 25 say about the meaning of the explained words and phrases in other contexts?
+**R:** "Okay, so **going back again to the specific uses of these words in that passage, because in other contexts the meaning and the explanation could change**" (transcript [00:13:58]); "I'm going to explain to you their **specific particular meanings as they are used in this particular text and context**" ([00:18:42]); on *figure*: "Of course, **figure can mean other things which are very different in other contexts**" ([00:12:32]); on *as*: "**It can also have different meanings and different uses.** But here it indicates the cause" ([00:20:34]). ⚠️ The handout, before each of the three lists: for **polysemous** words and expressions, whose actual meaning depends directly on the context, the explanations concern specifically the sense intended in the passage, that is, **the same words and expressions, used in other contexts, can take on different meanings** (p. 5, 8, 11). The words explained are those in bold type and underlined in the passages, in the order in which they appear ([00:01:18]; p. 4, 7, 10).
+**Opzione:** The explanations give the meaning intended in that passage: in other contexts the same words and expressions can have different meanings.
+**Distrattori:**
+- The explanations give the meaning of the words in every context: used in other texts, the same words and expressions keep the same meanings.
+- Educational programs in these areas being frequently delivered in English in several countries around the world.
+- The fact that the United Kingdom is a monarchy.
+
+**D:** In the online shopping passage of lesson 25 ("the way we shop has changed dramatically"), what does dramatically mean?
+**R:** "**Dramatically**, as an adverb, means **substantially, significantly, to a large degree**" (transcript [00:04:03]); ⚠️ the handout: "substantially, significantly" (p. 5), without *to a large degree*. In the passage: "In the past few decades, the way we shop has changed dramatically" ([00:03:08]; p. 4). The opposite is *slightly*, which the same passage uses later: "However, the reality is slightly more complex than that" ([00:07:38]; p. 4). Near-synonyms glossed in the lesson: *significant* ("large, big, sizeable, important") and *major* ("important, big, significant, leading").
+**Opzione:** Substantially, significantly, to a large degree.
+**Distrattori:**
+- Slightly, to a small degree.
+- Specific, defined.
+- Agreed or adopted.
+
+**D:** In the online shopping passage of lesson 25 ("global online retail will reach an enormous US$4.8 trillion"), what does retail mean?
+**R:** "**Retail** refers to **the sale of goods to the public in relatively small quantities for use or consumption**" (transcript [00:04:34]; handout p. 5, the same). In the passage: "One in seven sales are now made online and studies suggest that by 2021, global online retail will reach an enormous US$4.8 trillion" ([00:03:27]–[00:03:33]; p. 4). ⚠️ Relatively **small** quantities, sold **to the public**. In lesson 23 a retail business sells goods or services directly to consumers, typically in modest quantities; in lesson 24 retail banks serve individual consumers and small businesses.
+**Opzione:** The sale of goods to the public in relatively small quantities for use or consumption.
+**Distrattori:**
+- The sale of goods to the public in relatively large quantities for use or consumption.
+- A resource, tangible or intangible, owned or controlled by a business or an economic entity.
+- A person, country or organization that owes money to another entity.
+
+**D:** In the online shopping passage of lesson 25 ("an enormous US$4.8 trillion"), what is a trillion?
+**R:** "**A trillion is a million million.** So it's a very huge number, a very large number, which is basically **1 trillion is 1 followed by 12 zero digits**. You see there on the slide" (transcript [00:04:43]; handout p. 5: "a million million (i.e. 1,000,000,000,000)"). In the passage: "global online retail will reach an enormous US$4.8 trillion" ([00:03:33]; p. 4). ⚠️ Twelve zero digits.
+**Opzione:** A million million, that is 1 followed by 12 zero digits.
+**Distrattori:**
+- A thousand million, that is 1 followed by 9 zero digits.
+- States or nations.
+- Gross Domestic Product.
+
+**D:** In the online shopping passage of lesson 25 ("As companies race to improve their internet shopping experience"), what does race mean?
+**R:** "**Race** means that people **rush, are very eager to do something**" (transcript [00:05:03]; handout p. 5: "rush, are eager to"). In the passage: "As companies race to improve their internet shopping experience, the trend towards shopping online is predicted to continue" ([00:03:42]–[00:03:48]; p. 4). ⚠️ The sense of the passage: the glosses give the meaning in that text only.
+**Opzione:** To rush, to be very eager to do something.
+**Distrattori:**
+- To hesitate, to be reluctant to do something.
+- The transfer, the amount or the circulation.
+- To differentiate, to set apart.
+
+**D:** In the online shopping passage of lesson 25 ("the trend towards shopping online is predicted to continue"), what does predicted mean?
+**R:** "And **predicted**, finally, means **expected or estimated**" (transcript [00:05:09]; handout p. 5: "expected, estimated"). In the passage: "the trend towards shopping online is predicted to continue" ([00:03:48]; p. 4). ⚠️ Not to be confused with *pre-determined*, in the banking passage: "established, decided", "decided in advance" ([00:26:04]; p. 11).
+**Opzione:** Expected or estimated.
+**Distrattori:**
+- Certain, already confirmed.
+- Large, big, sizeable, important.
+- Corp., for Corporation.
+
+**D:** In the online shopping passage of lesson 25 ("it doesn't require the customer to drive anywhere"), what is a customer?
+**R:** "**Customer** is **a person who buys goods or services from a shop or business**" (transcript [00:06:37]; handout p. 5, the same). In the passage: "After all, an online store does not use the electricity that a traditional store might use and it doesn't require the customer to drive anywhere" ([00:05:34]–[00:05:40]; p. 4). ⚠️ The customer **buys**; the **supplier**, in the financial statements passage, is the "person or organization that provides, gives a product or service" ([00:14:42]; p. 8).
+**Opzione:** A person who buys goods or services from a shop or business.
+**Distrattori:**
+- A person who sells goods or services in a shop or business.
+- The regular and necessary expenses, such as rent and heating, that are required to operate a business.
+- The impact on the environment of a human activity, e.g. in terms of pollution.
+
+**D:** ⚠️ In the online shopping passage of lesson 25 ("Items are often delivered to several homes at once"), what does items mean?
+**R:** "**Items** in the particular context of these text and passage means **products, purchases**" (transcript [00:06:42]; handout p. 5: "products, purchases"). In the passage: "Items are often delivered to several homes at once" ([00:05:44]; p. 4). ⚠️ The word comes back in the financial statements passage in another sense: market capitalization is generally higher than net assets "because items such as goodwill are not recorded under net assets" ([00:16:13]; p. 8). *Merchandise* is "the products, objects or goods that are sold or bought" ([00:09:30]; p. 6).
+**Opzione:** Products, purchases.
+**Distrattori:**
+- Elements of a company's value, such as goodwill, that are not recorded under net assets.
+- A rule, method, system or framework.
+- States or nations.
+
+**D:** In the online shopping passage of lesson 25 ("Items are often delivered to several homes at once"), what does delivered mean?
+**R:** "**Delivered** means **sent or brought somewhere** in the case of online shopping" (transcript [00:06:49]; handout p. 5: "sent or brought somewhere"). In the passage: "Items are often delivered to several homes at once, so you would think the carbon savings must be significant" ([00:05:44]; p. 4). ⚠️ *Return*, later in the passage, is the movement in the opposite direction: "giving or sending an object back to where it came from" ([00:09:20]; p. 6).
+**Opzione:** Sent or brought somewhere.
+**Distrattori:**
+- Ordered or paid for online.
+- To keep, maintain or hold.
+- To work or to operate.
+
+**D:** ⚠️ In the online shopping passage of lesson 25 ("so you would think the carbon savings must be significant"), what does savings mean?
+**R:** "**Savings** indicates **the money not spent on specific purchases but set aside and kept for future use, for example in case of need**" (transcript [00:06:57]; handout p. 5, the same, "e.g. in case of need"). In the passage: "Items are often delivered to several homes at once, so you would think the carbon savings must be significant" ([00:05:44]–[00:05:49]; p. 4). ⚠️ Money **not spent**, **set aside** and **kept** for future use.
+**Opzione:** Money not spent on specific purchases but set aside and kept for future use, e.g. in case of need.
+**Distrattori:**
+- Money spent on specific purchases instead of being set aside and kept for future use.
+- A person or organization that provides a product or service.
+- A deficit in an account that is caused by taking out more money than is available.
+
+**D:** In the online shopping passage of lesson 25 ("the carbon savings must be significant"), what does significant mean?
+**R:** "**Significant** here means **large, big, sizeable, important**" (transcript [00:07:07]); ⚠️ the handout: "large, big, sizeable" (p. 5), without *important*. In the passage: "so you would think the carbon savings must be significant" ([00:05:49]; p. 4). Near-synonyms glossed in the lesson: *dramatically* ("substantially, significantly, to a large degree") and *major* ("important, big, significant, leading").
+**Opzione:** Large, big, sizeable, important.
+**Distrattori:**
+- Small, slight, negligible.
+- To rush, to be very eager to do something.
+- Corp., for Corporation.
+
+**D:** ⚠️ In the online shopping passage of lesson 25 ("Take the typical home delivery round in the UK"), what is a round?
+**R:** "[A] **round** is **a delivery shift, trip to bring goods bought online**" (transcript [00:07:13], where the automatic transcription writes "Around is a delivery shift"; handout p. 5: "delivery shift, trip to bring goods bought online"). In the passage: "Take the typical home delivery round in the UK, for example. Supermarket drivers often do 120 deliveries on an 80-kilometre round, producing 20 kilograms of CO2 in total" ([00:05:53]–[00:06:00]; p. 4). ⚠️ One round, many deliveries: 120 of them on 80 km.
+**Opzione:** A delivery shift, a trip to bring goods bought online.
+**Distrattori:**
+- A single delivery of goods to one household.
+- An effort to achieve an action or task.
+- The essence, the substance or the character of something.
+
+**D:** In the online shopping passage of lesson 25 ("a 21-kilometre drive to the store and back for one household"), what is a store?
+**R:** "And finally **a store is a shop or business that sells items to the public**" (transcript [00:07:19]; handout p. 5, the same). In the passage: "In contrast, a 21-kilometre drive to the store and back for one household would generate 24 times more CO2!" ([00:06:09]–[00:06:15]; p. 4). ⚠️ The store **sells** to the public; the **customer** buys ([00:06:37]). A *department store* is "a large shop selling many varieties of goods, for example, like a supermarket" ([00:04:25]; p. 5): question 2 of the test.
+**Opzione:** A shop or business that sells items to the public.
+**Distrattori:**
+- A shop or business that buys items from the public.
+- Established, decided, decided in advance.
+- A million million, that is 1 followed by 12 zero digits.
+
+**D:** In the online shopping passage of lesson 25 ("the driver has to make a second or third attempt to deliver the purchase"), what is an attempt?
+**R:** "So, first of all, **an attempt is an effort to achieve an action or task**" (transcript [00:08:41]; handout p. 5, the same). In the passage: "However, the reality is slightly more complex than that. Many home deliveries fail the first time and the driver has to make a second or third attempt to deliver the purchase" ([00:07:38]–[00:07:44]; p. 4). ⚠️ An effort, which may fail: many deliveries fail the first time.
+**Opzione:** An effort to achieve an action or task.
+**Distrattori:**
+- The successful completion of an action or task.
+- The essence, the substance or the character of something.
+- Business incubator.
+
+**D:** In the online shopping passage of lesson 25 ("Customers who choose speedy delivery"), what does speedy mean?
+**R:** "**Speedy** is an adjective and means **fast, quick**" (transcript [00:08:47]; handout p. 5, the same). In the passage: "Customers who choose speedy delivery, or those who buy single items from different places, also contribute towards increasing the carbon footprint" ([00:07:48]–[00:07:55]; p. 4).
+**Opzione:** Fast, quick.
+**Distrattori:**
+- Slow, delayed.
+- Important, central, crucial or critical.
+- Yearly.
+
+**D:** ⚠️ In the online shopping passage of lesson 25 ("contribute towards increasing the carbon footprint"), what does footprint mean?
+**R:** "**A footprint literally**, in literal terms, is **the impression left by a foot or shoe on the ground or on a surface**, for example, when there is snow. But **figuratively, which is what matters here**, footprint relates to **the impact on the environment of a human activity. For example, in terms of pollution**" (transcript [00:08:53]–[00:09:04]; handout p. 5, the same, without the snow). In the passage: "also contribute towards increasing the carbon footprint. The carbon footprint also goes up if the customer chooses to return the item" ([00:07:55]–[00:08:02]; p. 4–5). ⚠️ The passage uses the figurative sense; the literal one is the trap.
+**Opzione:** The impact on the environment of a human activity, e.g. in terms of pollution.
+**Distrattori:**
+- The impression left by a foot or shoe on the ground or on a surface.
+- The sale of goods to the public in relatively small quantities for use or consumption.
+- A person or organization that provides a product or service.
+
+**D:** In the online shopping passage of lesson 25 ("The carbon footprint also goes up if the customer chooses to return the item"), what does go up mean?
+**R:** "**Go up** means **to rise, to increase, to become bigger**" (transcript [00:09:15]); ⚠️ the handout: "rise, increase" (p. 5), without *to become bigger*. In the passage: "The carbon footprint also goes up if the customer chooses to return the item" ([00:08:00]; p. 5). *Expansion*, in the banking passage, is "growth or increase" ([00:21:24]; p. 11).
+**Opzione:** To rise, to increase, to become bigger.
+**Distrattori:**
+- To fall, to decrease, to become smaller.
+- To cover.
+- To keep, maintain or hold.
+
+**D:** In the online shopping passage of lesson 25 ("if the customer chooses to return the item"), what does return mean?
+**R:** "**Return** means **giving or sending an object back to where it came from**. For example, when you regret making an online purchase" (transcript [00:09:20]; handout p. 6, without the example). In the passage: "The carbon footprint also goes up if the customer chooses to return the item. A study in Germany showed that as many as one in three online purchases are returned" ([00:08:00]–[00:08:06]; p. 5). ⚠️ **Back** to where it came from: *delivered* is the movement towards the customer, "sent or brought somewhere" ([00:06:49]; p. 5).
+**Opzione:** Giving or sending an object back to where it came from.
+**Distrattori:**
+- Keeping an object instead of sending it back to where it came from.
+- To rush, to be very eager to do something.
+- Considered, regarded, understood.
+
+**D:** ⚠️ In the online shopping passage of lesson 25 ("merchandise worth nearly US$326 million is returned each year in the USA"), what does merchandise mean?
+**R:** "**Merchandise**, which is **an uncountable noun**, means **the products, objects or goods that are sold or bought**" (transcript [00:09:30]); ⚠️ the handout: "products, objects, goods that are sold" (p. 6), without *or bought* and without the grammatical remark. In the passage: "According to another study, merchandise worth nearly US$326 million is returned each year in the USA" (p. 5; the lecturer reads "326 million USD", [00:08:12]–[00:08:15]). *Items* are "products, purchases" ([00:06:42]; p. 5).
+**Opzione:** The products, objects or goods that are sold or bought.
+**Distrattori:**
+- The services, rather than the goods, that are sold or bought.
+- Established, decided, decided in advance.
+- A sum of money paid regularly, usually annually, by a company to its shareholders out of its profits or reserves.
+
+**D:** In the online shopping passage of lesson 25 ("Two billion kilograms of this ends up in landfill"), what does end up mean?
+**R:** "And **end up**, this verb, means **to reach a certain place, situation or condition**" (transcript [00:09:39]; handout p. 6, the same). In the passage: "Two billion kilograms of this ends up in landfill, leading to 13 tonnes of CO2 being released" (p. 5; the lecturer reads "13 tons", [00:08:22]–[00:08:27]).
+**Opzione:** To reach a certain place, situation or condition.
+**Distrattori:**
+- To start from a certain place, situation or condition.
+- To differentiate, to set apart.
+- To work or to operate.
+
+**D:** In the online shopping passage of lesson 25, how does a supermarket's home delivery round compare with one household's drive to the store?
+**R:** "Take the typical home delivery round in the UK, for example. **Supermarket drivers often do 120 deliveries on an 80 km round, producing 20 kg of CO2 in total. In contrast, a 21-kilometer drive to the store and back for one household would generate 24 times more CO2**" (transcript [00:05:53]–[00:06:15]; handout p. 4: "an 80-kilometre round", "20 kilograms", "24 times more CO2!"). ⚠️ **More**, not less: the passage contrasts the round, 120 deliveries producing 20 kg of CO2 in total, with one household's drive, which would generate 24 times more CO2. ⚠️ But "the reality is slightly more complex than that": deliveries that fail the first time, speedy delivery, single items bought from different places and returns increase the carbon footprint ([00:07:38]–[00:08:00]; p. 4–5).
+**Opzione:** Supermarket drivers often do 120 deliveries on an 80 km round, producing 20 kg of CO2 in total, while a 21 km drive to the store and back for one household would generate 24 times more CO2.
+**Distrattori:**
+- Supermarket drivers often do 120 deliveries on an 80 km round, producing 20 kg of CO2 in total, while a 21 km drive to the store and back for one household would generate 24 times less CO2.
+- The company's assets, its liabilities and shareholders' funds, on a particular date; Assets = Liabilities + Owners' (or Shareholders') Equity, i.e. Assets - Liabilities = Equity.
+- Banks are deposit-taking institutions (DTIs), also known as monetary financial institutions (MFIs): their deposit liabilities form a major part of a country's money supply, relevant for the transmission of monetary policy.
+
+**D:** ⚠️ In the online shopping passage of lesson 25, what figures are given on the online purchases that are returned?
+**R:** "**A study in Germany showed that as many as one in three online purchases are returned. According to another study, merchandise worth nearly 326 million USD is returned each year in the USA. 2 billion kg of this ends up in landfill, leading to 13 tons of CO2 being released**" (transcript [00:08:02]–[00:08:27]); ⚠️ the handout: "US$326 million", "13 tonnes of CO2" (p. 5). ⚠️ One in **three** purchases is returned; one in **seven** is the share of sales now made online ([00:03:27]; p. 4). Returns make the carbon footprint go up ([00:08:00]; p. 5).
+**Opzione:** As many as one in three online purchases are returned (a study in Germany); merchandise worth nearly US$326 million is returned each year in the USA, and two billion kilograms of it ends up in landfill.
+**Distrattori:**
+- As many as one in seven online purchases are returned (a study in Germany); merchandise worth nearly US$326 million is returned each year in the USA, and two billion kilograms of it ends up in landfill.
+- Revenue and expenditure; part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend, and part is retained by the company.
+- DTIs are subjected to heavier regulation and supervision than their NDTI counterparts; deposit holdings are said to be discretionary, while the flow of funds in and out of other financial intermediaries is described as contractual.
+
+**D:** In the financial statements passage of lesson 25 ("Most companies include three financial statements in their annual reports"), what does annual mean?
+**R:** "**Annual** is the same as **yearly**" (transcript [00:12:25]; handout p. 8: "yearly"). In the passage: "Most companies include three financial statements in their annual reports" ([00:11:20]–[00:11:22]; p. 7). ⚠️ The banking passage speaks of the **monthly** contributions to a pension fund or to an insurance provider ([00:24:50]; p. 10).
+**Opzione:** Yearly.
+**Distrattori:**
+- Monthly.
+- Fast, quick.
+- Single, specific, peculiar.
+
+**D:** ⚠️ In the financial statements passage of lesson 25 ("It gives figures for total sales or turnover"), what does figure mean?
+**R:** "**Figure** in this context means **a number or an amount**. Of course, **figure can mean other things which are very different in other contexts**" (transcript [00:12:28]–[00:12:32]; handout p. 8: "number, amount"). In the passage: "It gives figures for total sales or turnover (the amount of business done by the company during the year), and for costs and overheads. The first figure should be greater than the second" ([00:11:29]–[00:11:40]; p. 7). ⚠️ The sense of this passage only. In lesson 23 a *ballpark figure* is an estimate or rough approximation.
+**Opzione:** A number or an amount.
+**Distrattori:**
+- A drawing, chart or diagram.
+- A characteristic, a defining quality, a peculiar quality of something.
+- Yield.
+
+**D:** In the financial statements passage of lesson 25 ("It gives figures for total sales or turnover ... and for costs and overheads"), what are overheads?
+**R:** "**Overheads** refers to **the regular and necessary expenses such as rent and heating that are required to operate a business**" (transcript [00:12:37]; handout p. 8, the same). In the passage: "It gives figures for total sales or turnover (the amount of business done by the company during the year), and for costs and overheads" ([00:11:29]–[00:11:37]; p. 7). ⚠️ **Regular and necessary**; rent and heating are examples (*such as*), not a closed list. In lesson 21 overheads are ongoing expenses required to run a business, e.g. paying rent for premises and utilities.
+**Opzione:** The regular and necessary expenses, such as rent and heating, that are required to operate a business.
+**Distrattori:**
+- The occasional, one-off expenses, such as rent and heating, that are required to operate a business.
+- A person who buys goods or services from a shop or business.
+- Financial resources or assets available for use, including equity as well as debt.
+
+**D:** ⚠️ In the financial statements passage of lesson 25 ("part is usually distributed to shareholders as a dividend"), what is a dividend?
+**R:** "**A dividend is a sum of money that is paid regularly, usually annually, by a company to its shareholders out of its profits or reserves**, as the case may be" (transcript [00:12:46]); ⚠️ the handout: "paid regularly (e.g. annually)", "out of its profits (or reserves)" (p. 8). In the passage: "Part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend, and part is retained by the company" ([00:11:49]–[00:11:57]; p. 7). ⚠️ From the **company** to its **shareholders**. Question 4 of the test has the distractor "whereby a group of individuals negotiate the amount of their annual dividends".
+**Opzione:** A sum of money paid regularly, usually annually, by a company to its shareholders out of its profits or reserves.
+**Distrattori:**
+- A sum of money paid regularly, usually annually, by the shareholders to their company out of their own savings.
+- The impact on the environment of a human activity, e.g. in terms of pollution.
+- A delivery shift, a trip to bring goods bought online.
+
+**D:** In the financial statements passage of lesson 25 ("part is retained by the company to finance further growth"), what does retain mean?
+**R:** "**Retain** as a verb means **to keep, maintain or hold**" (transcript [00:12:57]; handout p. 8: "keep, maintain, hold"). In the passage: "part is usually distributed to shareholders as a dividend, and part is retained by the company to finance further growth, to repay debts, to allow for future losses, and so on" ([00:11:55]–[00:11:57]; p. 7). ⚠️ The part **retained** by the company, as opposed to the part distributed to shareholders. The year's **retained profits** are among the company's reserves ([00:15:56]; p. 7).
+**Opzione:** To keep, maintain or hold.
+**Distrattori:**
+- To distribute, to pay out.
+- To rise, to increase, to become bigger.
+- Puller.
+
+**D:** In the financial statements passage of lesson 25 ("the financial situation of the company on a particular date"), what does particular mean?
+**R:** "Okay, so going back again to the specific uses of these words in that passage, because in other contexts the meaning and the explanation could change, we have **particular** there as an adjective, which means **specific, defined**" (transcript [00:13:57]–[00:14:06]; handout p. 8, the same). In the passage: "The balance sheet shows the financial situation of the company on a particular date, generally the last day of its financial year" ([00:13:15]–[00:13:17]; p. 7).
+**Opzione:** Specific, defined.
+**Distrattori:**
+- General, undefined.
+- Yearly.
+- Overall, complete, global.
+
+**D:** In the financial statements passage of lesson 25 ("It lists the company's assets, its liabilities, and shareholders' funds"), what is an asset?
+**R:** "**An asset is a resource, tangible or intangible, owned or controlled by a business or an economic entity**" (transcript [00:14:11]; handout p. 8, the same). In the passage: "It lists the company's assets, its liabilities, and shareholders' funds. A business's assets consist of its cash investments and property (buildings, machines, and so on), and debtors" ([00:13:21]–[00:13:25]; p. 7). ⚠️ The other side of the balance sheet: "Liabilities consist of all the money that a company will have to pay to someone else" ([00:13:39]; p. 7). In lesson 22 assets are resources with economic value, for example cash or equipment.
+**Opzione:** A resource, tangible or intangible, owned or controlled by a business or an economic entity.
+**Distrattori:**
+- All the money that a company will have to pay to someone else.
+- A delivery shift, a trip to bring goods bought online.
+- Giving or sending an object back to where it came from.
+
+**D:** ⚠️ In the financial statements passage of lesson 25 ("and debtors – amounts of money owed by customers"), what is a debtor?
+**R:** "**A debtor is a person, country or organization that owes money to another entity**" (transcript [00:14:20]; handout p. 8, the same). In the passage, debtors are among a business's assets: "and debtors – amounts of money owed by customers for goods or services purchased on credit" ([00:13:25]; p. 7; the transcript writes "debtors' amounts"). ⚠️ The debtor **owes** money; the money a company owes **to suppliers** is grouped on the balance sheet as **creditors** ([00:13:49]–[00:13:52]; p. 7). Question 3 of the test has the distractor "a group of customers with huge debts".
+**Opzione:** A person, country or organization that owes money to another entity.
+**Distrattori:**
+- A person, country or organization that is owed money by another entity.
+- The sale of goods to the public in relatively small quantities for use or consumption.
+- An effort to achieve an action or task.
+
+**D:** In the financial statements passage of lesson 25 ("money owed to suppliers for purchases made on credit"), what is a supplier?
+**R:** "And finally, **a supplier is a person or organization that provides**, gives **a product or service**" (transcript [00:14:42]; handout p. 8: "person or organization that provides a product or service"). In the passage: "Liabilities consist of all the money that a company will have to pay to someone else, such as taxes, debts, interest and mortgage payments, as well as money owed to suppliers for purchases made on credit, which are grouped together on the balance sheet as creditors" ([00:13:39]–[00:13:52]; p. 7). ⚠️ The supplier **provides**; the customer **buys** ([00:06:37]; p. 5).
+**Opzione:** A person or organization that provides a product or service.
+**Distrattori:**
+- A person or organization that buys a product or service.
+- Money not spent on specific purchases but set aside and kept for future use, e.g. in case of need.
+- A resource, tangible or intangible, owned or controlled by a business or an economic entity.
+
+**D:** In the financial statements passage of lesson 25 ("in accordance with the principle of double-entry bookkeeping"), what does in accordance with mean?
+**R:** "So here's the explanation of the terms and phrases. **In accordance with** means **in agreement with or according to**" (transcript [00:16:20]–[00:16:24]; handout p. 8: "in agreement with, according to"). In the passage: "The basic accounting equation, in accordance with the principle of double-entry bookkeeping, is that Assets = Liabilities + Owners' (or Shareholders') Equity" ([00:15:15]–[00:15:18]; p. 7).
+**Opzione:** In agreement with, according to.
+**Distrattori:**
+- In contrast with, contrary to.
+- To bear in mind, to remember, to make sure you don't forget about something.
+- Multiplied by.
+
+**D:** In the financial statements passage of lesson 25 ("the principle of double-entry bookkeeping"), what is a principle?
+**R:** "**A principle is a rule, method, system or framework**" (transcript [00:16:29]; handout p. 8, the same). In the passage: "The basic accounting equation, in accordance with the principle of double-entry bookkeeping, is that Assets = Liabilities + Owners' (or Shareholders') Equity" ([00:15:15]–[00:15:18]; p. 7). In lesson 12 the principle of semantic compositionality is the principle that the meaning of a complex expression results from the combined meanings of its parts.
+**Opzione:** A rule, method, system or framework.
+**Distrattori:**
+- An exception to a rule or method.
+- Products, purchases.
+- An individual who invests money in the attempt of launching startups and early-stage businesses.
+
+**D:** In the financial statements passage of lesson 25 ("An alternative term for Shareholders' Equity is Net Assets. This includes share capital"), what does include mean?
+**R:** "**Include** means **to cover**" (transcript [00:16:39]; handout p. 8: "cover"). In the passage: "An alternative term for Shareholders' Equity is Net Assets. This includes share capital (money received from the issue of shares), sometimes share premium (money realized by selling shares at above their nominal value), and the company's reserves, including the year's retained profits" ([00:15:36]–[00:15:56]; p. 7). The verb is also in the first part of the passage: "Most companies include three financial statements in their annual reports" ([00:11:20]; p. 7).
+**Opzione:** To cover.
+**Distrattori:**
+- To exclude, to leave out.
+- To reach a certain place, situation or condition.
+- Partner.
+
+**D:** ⚠️ In the financial statements passage of lesson 25 ("the company's reserves, including the year's retained profits"), what is profit?
+**R:** "And **profit**, technically, is **a financial gain resulting from the difference between the amount earned and the amount spent in buying, operating or producing something**" (transcript [00:16:43]; handout p. 8, the same). In the passage: "the company's reserves, including the year's retained profits" ([00:15:56]; p. 7); earlier, "There should generally be a profit, an excess of income over expenditure" ([00:11:40]–[00:11:46]; p. 7). ⚠️ A **gain**: the passage contrasts it with "future losses" ([00:11:57]; p. 7). In lesson 13 profit is the difference between what a business earns and spends.
+**Opzione:** A financial gain resulting from the difference between the amount earned and the amount spent in buying, operating or producing something.
+**Distrattori:**
+- A financial loss resulting from the difference between the amount spent and the amount earned in buying, operating or producing something.
+- A person, country or organization that owes money to another entity.
+- Giving or sending an object back to where it came from.
+
+**D:** In the financial statements passage of lesson 25 ("the total value of its shares at any given moment"), what does total mean?
+**R:** "**Total** corresponds to **overall, complete, global**" (transcript [00:16:54]; handout p. 8, the same). In the passage: "A company's market capitalization – the total value of its shares at any given moment, equal to the number of shares times their market price" ([00:15:59]–[00:16:06]; p. 8). The first part of the passage speaks of "total sales or turnover" ([00:11:29]; p. 7).
+**Opzione:** Overall, complete, global.
+**Distrattori:**
+- Partial, incomplete, local.
+- Frequently, regularly, on a regular basis; it can be pronounced with or without the t sound, and both pronunciations are correct.
+- VAT, Value Added Tax.
+
+**D:** ⚠️ In the financial statements passage of lesson 25 ("equal to the number of shares times their market price"), what does times mean?
+**R:** "And **times**, you've heard me say that, means **multiplied by**. So 3 times 2 is 6. 4 times 8 is 32. It's **the operator for multiplying numbers with each other**" (transcript [00:16:59]–[00:17:03]; handout p. 8: "multiplied by"). In the passage: "equal to the number of shares times their market price" (p. 8; the transcript has "the amount of share times their market price", [00:16:06]). ⚠️ Market capitalization is the number of shares **multiplied by** their market price. The online shopping passage uses *times* too: a 21-kilometre drive "would generate 24 times more CO2" ([00:06:15]; p. 4).
+**Opzione:** Multiplied by.
+**Distrattori:**
+- Divided by.
+- Related to.
+- Make a very expensive purchase, usually of something that is not essential.
+
+**D:** ⚠️ In the financial statements passage of lesson 25, what does the profit and loss account show, and how is the profit divided?
+**R:** "Companies are required by law to give their shareholders certain financial information. Most companies include **three financial statements** in their annual reports. **The profit and loss account shows revenue and expenditure.** It gives figures for **total sales or turnover, which is the amount of business done by the company during the year**, and for **costs and overheads**. The first figure should be greater than the second. There should generally be **a profit, an excess of income over expenditure**. **Part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend and part is retained by the company** to finance further growth, to repay debts, to allow for future losses and so on" (transcript [00:11:12]–[00:11:57]; handout p. 7, almost word for word). ⚠️ The excerpt names only two of the three statements: the profit and loss account and the balance sheet ([00:13:11]; p. 7). In lesson 22 the balance sheet, the income statement and the cash flow statement are the three components of a financial statement.
+**Opzione:** Revenue and expenditure; part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend, and part is retained by the company.
+**Distrattori:**
+- Assets and liabilities; part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend, and part is retained by the company.
+- Supermarket drivers often do 120 deliveries on an 80 km round, producing 20 kg of CO2 in total, while a 21 km drive to the store and back for one household would generate 24 times more CO2.
+- Banks are deposit-taking institutions (DTIs), also known as monetary financial institutions (MFIs): their deposit liabilities form a major part of a country's money supply, relevant for the transmission of monetary policy.
+
+**D:** ⚠️ In the financial statements passage of lesson 25, what does the balance sheet list, and what is the basic accounting equation?
+**R:** "**The balance sheet shows the financial situation of the company on a particular date, generally the last day of its financial year. It lists the company's assets, its liabilities and shareholders' funds**" (transcript [00:13:11]–[00:13:23]; handout p. 7). Assets are the business's cash investments and property (buildings, machines, and so on), and debtors; liabilities are taxes, debts, interest and mortgage payments, and the money owed to suppliers, grouped together as creditors ([00:13:25]–[00:13:52]; p. 7). "**The basic accounting equation, in accordance with the principle of double-entry bookkeeping, is that assets equals liabilities plus owners' or shareholders' equity.** This can, of course, also be written as **assets minus liabilities equal equity**" ([00:15:15]–[00:15:36]; the transcript writes "equal entity"; p. 7: "Assets = Liabilities + Owners' (or Shareholders') Equity", "Assets - Liabilities = Equity"). In lesson 13 equity is a company's net value, assets minus liabilities.
+**Opzione:** The company's assets, its liabilities and shareholders' funds, on a particular date; Assets = Liabilities + Owners' (or Shareholders') Equity, i.e. Assets - Liabilities = Equity.
+**Distrattori:**
+- The company's assets, its liabilities and shareholders' funds, on a particular date; Liabilities = Assets + Owners' (or Shareholders') Equity, i.e. Liabilities - Assets = Equity.
+- As many as one in three online purchases are returned (a study in Germany); merchandise worth nearly US$326 million is returned each year in the USA, and two billion kilograms of it ends up in landfill.
+- DTIs are subjected to heavier regulation and supervision than their NDTI counterparts; deposit holdings are said to be discretionary, while the flow of funds in and out of other financial intermediaries is described as contractual.
+
+**D:** In the financial statements passage of lesson 25, what does shareholders' equity (net assets) include, and how does it compare with market capitalization?
+**R:** "**An alternative term for shareholders' equity is net assets.** This includes **share capital, money received from the issue of shares**, sometimes **share premium, money realized by selling shares at above their nominal value**, and **the company's reserves, including the year's retained profits**. A company's **market capitalization, the total value of its shares at any given moment**, equal to the number of shares times their market price, **is generally higher than shareholders' equity or net assets because items such as goodwill are not recorded under net assets**" (transcript [00:15:36]–[00:16:13]; the transcript has "the amount of share"; handout p. 7–8: "the number of shares times their market price"). ⚠️ Generally **higher**, because of goodwill; share premium only **sometimes**.
+**Opzione:** Share capital, sometimes share premium, and the company's reserves; market capitalization, the number of shares times their market price, is generally higher, because items such as goodwill are not recorded under net assets.
+**Distrattori:**
+- Share capital, sometimes share premium, and the company's reserves; market capitalization, the number of shares times their market price, is generally lower, because items such as goodwill are not recorded under net assets.
+- The explanations give the meaning intended in that passage: in other contexts the same words and expressions can have different meanings.
+- Supermarket drivers often do 120 deliveries on an 80 km round, producing 20 kg of CO2 in total, while a 21 km drive to the store and back for one household would generate 24 times more CO2.
+
+**D:** In the banking passage of lesson 25 ("Monetary financial institutions play a major role in a country's economy"), what does major mean?
+**R:** "So we have twice in that passage the use of the adjective **major**. That means **important, big, significant, leading**" (transcript [00:20:23]); ⚠️ the handout: "important, big, leading" (p. 11), without *significant*. In the passage: "Monetary financial institutions play a major role in a country's economy as their deposit liabilities form a major part of a country's money supply" ([00:19:30]–[00:19:33]; p. 10).
+**Opzione:** Important, big, significant, leading.
+**Distrattori:**
+- Minor, small, secondary.
+- Single, specific, peculiar.
+- Considered, regarded, understood.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("play a major role in a country's economy as their deposit liabilities form a major part of a country's money supply"), what does as mean?
+**R:** "And then you have the word **as** used here in that particular sense. **It can also have different meanings and different uses. But here it indicates the cause, the reason, the motivation for something.** So in this, as it is used in that passage, as means the same as **because, since**, as a sort of causal operator" (transcript [00:20:31]–[00:20:37]; handout p. 11: "because, since"). ⚠️ The **cause**, not the consequence: *as a consequence*, a few words later, means "as a result or therefore" ([00:21:03]–[00:21:14]; p. 11). The passage also uses *as* in other senses: "also known as", "Banks' deposits function as money" ([00:19:16]–[00:19:46]; p. 10).
+**Opzione:** Because, since: it indicates the cause, the reason.
+**Distrattori:**
+- As a result, therefore: it indicates the consequence.
+- Expected or estimated.
+- The transfer, the amount or the circulation.
+
+**D:** In the banking passage of lesson 25 ("are therefore very relevant to governments and central banks"), what does relevant mean?
+**R:** "**Relevant** means **important, central, crucial or critical**" (transcript [00:20:52]; handout p. 11: "important, central, crucial, critical"). In the passage: "their deposit liabilities form a major part of a country's money supply and are therefore very relevant to governments and central banks for the transmission of monetary policy" ([00:19:33]–[00:19:39]; p. 10).
+**Opzione:** Important, central, crucial or critical.
+**Distrattori:**
+- Unimportant, marginal, peripheral.
+- Regular, stable, ongoing, constant.
+- A financial gain resulting from the difference between the amount earned and the amount spent in buying, operating or producing something.
+
+**D:** In the banking passage of lesson 25 ("Banks' deposits function as money"), what does the verb function mean?
+**R:** "And **function as a verb** means **to work or to operate**" (transcript [00:20:57]; handout p. 11: "work, operate"). In the passage: "Banks' deposits function as money; as a consequence, an expansion of bank deposits results in an increase in the stock of money circulating in an economy" ([00:19:46]–[00:19:48]; p. 10). ⚠️ The **verb**: the next paragraph has the noun, "The monetary function of bank deposits is often seen as one of the main reasons why DTIs are subjected to heavier regulation and supervision" ([00:21:39]; p. 10).
+**Opzione:** To work or to operate.
+**Distrattori:**
+- To stop working, to fail.
+- To rise, to increase, to become bigger.
+- Sent or brought somewhere.
+
+**D:** In the banking passage of lesson 25 ("an expansion of bank deposits results in an increase in the stock of money"), what does expansion mean?
+**R:** "And finally here we have **expansion**. In this particular sort of banking and financial situation, expansion means **growth or increase**" (transcript [00:21:18]–[00:21:24]; handout p. 11: "growth, increase"). In the passage: "As a consequence, an expansion of bank deposits results in an increase in the stock of money circulating in an economy. All other things being equal, the money supply, that is the total amount of money in the economy, will increase" ([00:19:48]–[00:20:00]; p. 10). *Go up*, in the online shopping passage, is "to rise, to increase, to become bigger" ([00:09:15]; p. 5).
+**Opzione:** Growth or increase.
+**Distrattori:**
+- Reduction or decrease.
+- A number or an amount.
+- A rule, method, system or framework.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("The monetary function of bank deposits is often seen as one of the main reasons"), what does often mean, and how is it pronounced?
+**R:** "So first of all, a time adverb, **often**. Some people pronounce it often. **Both are correct.** So often, you hear the t, often, or often, the sort of two consonant sounds after the first vowel are kind of merged, joined together. **Both pronunciations are acceptable and correct.** That obviously means **frequently, regularly, on a regular basis**" (transcript [00:22:40]–[00:22:54]); ⚠️ the handout: "frequently, regularly" (p. 11), without *on a regular basis* and without the pronunciation. In the passage: "The monetary function of bank deposits is often seen as one of the main reasons why DTIs are subjected to heavier regulation and supervision" ([00:21:39]–[00:21:46]; p. 10). In lesson 23 the B of *debt* is silent.
+**Opzione:** Frequently, regularly, on a regular basis; it can be pronounced with or without the t sound, and both pronunciations are correct.
+**Distrattori:**
+- Frequently, regularly, on a regular basis; only the pronunciation with the t sound is correct.
+- Specific, defined.
+- It is spelled D-E-B-T, but the B is silent: three sounds, d-e-t, with no B to be heard, although it is present in the spelling.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("is often seen as one of the main reasons why DTIs are subjected to heavier regulation"), what does seen mean?
+**R:** "And then you have **seen**, which is clearly **the past participle form of the verb to see**. **In the context of this passage** that means **considered, regarded, understood**" (transcript [00:23:03]; handout p. 11: "considered, regarded, understood"). In the passage: "The monetary function of bank deposits is often seen as one of the main reasons why DTIs are subjected to heavier regulation and supervision" ([00:21:41]–[00:21:46]; p. 10). ⚠️ Not the literal act of seeing.
+**Opzione:** Considered, regarded, understood.
+**Distrattori:**
+- Looked at, watched, observed with the eyes.
+- Large, big, sizeable, important.
+- Regular, stable, ongoing, constant.
+
+**D:** In the banking passage of lesson 25 ("One further feature that distinguishes monetary financial institutions"), what is a feature?
+**R:** "And then you have **feature**, a noun in this case, feature. In this sense it means **a characteristic, a defining quality, a sort of peculiar quality of something**" (transcript [00:23:14]); ⚠️ the handout: "characteristic, quality" (p. 11). In the passage: "One further feature that distinguishes monetary financial institutions from other financial corporations lies in the nature of financial contracts" ([00:22:00]–[00:22:07]; p. 10).
+**Opzione:** A characteristic, a defining quality, a peculiar quality of something.
+**Distrattori:**
+- A long article in a newspaper or magazine.
+- A number or an amount.
+- Growth or increase.
+
+**D:** In the banking passage of lesson 25 ("One further feature that distinguishes monetary financial institutions from other financial corporations"), what does distinguish mean?
+**R:** "**Distinguish** means **to differentiate, to set apart**" (transcript [00:23:25]; handout p. 11: "differentiate, set apart"). In the passage: "One further feature that distinguishes monetary financial institutions from other financial corporations lies in the nature of financial contracts" ([00:22:00]; p. 10).
+**Opzione:** To differentiate, to set apart.
+**Distrattori:**
+- To bring together, to make alike.
+- To cover.
+- Sent or brought somewhere.
+
+**D:** In the banking passage of lesson 25 ("lies in the nature of financial contracts"), what does nature mean?
+**R:** "Then there is **nature**, which obviously refers to **the essence, the substance, or the character of something**" (transcript [00:23:31]; handout p. 11: "essence, substance, character"). In the passage: "One further feature that distinguishes monetary financial institutions from other financial corporations lies in the nature of financial contracts" ([00:22:00]–[00:22:07]; p. 10).
+**Opzione:** The essence, the substance or the character of something.
+**Distrattori:**
+- The natural world of plants, animals and landscapes.
+- Growth or increase.
+- Products, purchases.
+
+**D:** In the banking passage of lesson 25 ("savers can make discretionary decisions concerning how much money to hold"), what does concerning mean?
+**R:** "And then you have **concerning**, which means the same as **related to**. For example, I could say, concerning banks, we're reading a text. We're reading a text related to banks" (transcript [00:23:38]; handout p. 11: "related to"). In the passage: "deposit holdings are said to be discretionary, in the sense that savers can make discretionary decisions concerning how much money to hold and for how long" ([00:22:10]–[00:22:17]; p. 10).
+**Opzione:** Related to.
+**Distrattori:**
+- Worrying, causing anxiety.
+- Multiplied by.
+- To bear in mind, to remember, to make sure you don't forget about something.
+
+**D:** In the banking passage of lesson 25 ("a contract which specifies the amount and frequency of the flow of funds"), what does flow mean?
+**R:** "So, first up, we have a word that is used, I think, **a couple of times in this short passage**, which is **flow**. That means **the transfer, the amount or the circulation**. So we can sort of use **one of these synonyms depending on the specific circumstances**" (transcript [00:25:35]–[00:25:40]; handout p. 11: "transfer, amount, circulation"). In the passage: "holding assets from other financial institutions requires a contract which specifies the amount and frequency of the flow of funds"; "Therefore the flow of funds in and out of other financial intermediaries is described as contractual" ([00:24:47]–[00:25:04]; p. 10).
+**Opzione:** The transfer, the amount or the circulation.
+**Distrattori:**
+- A halt, a blockage, a standstill.
+- Money not spent on specific purchases but set aside and kept for future use, e.g. in case of need.
+- A characteristic, a defining quality, a peculiar quality of something.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("the monthly contributions to a pension fund or to an insurance provider are normally fixed and pre-determined"), what does fixed mean?
+**R:** "Then **fixed**, like fixed payment, means **a regular, stable, ongoing, constant** payment in that case" (transcript [00:25:54]); ⚠️ the handout: "regular, stable" (p. 11), without *ongoing, constant*. In the passage: "For example, the monthly contributions to a pension fund or to an insurance provider are normally fixed and pre-determined" ([00:24:50]–[00:24:55]; p. 10). ⚠️ The opposite of the deposit holdings, which are **discretionary**: "savers can make discretionary decisions concerning how much money to hold and for how long" ([00:22:10]–[00:22:17]; p. 10).
+**Opzione:** Regular, stable, ongoing, constant.
+**Distrattori:**
+- Discretionary, freely decided by the saver each time.
+- Substantially, significantly, to a large degree.
+- Overall, complete, global.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("are normally fixed and pre-determined"), what does pre-determined mean?
+**R:** "**Pre-determined**, note the spelling, you have the prefix pre-determined, means **established, decided**, sort of **decided in advance, decided before**" (transcript [00:26:04]); ⚠️ the handout: "established, decided" (p. 11); the transcript of the passage writes "predetermined" ([00:24:55]). ⚠️ *Predicted*, in the online shopping passage, is "expected or estimated" ([00:05:09]; p. 5).
+**Opzione:** Established, decided, decided in advance.
+**Distrattori:**
+- Decided afterwards, established later.
+- Important, big, significant, leading.
+- A shop or business that sells items to the public.
+
+**D:** In the banking passage of lesson 25 ("It is important to keep in mind that there is no unique, universally accepted classification"), what does keep in mind mean?
+**R:** "Then you have this phrase, which is **quite typical in everyday English**, **keep in mind**. Keep in mind is the same as **bear in mind**, which means **remember, to make sure that you don't forget about something**" (transcript [00:26:18]–[00:26:23]; handout p. 11: "bear in mind, remember"). In the passage: "It is important to keep in mind that there is no unique, universally accepted classification of financial intermediaries" ([00:25:08]; p. 10).
+**Opzione:** To bear in mind, to remember, to make sure you don't forget about something.
+**Distrattori:**
+- To forget, to put something out of your mind.
+- To reach a certain place, situation or condition.
+- In agreement with, according to.
+
+**D:** ⚠️ In the banking passage of lesson 25 ("there is no unique, universally accepted classification of financial intermediaries"), what does unique mean?
+**R:** "Then you have this interesting adjective, **unique**. The pronunciation of that, the third from the bottom is unique. That means **single, specific, peculiar**" (transcript [00:26:32]); ⚠️ the handout: "single, specific" (p. 11), without *peculiar*. In the passage: "It is important to keep in mind that there is no unique, universally accepted classification of financial intermediaries. All countries have regulations that define what banking business is" ([00:25:08]–[00:25:16]; p. 10). ⚠️ There is **no** single classification.
+**Opzione:** Single, specific, peculiar.
+**Distrattori:**
+- Common, shared, widespread.
+- Fast, quick.
+- Frequently, regularly, on a regular basis; it can be pronounced with or without the t sound, and both pronunciations are correct.
+
+**D:** In the banking passage of lesson 25 ("no unique, universally accepted classification of financial intermediaries"), what does accepted mean?
+**R:** "Then you have **accepted**, which is the same as **agreed or adopted**" (transcript [00:26:43]; handout p. 11: "agreed, adopted"). In the passage: "It is important to keep in mind that there is no unique, universally accepted classification of financial intermediaries" ([00:25:08]–[00:25:11]; p. 10).
+**Opzione:** Agreed or adopted.
+**Distrattori:**
+- Rejected or refused.
+- Substantially, significantly, to a large degree.
+- Gross Domestic Product.
+
+**D:** In the banking passage of lesson 25 ("All countries have regulations that define what banking business is"), what does countries mean?
+**R:** "And then obviously there are some mentions of **country** singular, plural **countries** spelled like that c-o-u-n-t-r-i-e-s that means the same as **states or nations** of course" (transcript [00:26:43]–[00:27:01], where the automatic transcription writes "country singular pluralist countries"); ⚠️ the handout: "states" (p. 11), without *nations*. In the passage: "All countries have regulations that define what banking business is" ([00:25:16]; p. 10); the first part speaks of "a country's economy" and "a country's money supply" ([00:19:30]–[00:19:33]; p. 10).
+**Opzione:** States or nations.
+**Distrattori:**
+- Rural areas, the countryside outside towns and cities.
+- The products, objects or goods that are sold or bought.
+- Yield.
+
+**D:** ⚠️ In the banking passage of lesson 25, what are DTIs and MFIs, and why are banks very relevant to governments and central banks?
+**R:** "**Banks are deposit-taking institutions and are also known as monetary financial institutions**" (transcript [00:19:16]; handout p. 10: "deposit-taking institutions (DTIs)", "monetary financial institutions (MFIs)"). "Monetary financial institutions play a major role in a country's economy as **their deposit liabilities form a major part of a country's money supply** and are therefore very relevant to governments and central banks **for the transmission of monetary policy**. Banks' deposits function as money. As a consequence, an expansion of bank deposits results in an increase in the stock of money circulating in an economy. All other things being equal, **the money supply, that is the total amount of money in the economy**, will increase" ([00:19:28]–[00:20:00]; p. 10). ⚠️ In lesson 22, among the abbreviations of banking, **DTI** stands for **debt-to-income ratio**: here DTIs are **deposit-taking institutions**.
+**Opzione:** Banks are deposit-taking institutions (DTIs), also known as monetary financial institutions (MFIs): their deposit liabilities form a major part of a country's money supply, relevant for the transmission of monetary policy.
+**Distrattori:**
+- Banks are debt-to-income institutions (DTIs), also known as monetary financial institutions (MFIs): their deposit liabilities form a major part of a country's money supply, relevant for the transmission of monetary policy.
+- Revenue and expenditure; part of the profit is paid to the government in taxation, part is usually distributed to shareholders as a dividend, and part is retained by the company.
+- Share capital, sometimes share premium, and the company's reserves; market capitalization, the number of shares times their market price, is generally higher, because items such as goodwill are not recorded under net assets.
+
+**D:** ⚠️ In the banking passage of lesson 25, how do DTIs differ from their non-deposit-taking (NDTI) counterparts?
+**R:** "**The monetary function of bank deposits is often seen as one of the main reasons why DTIs are subjected to heavier regulation and supervision than their non-deposit-taking institution (NDTI) counterparts**, such as insurance companies, pension funds, investment companies, finance houses and so on. One further feature that distinguishes monetary financial institutions from other financial corporations lies in the nature of financial contracts. **Deposit holdings are said to be discretionary**, in the sense that savers can make discretionary decisions concerning how much money to hold and for how long" (transcript [00:21:39]–[00:22:17], where the automatic transcription writes "non-deposit taking institution and DTI counterparts"; handout p. 10). "Depositors are free to decide the frequency and amount of their transactions. Meanwhile, holding assets from other financial institutions requires a contract which specifies the amount and frequency of the flow of funds ... **Therefore the flow of funds in and out of other financial intermediaries is described as contractual**" ([00:24:32]–[00:25:04]; p. 10). ⚠️ **Heavier** regulation for DTIs; deposits **discretionary**, the other intermediaries **contractual**. The list of NDTIs is open (*such as ... and so on*).
+**Opzione:** DTIs are subjected to heavier regulation and supervision than their NDTI counterparts; deposit holdings are said to be discretionary, while the flow of funds in and out of other financial intermediaries is described as contractual.
+**Distrattori:**
+- DTIs are subjected to heavier regulation and supervision than their NDTI counterparts; deposit holdings are said to be contractual, while the flow of funds in and out of other financial intermediaries is described as discretionary.
+- The company's assets, its liabilities and shareholders' funds, on a particular date; Assets = Liabilities + Owners' (or Shareholders') Equity, i.e. Assets - Liabilities = Equity.
+- As many as one in three online purchases are returned (a study in Germany); merchandise worth nearly US$326 million is returned each year in the USA, and two billion kilograms of it ends up in landfill.
+
+**D:** ⚠️ According to the self-assessment test of lesson 25 (question 1), what does the phrase 'high street' refer to in business English, and particularly in British English?
+**R:** **"The general public consisting of consumers and retail businesses and shops selling products on the market"**: "**The high street** is a very specific phrase **used particularly in British English**, which refers to **the market constituted by the general public and the shops and businesses which serve it**" (transcript [00:04:10]; handout p. 5: "in British English, the market constituted by the general public, and the shops and businesses serving it"). In the passage: "We used to buy our goods in traditional shops, on the high street or in department stores" ([00:03:13]; p. 4). The key rearranges the same elements: the general public, the shops and businesses, the market. ⚠️ A, B and C read *high* literally, as tall (A) or as large amounts of money (B, C): the glosses give the meaning in that passage, "because in other contexts the meaning and the explanation could change" ([00:13:58]; p. 5).
+**Opzione:** the general public consisting of consumers and retail businesses and shops selling products on the market
+**Distrattori:**
+- banks that have only tall customers
+- companies that pay huge dividends to shareholders
+- businesses that pay high salaries to employees
+
+**D:** ⚠️ According to the self-assessment test of lesson 25 (question 2), what does the phrase 'department store' indicate in business English?
+**R:** **"A big shop that sells many types of products"**: "**A department store is a large shop selling many varieties of goods, for example, like a supermarket**" (transcript [00:04:25]; handout p. 5: "a large shop selling many varieties of goods, e.g. a supermarket"). In the passage: "We used to buy our goods in traditional shops, on the high street or in department stores" ([00:03:13]; p. 4). ⚠️ A reads *department* as a unit of government and leaves out *store*; C recalls the *tall* of question 1; D has no support in the lesson. The supermarket is an example, not the definition. A *store*, without *department*, is "a shop or business that sells items to the public" ([00:07:19]; p. 5).
+**Opzione:** a big shop that sells many types of products
+**Distrattori:**
+- a unit in the governments of the United Kingdom and Ireland dealing with the economy and finance
+- a very tall building with expensive apartments
+- a university with a long and prestigious history
+
+**D:** ⚠️ According to the self-assessment test of lesson 25 (question 3), what is a 'shareholder' in financial English?
+**R:** **"Somebody who owns part of the shares of a company"**: "**Shareholder is an owner of shares in a company**" (transcript [00:12:21]; handout p. 8: "an owner of shares in a company"). In the passage: "Companies are required by law to give their shareholders certain financial information" ([00:11:14]; p. 7), and part of the profit "is usually distributed to shareholders as a dividend" ([00:11:55]; p. 7). ⚠️ A recalls the *debtors* of the same passage, "amounts of money owed by customers for goods or services purchased on credit" ([00:13:25]; p. 7); B and D have no support in the lesson. In lesson 21 a shareholder is a person who owns shares in a company.
+**Opzione:** somebody who owns part of the shares of a company
+**Distrattori:**
+- a group of customers with huge debts
+- a financial analyst who predicts the market dynamics of a specific area or region
+- the main regulating authority of the financial markets
+
+**D:** ⚠️ According to the self-assessment test of lesson 25 (question 4), what kind of agreement is a mortgage typically?
+**R:** **"That involves a bank or other financial institution to borrow money to buy a house or property"**: "**A mortgage is a legally binding agreement to borrow money from a bank or other financial organization, especially to buy a house or another property**" (transcript [00:14:29]; handout p. 8: "a legally-binding agreement", "a house or other property"). In the passage, mortgage payments are among a company's liabilities, "all the money that the company will have to pay to someone else" ([00:13:39]–[00:13:46]; p. 7). ⚠️ The *typically* of the question matches the *especially* of the gloss. C recalls *dividend*, which a company pays to its shareholders ([00:12:46]; p. 8); B and D have no support in the lesson. In lesson 24 a mortgage is a loan to buy property.
+**Opzione:** that involves a bank or other financial institution to borrow money to buy a house or property
+**Distrattori:**
+- that prevents failing businesses from paying taxes
+- whereby a group of individuals negotiate the amount of their annual dividends
+- that allows very profitable businesses to pay low salaries to employees
+
+**D:** ⚠️ According to the self-assessment test of lesson 25 (question 5), what can, in most cases, replace the word 'therefore' while keeping the same meaning?
+**R:** **"As a consequence"**: "And then you have this nice phrase which you can use to sort of **connect, to link parts of a speech**, for example, as a consequence, as a consequence. That means the same as **a result or therefore**" (transcript [00:21:03]–[00:21:14]; handout p. 11: "as a result, therefore"). In the passage: "Banks' deposits function as money; as a consequence, an expansion of bank deposits results in an increase in the stock of money circulating in an economy" ([00:19:46]–[00:19:48]; p. 10). ⚠️ *In contrast* introduces an opposite case, as in the online shopping passage: "In contrast, a 21-kilometre drive to the store and back for one household would generate 24 times more CO2" ([00:06:09]; p. 4); *alternatively* and *otherwise* are not glossed in the lesson. ⚠️ *As* alone, in the same passage, indicates the cause: "because, since" ([00:20:37]; p. 11).
+**Opzione:** as a consequence
+**Distrattori:**
+- in contrast
+- alternatively
+- otherwise
