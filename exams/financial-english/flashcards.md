@@ -8752,3 +8752,341 @@
 - a program or organization that pays taxes on behalf of a newly-created start-up company
 - an organization that provides the money to cover wrong investments and financial losses of a failed start-up project
 - an official within the Ministry of Finance who approves private investment plans to support start-up companies
+
+## Lezione 28 — Business plans in English
+
+**D:** ⚠️ How does lesson 28 define a business plan?
+**R:** "**A business plan is a detailed formal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance**" (transcript [00:00:20]; handout p. 3: a formal and detailed written document that describes the fundamental objectives of a company, the strategies to reach them and the forecasts of its financial performance). ⚠️ Three parts, in this order: core objectives, strategies, forecasts. Question 1 of the test rewords it: "an in-depth written document that explains a company's main aims, the strategies for achieving them and presents predictions of its financial performance". In lesson 23 a business plan is "a document outlining the goals of a company and how they are going to be pursued or achieved".
+**Opzione:** A detailed formal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance.
+**Distrattori:**
+- A detailed informal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance.
+- Define the objective, gather relevant information, analyze and organize, develop relevant strategies.
+- The current assets minus current liabilities, representing the operating liquidity.
+
+**D:** ⚠️ Why can a business plan be thought of as a roadmap for success, and what is it often used for, according to lesson 28?
+**R:** "The business plan can be thought of as **a sort of roadmap for success**, insofar as it outlines **the purpose of the business, the targeted markets and potential customers, the operational structure and marketing plans**. In this sense, **the business plan is often used to receive funding from investors or banks**" (transcript [00:00:38]–[00:00:51]). The handout: «l'itinerario verso il successo», the itinerary towards success; it is often used to present the company to investors or banks to receive funding (p. 3). ⚠️ Funding from **investors or banks**; the last of the nine sections is the funding request.
+**Opzione:** A sort of roadmap for success: it outlines the purpose of the business, the targeted markets and potential customers, the operational structure and marketing plans, and it is often used to receive funding from investors or banks.
+**Distrattori:**
+- A sort of roadmap for success: it outlines the purpose of the business, the targeted markets and potential customers, the operational structure and marketing plans, and it is often used to receive funding from customers or suppliers.
+- Measurable values that show how effectively a company is achieving key business objectives.
+- External negative factors outside the organization's direct control that could cause problems, including new competitors, slowing economy or evolving consumer behavior.
+
+**D:** What do business plans describe, and what does their level of detail depend on, according to lesson 28?
+**R:** "**Business plans describe the structure of companies, how they operate, as well as their financial predictions and their actual performance. The level of detail that is included in a business plan varies in relation to some factors, including how well defined and clear the business idea is and how much relevant market information is available**" (transcript [00:00:59]–[00:01:09]; handout p. 3, the same, with the factors introduced by «quali ad esempio», such as). ⚠️ Both the financial predictions **and** the actual performance. ⚠️ "Including", "such as": an open list of factors.
+**Opzione:** The structure of companies, how they operate, their financial predictions and their actual performance; their level of detail varies in relation to some factors, including how well defined and clear the business idea is and how much relevant market information is available.
+**Distrattori:**
+- The structure of companies, how they operate, their financial predictions but not their actual performance; their level of detail varies in relation to some factors, including how well defined and clear the business idea is and how much relevant market information is available.
+- A promise of value to be delivered, communicated and recognized to customers, clients and investors, shareholders.
+- Use the results to create clear, actionable plans, such as using strengths to maximize opportunities or fixing weaknesses to neutralize potential threats.
+
+**D:** ⚠️ Which main sections does a typical business plan contain, according to lesson 28, and in which order?
+**R:** "This is just an indicative list, of course the details may vary, but typically in every standard business plan you find some sections with the following or similar headings ... **Executive summary, company description or overview, market analysis, products or services, marketing and sales strategy, management and organization, operating plan, financial projections and finally funding request**" (transcript [00:01:29]–[00:02:14]). Handout p. 3, the same nine sections in the same order («Presentazione dell'azienda», presentation of the company; «Analisi del mercato di riferimento», analysis of the target market; «Piano operativo»), introduced «Di norma», as a rule, for example when the plan is presented to banks or potential investors to obtain funding, "see, in particular, the last section of the list". ⚠️ The executive summary comes **first**, although it is written last; the **funding request** closes the list.
+**Opzione:** Executive summary, company description or overview, market analysis, products or services, marketing and sales strategy, management and organization, operating plan, financial projections, funding request.
+**Distrattori:**
+- Company description or overview, market analysis, products or services, marketing and sales strategy, management and organization, operating plan, financial projections, funding request, executive summary.
+- Burn rate, cash flow projection, competitive analysis, key performance indicators (KPIs), SWOT analysis, value proposition, feasibility plan, lean start-up plan, operational plan, strategic plan, traditional plan, working capital.
+- Do not write the business plan just for yourself; don't claim that there is no competition; do not be vague; avoid repetitions; don't make it too long; don't forget to update.
+
+**D:** ⚠️ Which terms of business plans does lesson 28 list, and in which order?
+**R:** "Let's now talk about the terminology and phraseology of business plans. There are a number of terms and concepts with a simple explanation in English" (transcript [00:02:20]–[00:02:23]): **burn rate** ([00:02:30]), **cash flow projection** ([00:02:42]), **competitive analysis** ([00:02:52]), **key performance indicators or KPIs** ([00:03:03]), **SWOT analysis** ([00:03:15]), **value proposition** ([00:03:43]), **feasibility plan** ([00:03:58]), **lean start-up plan** ([00:04:04]), **operational plan** ([00:04:13]), **strategic plan** ([00:04:19]), **traditional plan** ([00:04:27]), **working capital** ([00:04:38]). Handout p. 4, the same twelve terms in the same order, with explanations in Italian. ⚠️ The **unique selling proposition (USP)** belongs to the points to bear in mind (highlight your competitive advantage), not to the twelve terms.
+**Opzione:** Burn rate, cash flow projection, competitive analysis, key performance indicators (KPIs), SWOT analysis, value proposition, feasibility plan, lean start-up plan, operational plan, strategic plan, traditional plan, working capital.
+**Distrattori:**
+- Burn rate, cash flow projection, competitive analysis, key performance indicators (KPIs), SWOT analysis, value proposition, feasibility plan, lean start-up plan, operational plan, strategic plan, traditional plan, unique selling proposition (USP).
+- Executive summary, company description or overview, market analysis, products or services, marketing and sales strategy, management and organization, operating plan, financial projections, funding request.
+- Do your research; be realistic and specific; start with an executive summary; highlight your competitive advantage; keep it professional and concise.
+
+**D:** ⚠️ How does lesson 28 define the burn rate?
+**R:** "**The burn rate is the rate at which a new company spends its venture capital to finance overhead before it starts to generate positive cash flow**" (transcript [00:02:30]; handout p. 4: the speed with which a new company exhausts the venture capital made available to it to finance its fixed costs, before it starts to generate positive cash flow). ⚠️ **Before** positive cash flow. The term comes back from lesson 27, where the burn rate is "the speed at which a new company consumes its venture capital to finance overhead before generating positive cash flow": both definitions are true.
+**Opzione:** The rate at which a new company spends its venture capital to finance overhead before it starts to generate positive cash flow.
+**Distrattori:**
+- The rate at which a new company spends its venture capital to finance overhead after it starts to generate positive cash flow.
+- Specific, measurable, achievable, relevant, time-bound.
+- As a framework for matching a company's goals, programs and capacities to the broader environment in which it operates.
+
+**D:** How does lesson 28 define a cash flow projection?
+**R:** "**The cash flow projection is an estimate of the timing and amount of cash inflows and outflows**" (transcript [00:02:42]; handout p. 4, the same). ⚠️ An **estimate**, of the timing and amount of both inflows **and** outflows. Financial projections are also one of the nine sections of a business plan.
+**Opzione:** An estimate of the timing and amount of cash inflows and outflows.
+**Distrattori:**
+- A record of the actual timing and amount of past cash inflows and outflows.
+- The same sentence is repeated at line four and line seven: a mistake, probably due to lack of attention, so one of the two occurrences should be deleted.
+- Strengths: internal, positive; weaknesses: internal, negative; opportunities: external, positive; threats: external, negative.
+
+**D:** ⚠️ How does lesson 28 define working capital?
+**R:** "**The working capital refers to the current assets minus current liabilities representing the operating liquidity**" (transcript [00:04:38]; handout p. 4, the same: «Gli asset attuali meno le passività correnti, che rappresentano la liquidità operativa»). ⚠️ Current assets **minus** current liabilities, not the other way round. Assets and liabilities are among the terms of accounting of lesson 21.
+**Opzione:** The current assets minus current liabilities, representing the operating liquidity.
+**Distrattori:**
+- The current liabilities minus current assets, representing the operating liquidity.
+- A strategic planning and decision-making tool to evaluate a project or business.
+- Specific, measurable, achievable, relevant, time-bound.
+
+**D:** ⚠️ How does lesson 28 define a competitive analysis and a SWOT analysis, among the terms of business plans?
+**R:** "**The competitive analysis is a comparison of your organization or company against the main competitors that are already active on the market.** ... **A SWOT analysis is a careful integrated assessment of strengths, weaknesses, opportunities and threats related to a company**" (transcript [00:02:52]–[00:03:15]). The handout: a comparison of your organisation with the competition, without "the main competitors that are already active on the market"; «un'accurata valutazione integrata», a careful integrated assessment of the strengths, weaknesses, opportunities and threats of a company (p. 4). ⚠️ The competitive analysis compares the company with its **competitors**; the SWOT analysis assesses the company's **own** strengths, weaknesses, opportunities and threats. Question 3 of the test rewords the second definition.
+**Opzione:** Competitive analysis: a comparison of your organization or company against the main competitors already active on the market; SWOT analysis: a careful integrated assessment of strengths, weaknesses, opportunities and threats related to a company.
+**Distrattori:**
+- Competitive analysis: a careful integrated assessment of strengths, weaknesses, opportunities and threats related to a company; SWOT analysis: a comparison of your organization or company against the main competitors already active on the market.
+- Operational plan: focuses on the internal day-to-day operations.
+- Feasibility plan: determines if a business idea is viable.
+
+**D:** ⚠️ How does lesson 28 define key performance indicators (KPIs)?
+**R:** "**Key performance indicators or KPIs are measurable values that show how effectively a company is achieving key business objectives**" (transcript [00:03:03]; handout p. 4: a series of measurable values that show how effectively a company is pursuing its main business objectives). ⚠️ The term comes back from lesson 26, where KPIs are "metrics and evaluation criteria that are used to measure the success of the company": both definitions are true. Question 2 of the test asks for the expansion of KPI.
+**Opzione:** Measurable values that show how effectively a company is achieving key business objectives.
+**Distrattori:**
+- Measurable values that show how effectively a company's main competitors are achieving their key business objectives.
+- The rate at which a new company spends its venture capital to finance overhead before it starts to generate positive cash flow.
+- Strengths: what resources can we deploy? What are our advantages? What's working well? Opportunities: who might most value our strengths? What trends work in our favour? What prizes are within reach?
+
+**D:** ⚠️ How does lesson 28 define the value proposition?
+**R:** "And finally, you have **the value proposition, which is a promise of value to be delivered, communicated and recognized to customers, clients and investors, shareholders**" (transcript [00:03:43]). ⚠️ The handout: a promise of the value that the company intends **to produce**, communicate and make recognizable, without the recipients (p. 4). ⚠️ The term comes back: in lesson 26 the value proposition is "the value that the company promises to bring, to deliver to its customers and stakeholders", in lesson 27 "the main reason why a product or service of a company is attractive to customers or successful on the market". All three definitions are true, each in its own lesson.
+**Opzione:** A promise of value to be delivered, communicated and recognized to customers, clients and investors, shareholders.
+**Distrattori:**
+- A promise of value to be delivered, communicated and recognized to the company's main competitors.
+- An estimate of the timing and amount of cash inflows and outflows.
+- As a framework for matching a company's goals, programs and capacities to the broader environment in which it operates.
+
+**D:** ⚠️ How does lesson 28 define a feasibility plan and a lean start-up plan?
+**R:** "**A feasibility plan determines if a business idea is viable. A lean startup plan is a high-level, short, typically one-page summary focusing on key elements**" (transcript [00:03:58]–[00:04:04]). ⚠️ The handout: the feasibility plan helps to determine if a business idea is valid **and has real potential**; the lean start-up plan is an overall summary of **about one page** that focuses on key elements (p. 4). ⚠️ The executive summary, too, is a short, typically one-page summary, but it is the first section of a business plan, not a type of plan.
+**Opzione:** Feasibility plan: determines if a business idea is viable; lean start-up plan: a high-level, short, typically one-page summary focusing on key elements.
+**Distrattori:**
+- Feasibility plan: a high-level, short, typically one-page summary focusing on key elements; lean start-up plan: determines if a business idea is viable.
+- Competitive analysis: a comparison of your organization or company against the main competitors already active on the market.
+- Threats: what headwinds do we face? Who might challenge us? What could go wrong?
+
+**D:** ⚠️ How does lesson 28 define an operational plan and a strategic plan?
+**R:** "**The operational plan focuses on the internal day-to-day operations. The strategic plan, in contrast, concerns the longer-term goals and general strategy**" (transcript [00:04:13]–[00:04:19]; handout p. 4: it concentrates on internal daily operations; it concerns the long-term goals and the overall strategy). ⚠️ The **internal, day-to-day** operations against the **longer-term** goals: "in contrast".
+**Opzione:** Operational plan: focuses on the internal day-to-day operations; strategic plan: concerns the longer-term goals and general strategy.
+**Distrattori:**
+- Operational plan: concerns the longer-term goals and general strategy; strategic plan: focuses on the internal day-to-day operations.
+- Competitive analysis: a comparison of your organization or company against the main competitors already active on the market.
+- Strengths: what resources can we deploy? What are our advantages? What's working well?
+
+**D:** ⚠️ How does lesson 28 define a traditional plan?
+**R:** "**A traditional plan is a comprehensive detailed document that is used for seeking for receiving funding from external sources**" (transcript [00:04:27]; the option says "seeking funding", as the handout does). The handout: a broad and detailed document that is provided to seek funding, without "external sources" (p. 4). ⚠️ **Comprehensive and detailed**, unlike the lean start-up plan, a short, typically one-page summary.
+**Opzione:** A comprehensive detailed document that is used for seeking funding from external sources.
+**Distrattori:**
+- A high-level, short, typically one-page summary that is used for seeking funding from external sources.
+- Measurable values that show how effectively a company is achieving key business objectives.
+- Capabilities, resources and competitive advantages, such as a strong brand, unique technology and highly skilled staff.
+
+**D:** ⚠️ Which important points to bear in mind when writing a business plan does lesson 28 list, and in which order?
+**R:** "Let me give you some important points to bear in mind when writing or developing a business plan. First of all, **do your research** ... **Be realistic and specific** ... Typically, business plans **start with an executive summary** ... make sure that you **highlight your competitive advantage** ... It's also very important, as a sort of general message, **to keep the business plan professional and concise**" (transcript [00:04:50]–[00:06:23]). Handout p. 4–5, the same five points in the same order: «Fai con attenzione la tua ricerca» (do your research carefully), «Sii realistico e specifico», «Inizia con il riassunto esecutivo», «Metti in evidenza il tuo vantaggio competitivo», «Mantieni il tutto professionale e conciso». ⚠️ The six pitfalls follow, "in contrast"; one of them is *don't make it too long*.
+**Opzione:** Do your research; be realistic and specific; start with an executive summary; highlight your competitive advantage; keep it professional and concise.
+**Distrattori:**
+- Do your research; be realistic and specific; start with an executive summary; highlight your competitive advantage; make it as long and detailed as possible.
+- Executive summary, company description or overview, market analysis, products or services, marketing and sales strategy, management and organization, operating plan, financial projections, funding request.
+- Weaknesses: what abilities are we lacking? Where are we starting to struggle? How can we overcome these? Threats: what headwinds do we face? Who might challenge us? What could go wrong?
+
+**D:** What does "do your research" mean, among the points to bear in mind when writing a business plan, according to lesson 28?
+**R:** "First of all, **do your research**. This is very important. Namely, you have to **use evidence-based and up-to-date data and include first-hand market research such as interviews with potential customers and direct business reports**" (transcript [00:04:56]–[00:05:01]). The handout: «Fai con attenzione la tua ricerca», do your research carefully: use up-to-date data based on concrete evidence, including first-hand market research, such as interviews with potential customers and **specific** business reports (p. 4). ⚠️ **First-hand** market research; "such as": examples.
+**Opzione:** Use evidence-based and up-to-date data and include first-hand market research, such as interviews with potential customers and direct business reports.
+**Distrattori:**
+- Use evidence-based and up-to-date data and include second-hand market research, such as interviews with potential customers and direct business reports.
+- Operational plan: focuses on the internal day-to-day operations; strategic plan: concerns the longer-term goals and general strategy.
+- A promise of value to be delivered, communicated and recognized to customers, clients and investors, shareholders.
+
+**D:** ⚠️ What does the acronym SMART stand for, in the advice to be realistic and specific in lesson 28?
+**R:** "**Be realistic and specific.** To do this, you can use the acronym SMART. **SMART stands for Specific, Measurable, Achievable, Relevant, Time-bound goals**" (transcript [00:05:12]–[00:05:19]), which help, for example, to avoid overestimating revenue ([00:05:27]; the transcript has "These are voids that you might overestimate revenue"). The handout: set SMART goals, «specifici, misurabili, raggiungibili, rilevanti e temporizzati», from the English specific, measurable, achievable, relevant, time-bound, «evitando di sovrastimare le entrate», avoiding overestimating revenue (p. 4). ⚠️ **Achievable**. KPI and SWOT are the other acronyms of the lesson.
+**Opzione:** Specific, measurable, achievable, relevant, time-bound.
+**Distrattori:**
+- Specific, measurable, affordable, relevant, time-bound.
+- Key performance indicator.
+- Strengths, weaknesses, opportunities and threats.
+
+**D:** ⚠️ What should the executive summary of a business plan be like, and when should it be written, according to lesson 28?
+**R:** "Typically, business plans start with an executive summary. This should be **an engaging, compelling, short, typically one-page summary that functions as an elevator pitch that attracts the attention of your audience, which is presented at the start of the business plan as a sort of general overview, but should be written last when all the other contents are finalized**" (transcript [00:05:33]–[00:05:55]). The handout: a summary of **about one page** that arouses interest, to make your proposal compelling; it is presented at the beginning of the business plan, but written last, to have a clear picture of the main contents of the whole document (p. 4). ⚠️ Presented **first**, written **last**. The **elevator pitch** is only the lecturer's. ⚠️ The lean start-up plan, too, is "a high-level, short, typically one-page summary", but it is a type of plan.
+**Opzione:** An engaging, compelling, short, typically one-page summary that functions as an elevator pitch: it is presented at the start of the business plan, but should be written last, when all the other contents are finalized.
+**Distrattori:**
+- An engaging, compelling, short, typically one-page summary that functions as an elevator pitch: it is presented at the end of the business plan, but should be written first, before all the other contents are finalized.
+- Areas in need of improvement, for example due to lack of resources, high debt or inefficient internal communication or operational processes.
+- Use evidence-based and up-to-date data and include first-hand market research, such as interviews with potential customers and direct business reports.
+
+**D:** ⚠️ How should you highlight your competitive advantage and keep a business plan professional, according to lesson 28?
+**R:** "make sure that you **highlight your competitive advantage**. You should **clearly explain your unique selling proposition, USP, and how you differ from your competitors**, typically because you're better, you do something better, you provide better value for money. It's also very important, as a sort of general message, **to keep the business plan professional and concise. Use a professional format with clear and appropriate language**" (transcript [00:06:01]–[00:06:27]). The handout: explain clearly your unique selling proposition and how you stand out from the competitors; use a professional format with clear and appropriate language, and **in particular, for English, the sector's specific terminology and phraseology** (p. 5). ⚠️ How you **differ from** your competitors; "better value for money" is only the lecturer's. The USP was among the main concepts of company profiles in lesson 26, as unique selling point or proposition, or competitive edge.
+**Opzione:** Clearly explain your unique selling proposition (USP) and how you differ from your competitors; keep the business plan professional and concise, using a professional format with clear and appropriate language.
+**Distrattori:**
+- Clearly explain your unique selling proposition (USP) and how you resemble your competitors; keep the business plan professional and concise, using a professional format with clear and appropriate language.
+- A strategic planning and decision-making tool to evaluate a project or business by identifying its internal strengths and weaknesses alongside external opportunities and threats.
+- A comprehensive detailed document that is used for seeking funding from external sources.
+
+**D:** ⚠️ Which typical mistakes or pitfalls in business plans does lesson 28 list, and in which order?
+**R:** "In contrast, there are also some typical mistakes or pitfalls that should be avoided when writing or preparing a business plan. First of all, **do not write the business plan just for yourself** ... **Don't claim that there is no competition** ... Also, **do not be vague** ... Also **avoid repetitions** ... **Don't make it too long** ... And **don't forget to update** your business plan" (transcript [00:06:35]–[00:07:54]). Handout p. 5, the same six pitfalls in the same order: «Non scrivere il piano aziendale per te stesso», «Evita di sostenere che non hai alcun concorrente», «Non essere vago», «Evita le ripetizioni», «Non ti dilungare», «Non dimenticare gli aggiornamenti». ⚠️ The list closes with **updating**: a business plan is a living document.
+**Opzione:** Do not write the business plan just for yourself; don't claim that there is no competition; do not be vague; avoid repetitions; don't make it too long; don't forget to update.
+**Distrattori:**
+- Do not write the business plan just for yourself; don't claim that there is no competition; do not be vague; avoid repetitions; don't make it too long; don't update it once it is finished.
+- Burn rate, cash flow projection, competitive analysis, key performance indicators (KPIs), SWOT analysis, value proposition, feasibility plan, lean start-up plan, operational plan, strategic plan, traditional plan, working capital.
+- Define the objective, gather relevant information, analyze and organize, develop relevant strategies.
+
+**D:** ⚠️ According to lesson 28, what should you do instead of writing the business plan just for yourself, and instead of claiming that there is no competition?
+**R:** "First of all, do not write the business plan just for yourself. You should **keep the intended readers, your audience that you're aiming at, firmly in mind and write it for them**. Don't claim that there is no competition. That is usually not a good idea. Instead, you should **acknowledge competitors honestly and explain why your business or your proposition is better than the others**" (transcript [00:06:44]–[00:07:03]). The handout: make the document clear and effective for its recipients, not for you or for those who already know the company and perhaps work in it; state honestly who the competitors are and explain why your company is the best option (p. 5). ⚠️ **Acknowledge** competitors honestly.
+**Opzione:** Keep the intended readers firmly in mind and write it for them; acknowledge competitors honestly and explain why your business or proposition is better than the others.
+**Distrattori:**
+- Keep the intended readers firmly in mind and write it for them; avoid naming competitors and explain why your business or proposition is better than the others.
+- Use the results to create clear, actionable plans, such as using strengths to maximize opportunities or fixing weaknesses to neutralize potential threats.
+- The rate at which a new company spends its venture capital to finance overhead before it starts to generate positive cash flow.
+
+**D:** ⚠️ How can you avoid being vague and avoid repetitions in a business plan, according to lesson 28?
+**R:** "Also, do not be vague. That doesn't work in business plans. So you should **avoid generalizations and ambiguous statements**. Instead, it's a good idea to **use solid data and reliable evidence to back up, to demonstrate all your claims**. Also avoid repetitions. You should **edit initial drafts to remove duplicate ideas, redundancies and any sort of standard filler content that is not particularly meaningful**" (transcript [00:07:13]–[00:07:40]). The handout: the same, and eliminate repeated ideas, redundancies and **any irrelevant content** (p. 5). ⚠️ The lecturer's first example contains a repeated sentence, in the target market of Donny's Food Truck ([00:14:10]).
+**Opzione:** Avoid generalizations and ambiguous statements, using solid data and reliable evidence to back up all your claims; edit initial drafts to remove duplicate ideas, redundancies and any standard filler content.
+**Distrattori:**
+- Avoid generalizations and ambiguous statements, using solid data and reliable evidence to back up all your claims; edit initial drafts to remove duplicate ideas and redundancies, but keep any standard filler content.
+- Gather relevant information by brainstorming factors in all four categories of strengths, weaknesses, opportunities and threats; analyze and organize by filling in the 2x2 matrix to visualize the situation in its complexity.
+- A detailed formal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance.
+
+**D:** ⚠️ How long should a business plan be, and how often should it be updated, according to lesson 28?
+**R:** "Don't make it too long. So you should **focus on the main content without bombarding readers with excessive technical details**. And don't forget to update your business plan. Typically, **business plans are living, evolving documents that need to be updated and refreshed on a regular basis, which can usually be a few months depending on how dynamic** ... your company is" (transcript [00:07:45]–[00:08:08]). The handout: concentrate on the main contents without overwhelming the reader with excessive technical details; a business plan is a living document, to be updated and refreshed **at regular intervals** (p. 5), without "a few months". ⚠️ **Living, evolving** documents.
+**Opzione:** Focus on the main content without bombarding readers with excessive technical details; as a living, evolving document, update and refresh it on a regular basis, which can usually be a few months, depending on how dynamic the company is.
+**Distrattori:**
+- Focus on the main content without bombarding readers with excessive technical details; as a living, evolving document, update and refresh it on a regular basis, which can usually be a few years, depending on how dynamic the company is.
+- Strengths: internal, positive; weaknesses: internal, negative; opportunities: external, positive; threats: external, negative.
+- Feasibility plan: determines if a business idea is viable; lean start-up plan: a high-level, short, typically one-page summary focusing on key elements.
+
+**D:** ⚠️ Which mistake does the lecturer point out in the target market section of the first example business plan, and how should it be corrected?
+**R:** "If you were paying attention as I was reading through it, you will have realized that **there is a repetition**. So **the same sentence is repeated at line four and line seven**. We anticipate that 19 to 35 year old patrons will make up 85% of our revenue. **Of course, that's a mistake.** And as we said earlier, the business plans should be written very professionally, **avoiding any repetitions or redundancies** ... So **either the first occurrence ... in line four or the second one in line seven should be deleted** ... mistake **probably due to lack of attention** there" (transcript [00:14:10]–[00:14:52]; handout p. 7, the image of the target market of Donny's Food Truck). ⚠️ It illustrates the pitfall *avoid repetitions*.
+**Opzione:** The same sentence is repeated at line four and line seven: a mistake, probably due to lack of attention, so one of the two occurrences should be deleted.
+**Distrattori:**
+- The same sentence is repeated at line four and line seven: a deliberate choice to stress a key figure, so both occurrences should be kept.
+- External elements that the business could potentially exploit to its own advantage, for example emerging market trends, changing regulations or customer demands without currently matching offers.
+- Operational plan: focuses on the internal day-to-day operations; strategic plan: concerns the longer-term goals and general strategy.
+
+**D:** ⚠️ How does lesson 28 define the SWOT analysis in its last section, and which of its factors are internal and which external?
+**R:** "We can introduce the SWOT analysis by saying that **it is a strategic planning and decision-making tool to evaluate a project or business by identifying its internal strengths and weaknesses alongside external opportunities and threats**. That's where the acronym SWOT comes from" (transcript [00:19:49]–[00:20:01]). The handout: a tool of strategic planning and decision that allows the evaluation of a project or an activity by identifying its specific strengths, weaknesses, opportunities and threats; *internal* and *external* appear only in the four components (p. 10). ⚠️ Strengths and weaknesses are **internal**, opportunities and threats **external**. Question 4 of the test takes the first half of the definition, word for word.
+**Opzione:** A strategic planning and decision-making tool to evaluate a project or business by identifying its internal strengths and weaknesses alongside external opportunities and threats.
+**Distrattori:**
+- A strategic planning and decision-making tool to evaluate a project or business by identifying its external strengths and weaknesses alongside internal opportunities and threats.
+- A detailed formal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance.
+- A comprehensive detailed document that is used for seeking funding from external sources.
+
+**D:** ⚠️ How is the SWOT analysis structured in practice, and is it used only for business plans, according to lesson 28?
+**R:** "**In practice, the analysis is structured as a two-by-two matrix, helping organizations and individuals to map out competitive advantages, areas for improvement and market risks to inform decision-making, especially, but not necessarily exclusively, when developing a business plan**" (transcript [00:20:08]–[00:20:23]). The handout: «una matrice 2x2», to guide the strategic decision-making processes, «specialmente – ma non in modo esclusivo» (p. 10). ⚠️ **Not necessarily exclusively**: not only for business plans. Question 5 of the test: "a matrix-based structure mapping out internal and external factors that interact with each other".
+**Opzione:** It is structured as a two-by-two matrix, helping organizations and individuals to map out competitive advantages, areas for improvement and market risks to inform decision-making, especially, but not necessarily exclusively, when developing a business plan.
+**Distrattori:**
+- It is structured as a two-by-two matrix, helping organizations and individuals to map out competitive advantages, areas for improvement and market risks to inform decision-making, exclusively when developing a business plan.
+- An engaging, compelling, short, typically one-page summary that functions as an elevator pitch: it is presented at the start of the business plan, but should be written last, when all the other contents are finalized.
+- The same sentence is repeated at line four and line seven: a mistake, probably due to lack of attention, so one of the two occurrences should be deleted.
+
+**D:** How can the SWOT analysis matrix be seen, according to lesson 28?
+**R:** "**The SWOT analysis matrix can be seen as a framework for matching a company's goals, programs and capacities to the broader environment in which it operates**" (transcript [00:20:32]; handout p. 10: a framework to align the goals, programmes and potential of the company with the **actual** environment in which it operates). ⚠️ The **broader environment**, not the competitors.
+**Opzione:** As a framework for matching a company's goals, programs and capacities to the broader environment in which it operates.
+**Distrattori:**
+- As a framework for matching a company's goals, programs and capacities to those of its main competitors.
+- Use evidence-based and up-to-date data and include first-hand market research, such as interviews with potential customers and direct business reports.
+- Keep the intended readers firmly in mind and write it for them; acknowledge competitors honestly and explain why your business or proposition is better than the others.
+
+**D:** ⚠️ Which factors of a SWOT analysis are internal or external, and positive or negative, according to lesson 28?
+**R:** "Let's start with the **strengths, which are internal positive** ... Then we have **weaknesses which are internal negative factors** ... Then, thirdly, we have **opportunities, which are external positive factors** ... Finally, the fourth element is that of **threats which are clearly external negative factors**" (transcript [00:20:49]–[00:21:43]; handout p. 10: «Punti di forza (interni, positivi)», «Punti di debolezza (interni, negativi)», «Opportunità (esterne, positive)», «Minacce (esterne, negative)»). ⚠️ A 2x2 matrix with two axes, internal/external and positive/negative: each component sits in one cell. In the toolkit (p. 11) the positive factors are "the good", the negative ones "the not-so-good".
+**Opzione:** Strengths: internal, positive; weaknesses: internal, negative; opportunities: external, positive; threats: external, negative.
+**Distrattori:**
+- Strengths: internal, positive; weaknesses: external, negative; opportunities: external, positive; threats: internal, negative.
+- Strategic plan: concerns the longer-term goals and general strategy.
+- Lean start-up plan: a high-level, short, typically one-page summary focusing on key elements.
+
+**D:** ⚠️ What are strengths in a SWOT analysis, and which examples does lesson 28 give?
+**R:** "Let's start with the strengths, which are internal positive. **These are the capabilities, resources, and competitive advantages such as a strong brand, unique technology, and highly skilled staff, among other things**" (transcript [00:20:49]–[00:21:00]; handout p. 10: capabilities, resources and competitive advantages, such as a strong brand, unique technologies or highly qualified staff). ⚠️ "Such as", "among other things": an open list. *High debt* is an example of weaknesses. In question 3 of the test, "skills, well-being, optimism and talent" is a false expansion of SWOT.
+**Opzione:** Capabilities, resources and competitive advantages, such as a strong brand, unique technology and highly skilled staff.
+**Distrattori:**
+- Capabilities, resources and competitive advantages, such as a strong brand, unique technology and high debt.
+- A sort of roadmap for success: it outlines the purpose of the business, the targeted markets and potential customers, the operational structure and marketing plans, and it is often used to receive funding from investors or banks.
+- An estimate of the timing and amount of cash inflows and outflows.
+
+**D:** ⚠️ What are weaknesses in a SWOT analysis, and which examples does lesson 28 give?
+**R:** "Then we have weaknesses which are internal negative factors. **These refer to the areas in need of improvement, for example due to lack of resources, high debt or inefficient internal communication or operational processes**" (transcript [00:21:04]–[00:21:14]; handout p. 10: aspects that need improvement, e.g. because of the lack or insufficiency of resources, a heavy debt position or inefficiencies in internal communication or operational processes). ⚠️ Internal: a *slowing economy* is an example of threats, which are external. In question 5 of the test, "all the liabilities and financial losses" is not what the matrix examines.
+**Opzione:** Areas in need of improvement, for example due to lack of resources, high debt or inefficient internal communication or operational processes.
+**Distrattori:**
+- Areas in need of improvement, for example due to lack of resources, high debt or a slowing economy.
+- The current assets minus current liabilities, representing the operating liquidity.
+- An engaging, compelling, short, typically one-page summary that functions as an elevator pitch: it is presented at the start of the business plan, but should be written last, when all the other contents are finalized.
+
+**D:** ⚠️ What are opportunities in a SWOT analysis, and which examples does lesson 28 give?
+**R:** "Then, thirdly, we have opportunities, which are external positive factors. **These are external elements that the business could exploit potentially to its own advantage. Like, for example, emerging market trends, changing regulations or customer demands without currently matching offers**" (transcript [00:21:22]–[00:21:38]). ⚠️ The handout: external factors that the company can exploit to its advantage, such as **emerging markets**, regulatory changes or **consumer requests not satisfied** by the offers proposed (p. 10). ⚠️ *New competitors* are an example of threats. Question 4 of the test turns *changing regulations* into "a method of compliance with financial and tax regulations".
+**Opzione:** External elements that the business could potentially exploit to its own advantage, for example emerging market trends, changing regulations or customer demands without currently matching offers.
+**Distrattori:**
+- External elements that the business could potentially exploit to its own advantage, for example emerging market trends, changing regulations or new competitors.
+- Focus on the main content without bombarding readers with excessive technical details; as a living, evolving document, update and refresh it on a regular basis, which can usually be a few months, depending on how dynamic the company is.
+- An in-depth written document that explains a company's main aims, the strategies for achieving them and presents predictions of its financial performance.
+
+**D:** ⚠️ What are threats in a SWOT analysis, and which examples does lesson 28 give?
+**R:** "Finally, the fourth element is that of threats **which are clearly external negative factors which are outside the organization's direct control that could cause problems including new competitors, slowing economy or evolving consumer behavior**" (transcript [00:21:43]–[00:21:57]; handout p. 10: factors outside the direct control of the organisation that can cause problems, such as new competitors entering the market, a slowdown of the economy or evolving consumer behaviour). ⚠️ **Outside** the organization's direct control.
+**Opzione:** External negative factors outside the organization's direct control that could cause problems, including new competitors, slowing economy or evolving consumer behavior.
+**Distrattori:**
+- External negative factors within the organization's direct control that could cause problems, including new competitors, slowing economy or evolving consumer behavior.
+- Do not write the business plan just for yourself; don't claim that there is no competition; do not be vague; avoid repetitions; don't make it too long; don't forget to update.
+- Avoid generalizations and ambiguous statements, using solid data and reliable evidence to back up all your claims; edit initial drafts to remove duplicate ideas, redundancies and any standard filler content.
+
+**D:** ⚠️ Which steps does lesson 28 suggest for conducting a SWOT analysis, and in which order?
+**R:** "How to conduct a SWOT analysis? You can follow a number of steps that I've summarized on this slide. First of all, you have to **define the objective** ... Then you need to **gather relevant information** ... Then you should **analyze and organize** ... And finally, based on this process of the SWOT analysis, you can **develop relevant strategies** for your business" (transcript [00:22:05]–[00:22:53]). Handout p. 10–11, the same four steps in the same order: «Definire gli obiettivi» (define the objectives), «Raccogliere le informazioni», «Analizzare e organizzare», «Sviluppare le strategie necessarie» (develop the necessary strategies). ⚠️ The executive summary belongs to the business plan, not to the steps of the SWOT analysis.
+**Opzione:** Define the objective, gather relevant information, analyze and organize, develop relevant strategies.
+**Distrattori:**
+- Define the objective, gather relevant information, analyze and organize, write the executive summary.
+- Do your research; be realistic and specific; start with an executive summary; highlight your competitive advantage; keep it professional and concise.
+- Focus on the main content without bombarding readers with excessive technical details; as a living, evolving document, update and refresh it on a regular basis, which can usually be a few months, depending on how dynamic the company is.
+
+**D:** ⚠️ How do you gather relevant information, and how do you analyze and organize it, in a SWOT analysis, according to lesson 28?
+**R:** "Then you need to gather relevant information. You can do this by **brainstorming factors in all four categories of strengths, weaknesses, opportunities and threats** as precisely and in as much detail as possible. Then you should analyze and organize **by filling in the 2x2 matrix to visualize the situation in its complexity**" (transcript [00:22:22]–[00:22:45]). The handout: collect the factors in all four categories; fill in the 2x2 matrix to visualise **the starting situation** (p. 10). ⚠️ **All four** categories. The first step, define the objective, is to "clearly identify the project or business goal as precisely as possible" ([00:22:13]; p. 10, the objectives).
+**Opzione:** Gather relevant information by brainstorming factors in all four categories of strengths, weaknesses, opportunities and threats; analyze and organize by filling in the 2x2 matrix to visualize the situation in its complexity.
+**Distrattori:**
+- Gather relevant information by brainstorming factors only in the two internal categories, strengths and weaknesses; analyze and organize by filling in the 2x2 matrix to visualize the situation in its complexity.
+- Clearly explain your unique selling proposition (USP) and how you differ from your competitors; keep the business plan professional and concise, using a professional format with clear and appropriate language.
+- Avoid generalizations and ambiguous statements, using solid data and reliable evidence to back up all your claims; edit initial drafts to remove duplicate ideas, redundancies and any standard filler content.
+
+**D:** ⚠️ Which examples of strategies does lesson 28 give for the last step of a SWOT analysis?
+**R:** "And finally, based on this process of the SWOT analysis, you can develop relevant strategies for your business, for your company. So you can **use the results of the SWOT analysis to create clear, actionable plans such as using strengths to maximize opportunities or fixing weaknesses to neutralize potential threats**" (transcript [00:22:53]–[00:23:09]; handout p. 11: plans made of clear concrete actions, e.g. using strengths to maximise opportunities, or solving weaknesses to neutralise potential threats). ⚠️ Strengths **maximize** opportunities, fixed weaknesses **neutralize** threats: an internal factor acts on an external one. Question 5 of the test speaks of internal and external factors "that interact with each other".
+**Opzione:** Use the results to create clear, actionable plans, such as using strengths to maximize opportunities or fixing weaknesses to neutralize potential threats.
+**Distrattori:**
+- Use the results to create clear, actionable plans, such as using opportunities to maximize strengths or fixing threats to neutralize potential weaknesses.
+- Keep the intended readers firmly in mind and write it for them; acknowledge competitors honestly and explain why your business or proposition is better than the others.
+- A sort of roadmap for success: it outlines the purpose of the business, the targeted markets and potential customers, the operational structure and marketing plans, and it is often used to receive funding from investors or banks.
+
+**D:** ⚠️ Which guiding questions does the SWOT toolkit of lesson 28 give for strengths and for opportunities?
+**R:** The image of the toolkit (handout p. 11, from bitesizelearning.co.uk) has two columns, "The good" and "The not-so-good", and two rows, "What we've got" and "What's out there". **Strengths**, top left: "What resources can we deploy? What are our advantages? What's working well?" (transcript [00:23:42]–[00:23:50]: "top left hand corner, that's the good part"). **Opportunities**, bottom left: "Who might most value our strengths? What trends work in our favour? What prizes are within reach?"; the lecturer: "those are external outside good factors ... who might value most our strengths? What trends could work in the favor of the business? What prizes can be easily reached?" ([00:23:54]–[00:24:11]; the transcript has "prices"). ⚠️ "Who might challenge us?" is a question about threats.
+**Opzione:** Strengths: what resources can we deploy? What are our advantages? What's working well? Opportunities: who might most value our strengths? What trends work in our favour? What prizes are within reach?
+**Distrattori:**
+- Strengths: what resources can we deploy? What are our advantages? What's working well? Opportunities: who might most value our strengths? What trends work in our favour? Who might challenge us?
+- Clearly explain your unique selling proposition (USP) and how you differ from your competitors; keep the business plan professional and concise, using a professional format with clear and appropriate language.
+- A strategic planning and decision-making tool to evaluate a project or business by identifying its internal strengths and weaknesses alongside external opportunities and threats.
+
+**D:** ⚠️ Which guiding questions does the SWOT toolkit of lesson 28 give for weaknesses and for threats?
+**R:** "In contrast, if you move to the right hand side of that table, you go to the negative factors, the not so good factors. At the top right hand corner, you start with **weaknesses**. And the relevant questions there are, **what abilities are we lacking**, are we missing? **Where are we starting to struggle?** And **how can we overcome these** difficult points? Finally, in the bottom right hand side corner of this visual, you have the **threats**, which are also the external negative factors. The first question is **what headwinds do we face?** Headwinds means strong opposite currents, sort of opposing negative forces ... **who might challenge** the company or the business and **what could go wrong**" (transcript [00:24:17]–[00:25:06]; handout p. 11, the image: "What abilities are we lacking? Where are we starting to struggle? How can we overcome these?"; "What headwinds do we face? Who might challenge us? What could go wrong?"). ⚠️ The explanation of *headwinds*, "strong opposite currents, sort of opposing negative forces", is only the lecturer's ([00:24:56]). "What's working well?" is a question about strengths.
+**Opzione:** Weaknesses: what abilities are we lacking? Where are we starting to struggle? How can we overcome these? Threats: what headwinds do we face? Who might challenge us? What could go wrong?
+**Distrattori:**
+- Weaknesses: what abilities are we lacking? Where are we starting to struggle? What's working well? Threats: what headwinds do we face? Who might challenge us? What could go wrong?
+- Feasibility plan: determines if a business idea is viable; lean start-up plan: a high-level, short, typically one-page summary focusing on key elements.
+- Competitive analysis: a comparison of your organization or company against the main competitors already active on the market; SWOT analysis: a careful integrated assessment of strengths, weaknesses, opportunities and threats related to a company.
+
+**D:** ⚠️ According to the self-assessment test of lesson 28 (question 1), how can a 'business plan' be described?
+**R:** **"An in-depth written document that explains a company's main aims, the strategies for achieving them and presents predictions of its financial performance"**: "A business plan is a detailed formal written document that describes a company's core objectives, the strategies for achieving them and forecasts of its financial performance" (transcript [00:00:20]; handout p. 3). The key keeps the three parts in the same order and changes the words: *in-depth* for *detailed*, *main aims* for *core objectives*, *predictions* for *forecasts*. ⚠️ The list of key milestones describes the company history of a company profile (lesson 26); in the financial projection for a medium-sized enterprise, *financial projections* are one of the nine sections of a business plan and *self-sustainable* comes from the first example ([00:09:41]); the investments and recruitment targets have no support in the lesson.
+**Opzione:** an in-depth written document that explains a company's main aims, the strategies for achieving them and presents predictions of its financial performance
+**Distrattori:**
+- the list of the key milestones in the history that has brought a company to its current situation
+- the proposed investments and recruitment targets of a company that is growing significantly
+- a financial projection that helps a medium-sized enterprise to cover all its expenses, so as to become self-sustainable
+
+**D:** ⚠️ According to the self-assessment test of lesson 28 (question 2), what does the acronym 'KPI' mean in the context of business plans?
+**R:** **"Key performance indicator"**: "Key performance indicators or KPIs are measurable values that show how effectively a company is achieving key business objectives" (transcript [00:03:03]; handout p. 4: «Key performance indicators (KPIs)»). KPIs were already among the main concepts of company profiles in lesson 26. ⚠️ The three distractors are invented expansions that keep the initials K, P and I, the same trap as for SMEs in question 1 of lesson 26.
+**Opzione:** key performance indicator
+**Distrattori:**
+- kinetic progress infrastructure
+- karma peace inducer
+- knowledge procurement instrument
+
+**D:** ⚠️ According to the self-assessment test of lesson 28 (question 3), what is a SWOT analysis with regard to business plans?
+**R:** **"A detailed integrated evaluation of strengths, weaknesses, opportunities and threats"**: "A SWOT analysis is a careful integrated assessment of strengths, weaknesses, opportunities and threats related to a company. So it will be obvious to you that the acronym SWOT, S-W-O-T, is in fact an acronym of the terms strengths, weaknesses, opportunities and threats" (transcript [00:03:15]–[00:03:30]; handout p. 4: «un'accurata valutazione integrata»). The key says *detailed* for *careful* and *evaluation* for *assessment*. ⚠️ The review of dangers, risks and damages keeps only the negative side and adds a time limit, "in its first six months of business", that is not in the materials; *skills, well-being, optimism and talent* is a false expansion of SWOT (the only staff in the lesson's SWOT is "highly skilled staff", an example of strengths, [00:21:00]); the estimation of how likely investors are to provide funding has no support in the lesson.
+**Opzione:** a detailed integrated evaluation of strengths, weaknesses, opportunities and threats
+**Distrattori:**
+- a review of dangers, risks and damages that can harm a start-up company in its first six months of business
+- an estimation of how likely investors are to provide funding to help the initial steps of a new high-risk company
+- an in-depth review of the skills, well-being, optimism and talent of the employees of a company
+
+**D:** ⚠️ According to the self-assessment test of lesson 28 (question 4), how can a SWOT analysis be defined?
+**R:** **"A strategic planning and decision-making tool to evaluate a project or business"**: "We can introduce the SWOT analysis by saying that it is a strategic planning and decision-making tool to evaluate a project or business by identifying its internal strengths and weaknesses alongside external opportunities and threats" (transcript [00:19:49]; handout p. 10: «uno strumento di pianificazione e decisione strategica che consente di valutare un progetto o un'attività»). The key is the first half of the definition, word for word. ⚠️ The clear opportunity to invest takes *opportunity*, one of the four components, as the whole definition; *changing regulations* are only an example of opportunities ([00:21:36]), so a SWOT analysis is not a method of compliance; the system to address customer feedback has no support in the lesson.
+**Opzione:** a strategic planning and decision-making tool to evaluate a project or business
+**Distrattori:**
+- a clear opportunity to invest in a profitable company
+- a method of compliance with financial and tax regulations
+- a system to address efficiently customer feedback
+
+**D:** ⚠️ According to the self-assessment test of lesson 28 (question 5), what does a SWOT analysis include?
+**R:** **"A matrix-based structure mapping out internal and external factors that interact with each other"**: "In practice, the analysis is structured as a two-by-two matrix, helping organizations and individuals to map out competitive advantages, areas for improvement and market risks to inform decision-making" (transcript [00:20:08]–[00:20:21]; handout p. 10: «una matrice 2x2»). Strengths and weaknesses are internal factors, opportunities and threats external ones ([00:19:49], [00:20:49]; p. 10), and the last step combines them, "using strengths to maximize opportunities or fixing weaknesses to neutralize potential threats" ([00:23:05]; p. 11). The key is not literal. ⚠️ The square-shaped diagram is the near distractor: the 2x2 matrix is square, but it examines all four kinds of factors, not only liabilities and financial losses (*high debt* is one example of weaknesses, [00:21:14]); the linear process adds up only the positive factors, while weaknesses and threats are negative; the circular process for senior executives has no support in the lesson.
+**Opzione:** a matrix-based structure mapping out internal and external factors that interact with each other
+**Distrattori:**
+- a linear process that adds up the positive factors that give value to a company
+- a circular process that helps the senior executives of a company to maximize the number of potential customers
+- a square-shaped diagram that helps to examine all the liabilities and financial losses of a company
