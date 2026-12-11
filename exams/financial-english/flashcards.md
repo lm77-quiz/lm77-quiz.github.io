@@ -9090,3 +9090,349 @@
 - a linear process that adds up the positive factors that give value to a company
 - a circular process that helps the senior executives of a company to maximize the number of potential customers
 - a square-shaped diagram that helps to examine all the liabilities and financial losses of a company
+
+## Lezione 29 — Strategic plans in English
+
+**D:** ⚠️ How does lesson 29 define strategic plans, and what period do they typically cover?
+**R:** "**Strategic plans are high-level documents that define an organization's future long-term direction, mission, and vision, typically within a period of three to five years, although this may change**" (transcript [00:00:25]–[00:00:34]). The handout: «documenti generali», general documents, that define the future direction, the mission and the vision of an organization in the long term, usually for a period of 3–5 years (p. 3). ⚠️ **High-level** and **long-term**; "although this may change" is only the lecturer's. Questions 1 and 2 of the test ask for the definition, in other words, and for the period. The term came back from lesson 28, where the strategic plan "concerns the longer-term goals and general strategy": both definitions are true.
+**Opzione:** High-level documents that define an organization's future long-term direction, mission and vision, typically within a period of three to five years, although this may change.
+**Distrattori:**
+- Detailed documents that define an organization's future short-term direction, mission and vision, typically within a period of one year, although this may change.
+- A strategic framework, very widely used, to analyze the external macro-environmental factors that have an impact on an organization.
+- A specific project or program that is designed to achieve strategic objectives.
+
+**D:** ⚠️ What is the main goal of a strategic plan, according to lesson 29?
+**R:** "**The main goal of a strategic plan is to align all units, staff, and resources of a company around the shared long-term vision**" (transcript [00:00:40]). The handout: to align all the units involved, the staff and the resources of a company in the synergic achievement of a shared long-term vision (p. 3). ⚠️ **All** units, staff and resources, around **one shared** long-term vision.
+**Opzione:** To align all units, staff and resources of a company around the shared long-term vision.
+**Distrattori:**
+- To align all units, staff and resources of a company around the separate short-term goals of each unit.
+- Involving leadership, setting realistic and measurable targets, and fostering communication.
+- It defines how an organization differentiates itself and delivers value.
+
+**D:** ⚠️ What does the strategic plan explain, and how does it act on operational decisions, according to lesson 29?
+**R:** "**The strategic plan explains how a company will allocate resources, [enter] new markets and build competitive advantages to achieve specific objectives, acting as a sort of master plan, if you like, that guides all operational decisions**" (transcript [00:00:52]–[00:01:03]; the transcript has "and the new markets"). The handout: how a company intends to use the available resources, enter new markets and define its competitive advantages to reach specific objectives, «il piano complessivo che guida tutte le decisioni operative», the overall plan that guides all operational decisions (p. 3). ⚠️ The master plan **guides** the operational decisions, not the other way round.
+**Opzione:** How a company will allocate resources, enter new markets and build competitive advantages to achieve specific objectives, acting as a sort of master plan that guides all operational decisions.
+**Distrattori:**
+- How a company will allocate resources, enter new markets and build competitive advantages to achieve specific objectives, acting as a sort of master plan that is guided by all operational decisions.
+- Defensive strategies: must-do strategies that protect internal weaknesses from external threats; offensive strategies: could-do strategies that deal with external actors, deploying internal strengths into market opportunities.
+- There is some overlap between them, and they can be and often are used in combination, even though they are two distinct independent frameworks.
+
+**D:** ⚠️ How does lesson 29 contrast the strategic plan with the business plan?
+**R:** "**Despite some similarities, unlike a business plan which often focuses on startup operations, a strategic plan is a living, evolving document that zooms in on market positioning and high impact priorities**" (transcript [00:01:11]–[00:01:22]). The handout: unlike the business plan, which «tra l'altro», among other things, often concerns the operations of start-ups, the strategic plan is «un documento vivo, che si evolve», dedicated to market positioning and high-impact priorities (p. 3). ⚠️ **Start-up operations** for the business plan, **market positioning and high-impact priorities** for the strategic plan. In lesson 28 business plans, too, are "living, evolving documents that need to be updated": the contrast lies in what each plan focuses on.
+**Opzione:** Unlike a business plan, which often focuses on start-up operations, a strategic plan is a living, evolving document that zooms in on market positioning and high-impact priorities.
+**Distrattori:**
+- Unlike a business plan, which often focuses on market positioning and high-impact priorities, a strategic plan is a living, evolving document that zooms in on start-up operations.
+- Mission statement: a concise, short definition of the organization's purpose, reason for existence and current focus; vision statement: a description of the desired future state or long-term goal of the organization.
+- Present a person's professional identity, networking capabilities and industry expertise.
+
+**D:** ⚠️ What are the core components of a strategic plan, according to lesson 29?
+**R:** "**The core components of strategic plan include an analysis of the current situation, which can be based on two of the most frequent models that are used for this purpose, which are the SWOT or PESTEL analysis, the definition of mission, vision and values, setting strategic goals and outlining specific implementation steps to turn all these plans into a reality**" (transcript [00:01:35]–[00:02:00]). Handout p. 3: the same four components, with «valori guida», guiding values. ⚠️ **Two models** for the analysis of the current situation, SWOT **or** PESTEL. The **funding request** is the last section of a business plan (lesson 28), not a component of a strategic plan.
+**Opzione:** An analysis of the current situation (based on the SWOT or PESTEL analysis), the definition of mission, vision and values, setting strategic goals and outlining specific implementation steps.
+**Distrattori:**
+- An analysis of the current situation (based on the SWOT or PESTEL analysis), the definition of mission, vision and values, setting strategic goals and presenting a funding request.
+- Political, economic, social, technological, environmental and legal.
+- Do not overcomplicate; do not treat the strategic plan as set in stone; do not ignore data and evidence; do not obsess too much about the form; do not be overambitious; do not fragment the plan.
+
+**D:** ⚠️ Which of the four main types of strategy of a strategic plan does the lecturer explain as "cutting back"?
+**R:** **Retrenchment**: "There are four main types of strategy that can be articulated in a plan. Growth, stability, **retrenchment, which means cutting back**, or reinvention finally" (transcript [00:02:04]–[00:02:10]). The handout: «ridimensionamento (vale a dire di contenimento)», downsizing, that is containment (p. 3). ⚠️ Retrenchment is the only type that the lecturer explains. Question 3 of the test asks for the whole list.
+**Opzione:** Retrenchment.
+**Distrattori:**
+- Growth.
+- Stability.
+- Reinvention.
+
+**D:** ⚠️ What are the benefits of a strategic plan, according to lesson 29?
+**R:** "**The benefits of a strategic plan involve improved, more effective decision-making, better resource allocation and a proactive response to market changes and threats, because planning helps to react rapidly in an effective manner also to unexpected situations**" (transcript [00:02:20]–[00:02:32]). The handout: decision-making processes made more effective, the rationalization of the allocation of the available resources and **greater dynamism** in responding to market changes and potential threats, because planning helps to react rapidly to unexpected situations (p. 3). ⚠️ Planning helps to **react rapidly** to unexpected situations: it does not eliminate them.
+**Opzione:** Improved, more effective decision-making, better resource allocation and a proactive response to market changes and threats, because planning helps to react rapidly to unexpected situations.
+**Distrattori:**
+- Improved, more effective decision-making, better resource allocation and a proactive response to market changes and threats, because planning eliminates all unexpected situations.
+- Keep it concise, align with available budget, be flexible, define specific roles.
+- Integrity, customer service, accountability, collaboration and engagement.
+
+**D:** ⚠️ Which steps does the preparation of a strategic plan usually involve, according to lesson 29, and in which order?
+**R:** "Effective strategic planning normally takes place before annual budgeting ... and usually involves the following steps. First of all, some **analysis of the environment** ... Then you need to **define your mission and vision** ... Then you need to **set objectives** ... Based on this, typically strategic plans **develop strategies**, as the name suggests ... And then finally, the last stage is that of **execution and monitoring**" (transcript [00:02:48]–[00:04:10]). Handout p. 3–4, the same five steps in the same order: «Analizzare l'ambiente», «Definire la missione e la visione», «Porre gli obiettivi», «Sviluppare strategie», «Eseguire e monitorare». ⚠️ The plan closes with execution and monitoring, not with a funding request, which closes a business plan (lesson 28).
+**Opzione:** Analyze the environment, define the mission and vision, set objectives, develop strategies, execute and monitor.
+**Distrattori:**
+- Analyze the environment, define the mission and vision, set objectives, develop strategies, request funding.
+- How a company will allocate resources, enter new markets and build competitive advantages to achieve specific objectives, acting as a sort of master plan that guides all operational decisions.
+- Selection, training, tiger teams, planning, assignments and reporting.
+
+**D:** ⚠️ What does the first step, the analysis of the environment, involve, according to lesson 29?
+**R:** "First of all, some analysis of the environment when **you evaluate the internal strengths and weaknesses as well as external opportunities and threats based on the SWOT analysis model**" (transcript [00:03:03]; handout p. 3: evaluate the internal strengths and weaknesses, together with the external opportunities and threats, «analisi SWOT»). ⚠️ Strengths and weaknesses are **internal**, opportunities and threats **external**, as in the SWOT analysis of lesson 28.
+**Opzione:** Evaluate the internal strengths and weaknesses as well as external opportunities and threats, based on the SWOT analysis model.
+**Distrattori:**
+- Evaluate the external strengths and weaknesses as well as internal opportunities and threats, based on the SWOT analysis model.
+- The core guiding principles that define corporate behavior and decision-making.
+- Involving leadership, setting realistic and measurable targets, and fostering communication.
+
+**D:** What do the steps "define the mission and vision" and "set objectives" involve, according to lesson 29?
+**R:** "Then you need to **define your mission and vision**. This involves **identifying the organization's purpose and outline its future desired state**. Then you need to **set objectives**. You need to **define specific measurable goals, for example, through milestones and key results**" (transcript [00:03:17]–[00:03:36]). ⚠️ The handout: identify the **objectives** («gli obiettivi») of the organization and outline its desired future state; define specific and measurable aims, e.g. through intermediate stages and key results (p. 3–4). "For example": milestones and key results are examples.
+**Opzione:** Define the mission and vision: identify the organization's purpose and outline its future desired state; set objectives: define specific, measurable goals, for example through milestones and key results.
+**Distrattori:**
+- Define the mission and vision: define specific, measurable goals, for example through milestones and key results; set objectives: identify the organization's purpose and outline its future desired state.
+- Do not overcomplicate: avoid an excessively long or detailed plan that staff won't even read or understand; do not treat it as set in stone: avoid formulating a plan and not reviewing or updating it on a regular basis.
+- It needs to be done at regular intervals to promptly catch changes and evolving trends, and it can be thought of as a sort of navigation tool, a compass, to help with organizing information on the macro environment.
+
+**D:** What do the steps "develop strategies" and "execution and monitoring" involve, according to lesson 29?
+**R:** "Based on this, typically strategic plans **develop strategies**, as the name suggests. You need to **determine the practical concrete actions that are needed to move from the current situation to the future expected or desired state**. And then finally, the last stage is that of **execution and monitoring**, which is when you **implement the plan and monitor its progress, for example, through the achievement of interim milestones and adapt or correct your actions as required**" (transcript [00:03:43]–[00:04:10]). The handout: determine the **necessary** actions; implement the plan, monitor its progress (e.g. through the intermediate stages **along the roadmap**) and make adjustments or corrections if/as necessary (p. 4).
+**Opzione:** Develop strategies: determine the practical concrete actions needed to move from the current situation to the future expected or desired state; execution and monitoring: implement the plan, monitor its progress, for example through interim milestones, and adapt or correct your actions as required.
+**Distrattori:**
+- Develop strategies: determine the practical concrete actions needed to move from the current situation to the future expected or desired state; execution and monitoring: implement the plan, monitor its progress, for example through interim milestones, and never change your actions once they are decided.
+- Environmental: sustainability, climate change and environment-related regulations; legal: employment laws, safety regulations and consumer protection practices.
+- Mission statement: a concise, short definition of the organization's purpose, reason for existence and current focus; vision statement: a description of the desired future state or long-term goal of the organization.
+
+**D:** ⚠️ Which terms and phrases of strategic plans does lesson 29 list, and in which order?
+**R:** "Let's now focus on the specialized technical phrases and terminology of strategic plans" (transcript [00:04:17]): **competitive analysis** ([00:04:25]), **mission statement** ([00:04:33]), **strategic initiative** ([00:04:43]), **value proposition** ([00:04:52]), **values** ([00:05:00]), **vision statement** ([00:05:09]) "and then sometimes you find a so-called **5C analysis**" ([00:05:19]). Handout p. 4, the same seven terms in the same order, with explanations in Italian. ⚠️ The **PESTEL analysis** is not among the seven terms: it has a section of its own (§3).
+**Opzione:** Competitive analysis, mission statement, strategic initiative, value proposition, values, vision statement, 5C analysis.
+**Distrattori:**
+- Competitive analysis, mission statement, strategic initiative, value proposition, values, vision statement, PESTEL analysis.
+- Analyze the environment, define the mission and vision, set objectives, develop strategies, execute and monitor.
+- Do not overcomplicate; do not treat the strategic plan as set in stone; do not ignore data and evidence; do not obsess too much about the form; do not be overambitious; do not fragment the plan.
+
+**D:** ⚠️ How does lesson 29 define a competitive analysis?
+**R:** "**The competitive analysis is an evaluation of the company's position relative to its competitors on the market**" (transcript [00:04:25]; handout p. 4, the same). ⚠️ The term came back from lesson 28, where the competitive analysis is "a comparison of your organization or company against the main competitors that are already active on the market": both definitions are true. In question 1 of the test, distractor B recalls this term.
+**Opzione:** An evaluation of the company's position relative to its competitors on the market.
+**Distrattori:**
+- An evaluation of the company's position relative to its suppliers on the market.
+- A specific project or program that is designed to achieve strategic objectives.
+- The speed at which a new company uses up venture capital to cover expenses, before generating positive cash flow.
+
+**D:** ⚠️ How does lesson 29 define the mission statement and the vision statement?
+**R:** "**The mission statement is a concise, short definition of the organization's purpose, reason for existence, and current focus.** ... **A vision statement is a description of the desired future state or long-term goal of the organization**" (transcript [00:04:33]–[00:05:09]). ⚠️ The handout: a concise definition of the general objective of the organization, of its reason for being and of its **priorities** («priorità»), where the lecturer says "current focus"; the vision statement, the same (p. 4). ⚠️ The **purpose** is the mission, the **desired future state** the vision. Both terms came back from lesson 26, among the key components of company profiles.
+**Opzione:** Mission statement: a concise, short definition of the organization's purpose, reason for existence and current focus; vision statement: a description of the desired future state or long-term goal of the organization.
+**Distrattori:**
+- Mission statement: a description of the desired future state or long-term goal of the organization; vision statement: a concise, short definition of the organization's purpose, reason for existence and current focus.
+- Political: policies and laws (tax, labour, trade), stability, corruption; legal: antitrust, labour, copyright, data protection, health and safety.
+- Defensive strategies: must-do strategies that protect internal weaknesses from external threats; offensive strategies: could-do strategies that deal with external actors, deploying internal strengths into market opportunities.
+
+**D:** How does lesson 29 define a strategic initiative?
+**R:** "**A strategic initiative is a specific project or program that is designed to achieve strategic objectives**" (transcript [00:04:43]; handout p. 4: a specific project or programme of action developed to reach the strategic objectives set). ⚠️ **Strategic** objectives: the don'ts warn against overloading the plan with too many **operational** projects. In the example of Company ABC, the key strategic initiatives are the defensive and offensive strategies.
+**Opzione:** A specific project or program that is designed to achieve strategic objectives.
+**Distrattori:**
+- A specific project or program that is designed to achieve day-to-day operational objectives.
+- An evaluation of the company's position relative to its competitors on the market.
+- A program or organization that helps new entrepreneurs by providing resources, mentoring and occasionally office premises.
+
+**D:** ⚠️ How does lesson 29 define the value proposition?
+**R:** "**A value proposition defines how an organization differentiates itself and delivers value**" (transcript [00:04:52]). ⚠️ The handout: «come crea valore», how it **creates** value (p. 4). ⚠️ The term comes back with a **fourth** definition: the value that the company promises to deliver to its customers and stakeholders (lesson 26); the main reason why a product or service is attractive or successful (lesson 27); a promise of value to be delivered, communicated and recognized (lesson 28). All four are true, each in its own lesson.
+**Opzione:** It defines how an organization differentiates itself and delivers value.
+**Distrattori:**
+- It defines how an organization aligns itself with its competitors and delivers value.
+- The core guiding principles that define corporate behavior and decision-making.
+- A private company valued at more than 1 billion US Dollars.
+
+**D:** How does lesson 29 define values, among the terms of strategic plans?
+**R:** "**The values are the core guiding principles that define corporate behavior and decision making**" (transcript [00:05:00]; handout p. 4: the fundamental guiding principles that define the behaviour and the decision-making processes of the company). ⚠️ Values define **behaviour and decision-making**; the **desired future state** is the vision. In lesson 26 the core values are "the fundamental principles that orient the corporate culture and guide its decision-making processes".
+**Opzione:** The core guiding principles that define corporate behavior and decision-making.
+**Distrattori:**
+- The core guiding principles that define the desired future state or long-term goal of the organization.
+- An evaluation of the company's position relative to its competitors on the market.
+- Present a person's professional identity, networking capabilities and industry expertise.
+
+**D:** ⚠️ What does the 5C analysis analyze, according to lesson 29?
+**R:** "And then sometimes you find a so-called 5C analysis. **That's a well-established framework for analyzing company, collaborators, customers, competitors, and context.** That's where the 5C in English come from. Company, collaborators, customers, competitors, context" (transcript [00:05:19]–[00:05:33]). The handout: a framework of analysis of the company («in inglese company»), the collaborators, the customers, the competition and the context (p. 4). ⚠️ Five words beginning with C, in this order; *costs*, *capital* and *channels* are not among them.
+**Opzione:** Company, collaborators, customers, competitors and context.
+**Distrattori:**
+- Company, collaborators, customers, competitors and costs.
+- Company, capital, customers, competitors and context.
+- Company, collaborators, customers, channels and context.
+
+**D:** ⚠️ What must effective strategic plans be like, according to the lecturer's advice in lesson 29?
+**R:** "Let me now give you some advice on important things to do when preparing strategic plans. First of all, **effective strategic plans must be clear, concise and actionable, aligning resources with goals while remaining flexible for any changes that are required**" (transcript [00:05:39]–[00:05:46]; handout p. 5: clear, concise and concrete in terms of the actions to adopt, aligning the available resources with the objectives, with the due degree of flexibility in view of the necessary changes). ⚠️ **Flexible**: among the don'ts, "do not treat the strategic plan as set in stone".
+**Opzione:** Effective strategic plans must be clear, concise and actionable, aligning resources with goals while remaining flexible for any changes that are required.
+**Distrattori:**
+- Effective strategic plans must be clear, concise and actionable, aligning resources with goals while remaining unchanged once they have been approved.
+- A strategic framework, very widely used, to analyze the external macro-environmental factors that have an impact on an organization.
+- Competitive analysis, mission statement, strategic initiative, value proposition, values, vision statement, 5C analysis.
+
+**D:** ⚠️ Which key actions help to prepare successful strategic plans, according to lesson 29?
+**R:** "For this reason, **key actions include involving leadership, setting realistic and measurable targets, and fostering encouraging communication to prepare successful strategic plans**" (transcript [00:05:59]). ⚠️ The handout: the involvement of the company's top figures, the definition of realistic and measurable objectives and «una comunicazione interna», **internal** communication (p. 5). ⚠️ **Realistic** targets: among the don'ts, "do not be overambitious".
+**Opzione:** Involving leadership, setting realistic and measurable targets, and fostering communication.
+**Distrattori:**
+- Involving leadership, setting ambitious targets that exceed the available resources, and fostering communication.
+- Political: policies and laws (tax, labour, trade), stability, corruption; legal: antitrust, labour, copyright, data protection, health and safety.
+- Integrity, customer service, accountability, collaboration and engagement.
+
+**D:** ⚠️ Which four specific things are expected of you when preparing a strategic plan, according to lesson 29, and in which order?
+**R:** "More specifically, what is expected of you when preparing a strategic plan is to **keep it concise** ... It's also very important to **align what you write with available budget** ... It's also very important to **be flexible** ... And you need to **define specific roles**" (transcript [00:06:18]–[00:06:53]). Handout p. 5, the same four points in the same order: «Brevità» (brevity), «Allinearsi al budget disponibile», «Flessibilità», «Definire ruoli specifici». ⚠️ Including too many operational projects is one of the don'ts: "do not fragment the plan".
+**Opzione:** Keep it concise, align with available budget, be flexible, define specific roles.
+**Distrattori:**
+- Keep it concise, align with available budget, be flexible, include as many operational projects as possible.
+- Competitive analysis, mission statement, strategic initiative, value proposition, values, vision statement, 5C analysis.
+- Selection, training, tiger teams, planning, assignments and reporting.
+
+**D:** What do "keep it concise" and "align with available budget" mean, according to lesson 29?
+**R:** "**Keep it concise. Create a short, high-level document that is easy to understand, communicate, and implement, and update if [and] when needed.** It's also very important to **align what you write with available budget. You must ensure the strategic goals match available financial resources, talent and infrastructure**" (transcript [00:06:18]–[00:06:29]; the transcript has "update if as when needed"). The handout: «Brevità», a short general document, simple to understand, communicate, put into practice and update if/as necessary; the strategic objectives in line with the available financial resources, **skills** and infrastructure (p. 5). ⚠️ The goals **match** the available resources, not the other way round.
+**Opzione:** Keep it concise: a short, high-level document that is easy to understand, communicate and implement, and to update if and when needed; align with available budget: the strategic goals must match available financial resources, talent and infrastructure.
+**Distrattori:**
+- Keep it concise: a short, high-level document that is easy to understand, communicate and implement, and to update if and when needed; align with available budget: the available financial resources, talent and infrastructure must be increased to match the strategic goals.
+- Social: demographic trends, cultural norms, lifestyle changes and evolving consumer behavior; technological: innovation, automation, research and development activities and digital infrastructure.
+- An analysis of the current situation (based on the SWOT or PESTEL analysis), the definition of mission, vision and values, setting strategic goals and outlining specific implementation steps.
+
+**D:** What do "be flexible" and "define specific roles" mean, according to lesson 29?
+**R:** "It's also very important to **be flexible. You must build, inverted commas, a living plan that can be adjusted to changing market conditions, evolving scenarios and unpredicted situations.** And you need to **define specific roles** ... So you need to **assign clear and precise responsibilities for each action item that is included in your strategic plan to ensure a smooth coordination and accountability**" (transcript [00:06:41]–[00:07:05]). The handout: a plan that can be updated, adjusting it to the evolution of market conditions, ever-changing scenarios and unforeseen situations; assign clearly and precisely responsibilities for every single action required (p. 5). ⚠️ Responsibilities for **each action item**; "a living plan" is only the lecturer's.
+**Opzione:** Be flexible: build a living plan that can be adjusted to changing market conditions, evolving scenarios and unpredicted situations; define specific roles: assign clear and precise responsibilities for each action item, to ensure smooth coordination and accountability.
+**Distrattori:**
+- Be flexible: build a living plan that can be adjusted to changing market conditions, evolving scenarios and unpredicted situations; define specific roles: assign a shared, collective responsibility for the whole plan to all staff, to ensure smooth coordination and accountability.
+- Political: government policy, stability, trade tariffs and tax regulations; economic: inflation, interest rates, exchange rates and economic growth.
+- Social: demographic trends, cultural norms, lifestyle changes and evolving consumer behavior; technological: innovation, automation, research and development activities and digital infrastructure.
+
+**D:** ⚠️ Which things should you avoid when preparing a strategic plan, according to lesson 29, and in which order?
+**R:** "In contrast, there are also some elements that you have to avoid ... First of all, **do not overcomplicate** ... **Do not treat the strategic plan as set in stone** ... Also, **do not ignore data and evidence** ... It's not a good idea to **obsess too much about the form** ... Also, **do not be overambitious** ... Also, **do not fragment the plan** too much" (transcript [00:07:16]–[00:09:01]). Handout p. 5–6, the same six don'ts in the same order («Non complicare troppo», «Non lo considerare immodificabile», «Non ignorare i dati e le prove concrete», «Non preoccuparti troppo della forma», «Non eccedere nell'ambizione», «Non frammentare il piano»). ⚠️ The plan must be reviewed and updated **on a regular basis**: updating it is not something to avoid.
+**Opzione:** Do not overcomplicate; do not treat the strategic plan as set in stone; do not ignore data and evidence; do not obsess too much about the form; do not be overambitious; do not fragment the plan.
+**Distrattori:**
+- Do not overcomplicate; do not treat the strategic plan as set in stone; do not ignore data and evidence; do not obsess too much about the form; do not be overambitious; do not update the plan too often.
+- Analyze the environment, define the mission and vision, set objectives, develop strategies, execute and monitor.
+- Political, economic, social, technological, environmental and legal.
+
+**D:** What do "do not overcomplicate" and "do not treat the strategic plan as set in stone" mean, according to lesson 29?
+**R:** "First of all, **do not overcomplicate. You must avoid creating an excessively long or detailed plan that staff won't even read or understand because it's too complex**, it takes too much time, that's no use to anybody. **Do not treat the strategic plan as set in stone. That means that you should avoid formulating a plan and not reviewing it or updating it on a regular basis** to adapt it to the changing circumstances, needs and potential of your company" (transcript [00:07:27]–[00:07:52]). The handout: an excessively long and detailed plan that staff will not read anyway; «Non lo considerare immodificabile», avoid formulating a plan without then revising or updating it regularly (p. 5). ⚠️ What is to be avoided is **not** reviewing the plan.
+**Opzione:** Do not overcomplicate: avoid an excessively long or detailed plan that staff won't even read or understand; do not treat it as set in stone: avoid formulating a plan and not reviewing or updating it on a regular basis.
+**Distrattori:**
+- Do not overcomplicate: avoid an excessively long or detailed plan that staff won't even read or understand; do not treat it as set in stone: avoid formulating a plan and then reviewing or updating it on a regular basis.
+- A high-level, long-term document that sets out an organization's direction, mission and vision for the future.
+- Environmental: sustainability, climate change and environment-related regulations; legal: employment laws, safety regulations and consumer protection practices.
+
+**D:** What do "do not ignore data and evidence" and "do not obsess too much about the form" mean, according to lesson 29?
+**R:** "Also, **do not ignore data and evidence. Don't disregard off-target data when efforts fail. Instead, analyze the causes properly** and try and give responses as you update, as you revise your strategic plan. It's not a good idea to **obsess too much about the form.** While strategic plans need to be professional, highly polished documents, **you should avoid spending excessive time and effort on the specific wording, for example, of the vision statement, but instead you should focus on the substance**, which is what matters at the end of the day" (transcript [00:08:00]–[00:08:18]). The handout: analyse the causes coldly and thoroughly; concentrate on the substance of the contents (p. 5). ⚠️ The **substance**, not the wording.
+**Opzione:** Do not ignore data and evidence: don't disregard off-target data when efforts fail, but analyze the causes properly; do not obsess about the form: avoid spending excessive time on the specific wording, for example of the vision statement, and focus on the substance.
+**Distrattori:**
+- Do not ignore data and evidence: don't disregard off-target data when efforts fail, but analyze the causes properly; do not obsess about the form: avoid spending excessive time on the substance, and focus on the specific wording, for example of the vision statement.
+- An analysis of the current situation (based on the SWOT or PESTEL analysis), the definition of mission, vision and values, setting strategic goals and outlining specific implementation steps.
+- Improved, more effective decision-making, better resource allocation and a proactive response to market changes and threats, because planning helps to react rapidly to unexpected situations.
+
+**D:** What do "do not be overambitious" and "do not fragment the plan" mean, according to lesson 29?
+**R:** "Also, **do not be overambitious. You should not set unrealistic goals that are too optimistic and that exceed the organization's capacity, bandwidth, and resources**, because that's likely to backfire ... Also, **do not fragment the plan** too much. **Avoid overloading the strategic plan with too many operational projects and fine-grained milestones and details. Instead, the document should focus on the strategic high-impact goals** that really make a clear visible difference" (transcript [00:08:41]–[00:09:11]). The handout: objectives that go beyond the actual possibilities of the organization, in relation to its capabilities and available resources; too many operational projects and excessively detailed intermediate stages (p. 6). ⚠️ The focus is on the **strategic high-impact** goals.
+**Opzione:** Do not be overambitious: do not set unrealistic goals that exceed the organization's capacity, bandwidth and resources; do not fragment the plan: avoid overloading it with too many operational projects and fine-grained milestones, and focus on the strategic high-impact goals.
+**Distrattori:**
+- Do not be overambitious: do not set unrealistic goals that exceed the organization's capacity, bandwidth and resources; do not fragment the plan: avoid focusing only on the strategic high-impact goals, and include as many operational projects and fine-grained milestones as possible.
+- There is some overlap between them, and they can be and often are used in combination, even though they are two distinct independent frameworks.
+- Evaluate the internal strengths and weaknesses as well as external opportunities and threats, based on the SWOT analysis model.
+
+**D:** ⚠️ Which shared core values does the strategic plan of the fictitious Company ABC list?
+**R:** "The first one has to do with **shared core values**. And here you have **integrity, customer service, accountability, collaboration, and engagement**. Very clear to the point, five keywords, if you like, which are listed one after the other" (transcript [00:13:46]–[00:14:02]; handout p. 8, image: "Shared Core Values"). ⚠️ Five values, ending with **engagement**. *Innovation* is in the executive summary ("service, leadership, quality, and innovation initiatives") and *sustainability* in the mission, not among the core values.
+**Opzione:** Integrity, customer service, accountability, collaboration and engagement.
+**Distrattori:**
+- Integrity, customer service, accountability, collaboration and innovation.
+- Integrity, customer service, sustainability, collaboration and engagement.
+- Company, collaborators, customers, competitors and context.
+
+**D:** ⚠️ How does the strategic plan of Company ABC distinguish defensive strategies from offensive strategies?
+**R:** Defensive strategies: "**They protect internal weaknesses from external threats. These are must-do strategies that protect company ABC from becoming vulnerable to external competition**" (transcript [00:17:14]–[00:17:18]; handout p. 9, image). Offensive strategies: "**The counterpart to this are offensive strategies, so strategies that can be implemented in order to deal with external actors**" (transcript [00:18:05]–[00:18:13]). ⚠️ The image (p. 10) says: "Offensive strategies **deploy internal strengths into market opportunities**. These are '**could do**' strategies that exploit market opportunities by leveraging strengths." Both are key strategic initiatives, with five options each and the votes of the key decision makers.
+**Opzione:** Defensive strategies: must-do strategies that protect internal weaknesses from external threats; offensive strategies: could-do strategies that deal with external actors, deploying internal strengths into market opportunities.
+**Distrattori:**
+- Defensive strategies: could-do strategies that deal with external actors, deploying internal strengths into market opportunities; offensive strategies: must-do strategies that protect internal weaknesses from external threats.
+- Political: government policy, stability, trade tariffs and tax regulations; economic: inflation, interest rates, exchange rates and economic growth.
+- High-level documents that define an organization's future long-term direction, mission and vision, typically within a period of three to five years, although this may change.
+
+**D:** ⚠️ Which components does the strategy execution process of Company ABC include, and in which order?
+**R:** "The strategy execution process includes the following components. Here it lists three first elements which are **selection, training and the so-called tiger teams** ... So there are three more steps ... And these are **planning, assignments** for the specific role of each member of this Tiger team, **and finally the reporting** duties" (transcript [00:19:05]–[00:20:10]; handout p. 10–11, images). ⚠️ Six components, ending with **reporting**. The image defines the tiger teams as "the temporary task forces working on strategic initiatives" (p. 10).
+**Opzione:** Selection, training, tiger teams, planning, assignments and reporting.
+**Distrattori:**
+- Selection, training, tiger teams, planning, assignments and funding.
+- Company, collaborators, customers, competitors and context.
+- Growth, stability, retrenchment or reinvention.
+
+**D:** ⚠️ How does lesson 29 define the PESTEL (or PESTLE) analysis?
+**R:** "PESTEL spelled P-E-S-T-E-L or P-E-S-T-L-E, but that's the same ... So **PESTEL is a strategic framework which is very widely used to analyze the external [macro-]environmental factors that have an impact on an organization**" (transcript [00:21:05]–[00:21:25]; the transcript has "microenvironmental"). The handout: a strategic frame used to examine «i fattori macro-ambientali esterni», the **external macro-environmental** factors, that can have an effect on the organization (p. 12); the lecturer later speaks of "the macro environment" ([00:24:35]). ⚠️ **External** factors; strengths and weaknesses, internal, belong to the SWOT analysis.
+**Opzione:** A strategic framework, very widely used, to analyze the external macro-environmental factors that have an impact on an organization.
+**Distrattori:**
+- A strategic framework, very widely used, to analyze the internal organizational factors that have an impact on an organization.
+- High-level documents that define an organization's future long-term direction, mission and vision, typically within a period of three to five years, although this may change.
+- To align all units, staff and resources of a company around the shared long-term vision.
+
+**D:** ⚠️ What is the relationship between the PESTEL analysis and the SWOT analysis, according to lesson 29?
+**R:** "**Of course there is some overlap in the nature and objective between the PESTEL analysis and the SWOT analysis for strategic planning. These can and in fact often are used in combination even though they are two distinct independent frameworks**" (transcript [00:21:55]–[00:22:11]; handout p. 12, the same). ⚠️ Only the handout adds that PESTEL can be used **as an alternative to or in addition to** the SWOT analysis, with «una maggiore complessità di piani», a greater complexity of planes (p. 12). ⚠️ **Two distinct independent frameworks**: neither is a part of the other.
+**Opzione:** There is some overlap between them, and they can be and often are used in combination, even though they are two distinct independent frameworks.
+**Distrattori:**
+- There is some overlap between them, and they can be and often are used in combination, because PESTEL is one component of the SWOT framework.
+- Unlike a business plan, which often focuses on start-up operations, a strategic plan is a living, evolving document that zooms in on market positioning and high-impact priorities.
+- Effective strategic plans must be clear, concise and actionable, aligning resources with goals while remaining flexible for any changes that are required.
+
+**D:** What does the PESTEL analysis help businesses do, and why is it essential for market research, according to lesson 29?
+**R:** "**This analytical framework helps businesses in identifying risks, opportunities and the relevant external forces.** ... **PESTEL analysis, in particular, is essential for market research when entering new markets and to assess the impact of change on a business as it allows organizations to proactively manage and mitigate risks rather than just responding, reacting to them**" (transcript [00:21:46]–[00:22:25]). The handout: risks, opportunities and external **influences**; it lays the foundations for the organization to actively manage and reduce the related risks in advance, instead of just reacting to them (p. 12). ⚠️ **Proactively**, rather than just reacting.
+**Opzione:** It helps businesses identify risks, opportunities and the relevant external forces, and it is essential for market research when entering new markets and to assess the impact of change, as it allows organizations to proactively manage and mitigate risks rather than just reacting to them.
+**Distrattori:**
+- It helps businesses identify risks, opportunities and the relevant external forces, and it is essential for market research when entering new markets and to assess the impact of change, as it allows organizations to react to risks once they occur rather than trying to anticipate them.
+- To align all units, staff and resources of a company around the shared long-term vision.
+- Growth, stability, retrenchment or reinvention.
+
+**D:** ⚠️ What do the political and the economic areas of the PESTEL analysis cover, according to lesson 29?
+**R:** "So the first element of this analytical framework is **political**. That refers to **government policy, stability, trade tariffs and tax regulations**. Next we have **economic**. This covers **inflation, interest rates, exchange rates, and economic growth**" (transcript [00:22:42]–[00:22:52]; the transcript has "trade, tariffs, and TAF tax regulations"). The handout: government policies, **socio-political** stability, «dazi e imposte sul commercio» (duties and taxes on trade), tax regulation; inflation, interest rates, exchange rates between currencies and economic growth (p. 12). ⚠️ **Tax regulations** are political, **interest rates** economic.
+**Opzione:** Political: government policy, stability, trade tariffs and tax regulations; economic: inflation, interest rates, exchange rates and economic growth.
+**Distrattori:**
+- Political: government policy, stability, trade tariffs and interest rates; economic: inflation, tax regulations, exchange rates and economic growth.
+- It defines how an organization differentiates itself and delivers value.
+- A program or organization that helps new entrepreneurs by providing resources, mentoring and occasionally office premises.
+
+**D:** ⚠️ What do the social and the technological areas of the PESTEL analysis cover, according to lesson 29?
+**R:** "Thirdly, we have **social** aspects. This refers to **demographic trends, cultural norms, lifestyle changes and evolving consumer behavior**. Fourthly, we have **technological**. This concerns **innovation, automation, research and development activities and digital infrastructure**" (transcript [00:23:00]–[00:23:11]; handout p. 12, the same). ⚠️ **Demographic trends** are social, **automation** technological.
+**Opzione:** Social: demographic trends, cultural norms, lifestyle changes and evolving consumer behavior; technological: innovation, automation, research and development activities and digital infrastructure.
+**Distrattori:**
+- Social: automation, cultural norms, lifestyle changes and evolving consumer behavior; technological: innovation, demographic trends, research and development activities and digital infrastructure.
+- Do not overcomplicate: avoid an excessively long or detailed plan that staff won't even read or understand; do not treat it as set in stone: avoid formulating a plan and not reviewing or updating it on a regular basis.
+- How a company will allocate resources, enter new markets and build competitive advantages to achieve specific objectives, acting as a sort of master plan that guides all operational decisions.
+
+**D:** ⚠️ What do the environmental and the legal areas of the PESTEL analysis cover, according to lesson 29?
+**R:** "Fifth, we have **environmental**, which concerns **the sustainability, climate change and environment-related regulations** that concern the company. And finally, sixth, we have **legal** elements. These concerns, for instance, **employment laws, safety regulations and consumer protection practices**" (transcript [00:23:21]–[00:23:33]). The handout: sustainability, climate change and regulations on the environment; labour laws, safety regulations and «tutela dei consumatori», consumer protection (p. 12). ⚠️ **Climate change** is environmental, **consumer protection** legal.
+**Opzione:** Environmental: sustainability, climate change and environment-related regulations; legal: employment laws, safety regulations and consumer protection practices.
+**Distrattori:**
+- Environmental: sustainability, consumer protection practices and environment-related regulations; legal: employment laws, safety regulations and climate change.
+- The speed at which a new company uses up venture capital to cover expenses, before generating positive cash flow.
+- Define the mission and vision: identify the organization's purpose and outline its future desired state; set objectives: define specific, measurable goals, for example through milestones and key results.
+
+**D:** ⚠️ How often should a PESTEL analysis be done, and how can the PESTEL model be thought of, according to lesson 29?
+**R:** "**To be effective, a PESTEL analysis needs to be done at regular intervals to promptly catch changes and evolving trends.** By spotting trends early, organizations can gain a competitive advantage over other players' competitors in the market. **So if you like, PESTEL can be thought of as a sort of navigation tool, as a compass to help with organizing information on the macro environment** and understand what interventions are needed for the company in question" (transcript [00:24:11]–[00:24:35]). The handout: carried out at regular intervals **and updated accordingly**; a «strumento di navigazione», navigation tool (p. 13). ⚠️ **At regular intervals**; "as a compass" is only the lecturer's.
+**Opzione:** It needs to be done at regular intervals to promptly catch changes and evolving trends, and it can be thought of as a sort of navigation tool, a compass, to help with organizing information on the macro environment.
+**Distrattori:**
+- It needs to be done only once, when the strategic plan is first drafted, and it can be thought of as a sort of navigation tool, a compass, to help with organizing information on the macro environment.
+- Improved, more effective decision-making, better resource allocation and a proactive response to market changes and threats, because planning helps to react rapidly to unexpected situations.
+- Effective strategic plans must be clear, concise and actionable, aligning resources with goals while remaining flexible for any changes that are required.
+
+**D:** In the PESTEL diagram that the lecturer comments on, which elements are listed under political and under legal?
+**R:** "Starting from the top, the shape in red color, you have the **political** elements: **policies, laws, tax, labour, trade, stability, corruption** ... Top left-hand corner, finally ... You have the **legal** elements. This concerns, for example, **antitrust issue, labour laws, copyright, data protection or health and safety regulations**" (transcript [00:24:45]–[00:26:10]; handout p. 14, image: "Policies & laws (tax, labour, trade, ...)", "Stability", "Corruption"; "Antitrust", "Labour", "Copyright", "Data protection", "Health & safety"). ⚠️ **Labour** is in both hexagons; **corruption** is political, **copyright** legal.
+**Opzione:** Political: policies and laws (tax, labour, trade), stability, corruption; legal: antitrust, labour, copyright, data protection, health and safety.
+**Distrattori:**
+- Political: policies and laws (tax, labour, trade), stability, copyright; legal: antitrust, labour, corruption, data protection, health and safety.
+- Define the mission and vision: identify the organization's purpose and outline its future desired state; set objectives: define specific, measurable goals, for example through milestones and key results.
+- Unlike a business plan, which often focuses on start-up operations, a strategic plan is a living, evolving document that zooms in on market positioning and high-impact priorities.
+
+**D:** ⚠️ According to the self-assessment test of lesson 29 (question 1), which of the following is a definition of a strategic plan?
+**R:** **"A high-level, long-term document that sets out an organization's direction, mission and vision for the future"**: "Strategic plans are high-level documents that define an organization's future long-term direction, mission, and vision, typically within a period of three to five years, although this may change" (transcript [00:00:25]; handout p. 3: «documenti generali», general documents). The key keeps *high-level*, *long-term*, *direction, mission and vision* and *the future*, and changes only the verb. ⚠️ The detailed review of recent performance inverts the definition on two axes, *detailed and specific* against *high-level* and the *recent past* against the *future*; the analysis of the financial situation with regard to competitors recalls the **competitive analysis**, one of the terms ([00:04:25]); the analysis of soft and hard skills has no support in the lesson.
+**Opzione:** a high-level, long-term document that sets out an organization's direction, mission and vision for the future
+**Distrattori:**
+- a detailed and specific document that reviews performance of an organization in the recent past
+- an analysis of the current financial situation of an organization, especially with regard to its most aggressive competitors
+- an analysis of the soft and hard skills that the employees of an organization should have to cover specific roles
+
+**D:** ⚠️ According to the self-assessment test of lesson 29 (question 2), what is the typical time span covered by a strategic plan?
+**R:** **"Between 3 and 5 years"**: strategic plans define long-term direction, mission and vision "typically within a period of three to five years, although this may change" (transcript [00:00:34]; handout p. 3: «di solito per un periodo di 3-5 anni»). The example confirms it: the executive summary of Company ABC opens with "Over the next five years" ([00:11:12]), and the lecturer comments: "That can vary, but **typically five years is the standard**" ([00:12:02]–[00:12:09]). ⚠️ None of the other periods is in the materials: one and a half years is too short for a long-term plan, more than 10 years and 7 to 9 years go beyond the five years that the lecturer calls the standard.
+**Opzione:** between 3 and 5 years
+**Distrattori:**
+- maximum one and a half years
+- more than 10 years
+- between 7 and 9 years
+
+**D:** ⚠️ According to the self-assessment test of lesson 29 (question 3), what are the four main types of strategies that can underpin a strategic plan?
+**R:** **"Growth, stability, retrenchment or reinvention"**: "There are four main types of strategy that can be articulated in a plan. Growth, stability, retrenchment, which means cutting back, or reinvention finally" (transcript [00:02:04]–[00:02:10]; handout p. 3: «di crescita, stabilità, ridimensionamento (vale a dire di contenimento) o reinvenzione»). The key is the lecturer's list word for word, in the same order. ⚠️ The three distractors are invented lists built on the shape of the right one: *gain, saturation...* and *gigantism, strength...* keep the initials G, S, R and R; *expansion, continuity...* replaces the first two words with near-synonyms and keeps only the two final R's. None of these words names a type of strategy in the materials.
+**Opzione:** growth, stability, retrenchment or reinvention
+**Distrattori:**
+- expansion, continuity, relocation or reimbursement
+- gain, saturation, relaxation or renegotiation
+- gigantism, strength, reappropriation or reiteration
+
+**D:** ⚠️ According to the self-assessment test of lesson 29 (question 4), when must strategic planning usually take place to be effective?
+**R:** **"Before annual budgeting"**: "**Effective strategic planning normally takes place before annual budgeting to ensure that the appropriate financial resources drive the long-term strategy**" (transcript [00:02:48]–[00:02:54]; handout p. 3: «a monte della messa a punto del bilancio preventivo annuale», upstream of the preparation of the annual budget, to make sure that adequate financial resources are allocated to implement the long-term strategy). ⚠️ *After* and *during, at exactly the same time* change the one word that matters, the position in time, and *exactly* is a quantifier that is not in the materials; *once every ten years* confuses the timing of planning with the period a plan covers, typically three to five years, and the plan is a living, evolving document, to be reviewed on a regular basis ([00:07:42]).
+**Opzione:** before annual budgeting
+**Distrattori:**
+- after annual budgeting
+- during annual budgeting, at exactly the same time
+- once every ten years
+
+**D:** ⚠️ According to the self-assessment test of lesson 29 (question 5), which types of factors does the PESTEL (or PESTLE) strategic framework analyze?
+**R:** **"Political, economic, social, technological, environmental and legal"**: "**The acronym PESTEL refers to political, economic, social, technological, environmental and finally legal factors**" (transcript [00:21:34]; handout p. 12: «fattori politici, economici, sociali, tecnologici, ambientali (dall'inglese environmental) e legali»). The two spellings are equivalent: "it depends on how you order the sequence of the last two letters" ([00:21:05]). ⚠️ The three distractors are invented lists that keep the initials P, E, S, T, E and L, the same trap as for SMEs in lesson 26 and for KPI and SWOT in lesson 28. In *print, external, secret...*, *external* is a trap: PESTEL does examine external factors ([00:21:25]), but *external* is a feature of all six, not one of them.
+**Opzione:** political, economic, social, technological, environmental and legal
+**Distrattori:**
+- press, ergonomy, size, tendency, epistemology and latency
+- print, external, secret, tabular, enormous and lethal
+- progress, extraction, synthetic, territory, elegance and luck
